@@ -192,6 +192,9 @@ public partial class PreferencesDialog : Window
 
 	static PrefsNode Cat (string label, params PrefsNode[] children) => new ("", GettextService.T (label), "", children.ToList ()) { SourceLabel = label };
 	static PrefsNode Leaf (string id, string label, string icon) => new (id, GettextService.T (label), icon, new List<PrefsNode> ()) { SourceLabel = label };
+	// Group headers are selectable nodes too: translate the label while keeping
+	// the English SourceLabel used by the legacy add-in merge lookups.
+	static PrefsNode Group (string id, string label, string icon, List<PrefsNode> children) => new (id, GettextService.T (label), icon, children) { SourceLabel = label };
 
 	// Legacy section id → Avalonia panel id, per extension point. Keyed by point because
 	// the legacy ids are only unique inside their parent: "General" under
@@ -278,7 +281,7 @@ public partial class PreferencesDialog : Window
 			var label = string.IsNullOrEmpty (node.Label) ? node.Id : node.Label;
 			var cat = tree.FirstOrDefault (c => string.Equals (c.SourceLabel, label, StringComparison.OrdinalIgnoreCase));
 			if (cat is null) {
-				cat = new PrefsNode ("", label, "", new List<PrefsNode> ());
+				cat = new PrefsNode ("", GettextService.T (label), "", new List<PrefsNode> ()) { SourceLabel = label };
 				tree.Add (cat);
 			}
 			foreach (var child in rootNodes.Where (n => n.ChildId == node.Id)) {
@@ -332,7 +335,7 @@ public partial class PreferencesDialog : Window
 		var existing = target.Children.FirstOrDefault (ch => ch.Id == id || string.Equals (ch.SourceLabel, label, StringComparison.OrdinalIgnoreCase));
 		if (existing is not null)
 			return existing;
-		var leaf = new PrefsNode (id, label, node.Icon ?? "md-prefs-generic", new List<PrefsNode> ());
+		var leaf = new PrefsNode (id, GettextService.T (label), node.Icon ?? "md-prefs-generic", new List<PrefsNode> ()) { SourceLabel = label };
 		target.Children.Add (leaf);
 		return leaf;
 	}
@@ -361,13 +364,13 @@ public partial class PreferencesDialog : Window
 			Leaf ("externaltools", "External Tools", "md-prefs-external-tools")),
 		Cat ("Projects",
 			Leaf ("loadsave", "Load/Save", "md-prefs-load-save"),
-			new PrefsNode ("build", "Build", "md-prefs-build", new () {
+			Group ("build", "Build", "md-prefs-build", new () {
 				Leaf ("buildmessages", "Errors and Warnings", "md-prefs-build"),
 			}),
 			// Shown by the legacy only under the RUNTIME_SELECTOR feature switch; the
 			// shell lists it always (net10-only) as an informative placeholder.
 			Leaf ("runtimes", ".NET Runtimes", "md-prefs-generic"),
-			new PrefsNode ("sdklocations", "SDK Locations", "md-prefs-sdk-locations", new () {
+			Group ("sdklocations", "SDK Locations", "md-prefs-sdk-locations", new () {
 				Leaf ("netcore", ".NET Core", "md-platform-netcore"),
 			}),
 			Leaf ("debugger", "Debugger", "md-prefs-debugger"),
@@ -375,11 +378,11 @@ public partial class PreferencesDialog : Window
 		Cat ("Text Editor",
 			Leaf ("general", "General", "md-prefs-text-editor-general"),
 			Leaf ("markers", "Markers and Rulers", "md-prefs-markers-rulers"),
-			new PrefsNode ("behavior", "Behavior", "md-prefs-text-editor-behavior", new () {
+			Group ("behavior", "Behavior", "md-prefs-text-editor-behavior", new () {
 				Leaf ("xml", "XML", "md-prefs-xml"),
 				Leaf ("csharpformat", "C#", "md-prefs-code-formatting"),
 			}),
-			new PrefsNode ("intellisense", "IntelliSense", "md-prefs-completion", new () {
+			Group ("intellisense", "IntelliSense", "md-prefs-completion", new () {
 				Leaf ("intellisense-behavior", "Behavior", "md-prefs-completion"),
 				Leaf ("intellisense-appearance", "Appearance", "md-prefs-completion"),
 			}),
@@ -387,7 +390,7 @@ public partial class PreferencesDialog : Window
 			Leaf ("formatting", "Formatting", "md-prefs-code-formatting"),
 			Leaf ("codesnippets", "Code Snippets", "md-prefs-code-templates"),
 			Leaf ("languagebundles", "Language Bundles", "md-prefs-generic"),
-			new PrefsNode ("analysis", "Source Analysis", "md-prefs-code-analysis", new () {
+			Group ("analysis", "Source Analysis", "md-prefs-code-analysis", new () {
 				Leaf ("analysis-csharp", "C#", "md-prefs-source"),
 			}),
 			Leaf ("xmlschemas", "XML Schemas", "md-prefs-xml")),
@@ -409,7 +412,7 @@ public partial class PreferencesDialog : Window
 			Leaf ("fsharp", "F# Settings", "md-prefs-source"),
 			// DocFood options group (legacy group: the 6 sub-panels). The id "docfood"
 			// dedups with the add-in manifest node under /Other (same label "DocFood").
-			new PrefsNode ("docfood", "DocFood", "md-prefs-generic", new () {
+			Group ("docfood", "DocFood", "md-prefs-generic", new () {
 				Leaf ("docfoodoptions", "Options", "md-prefs-generic"),
 				Leaf ("docfoodexpansions", "Expansions", "md-prefs-generic"),
 				Leaf ("docfoodacronyms", "Acronyms", "md-prefs-generic"),
@@ -510,6 +513,57 @@ public partial class PreferencesDialog : Window
 			foreach (var c in n.Children)
 				Dump (c, depth + 1);
 		}
+	}
+
+	/// <summary>QA: walks every selectable Preferences panel and dumps the
+	/// text actually painted on it, so missing catalog entries are visible.</summary>
+	public void QaDumpAllPanels ()
+	{
+		var ids = new [] {
+			"style", "author", "keybindings", "fonts", "updates", "tasks", "externaltools",
+			"loadsave", "build", "buildmessages", "sdklocations", "netcore", "runtimes",
+			"debugger", "uidesigner", "general", "markers", "behavior", "xml", "csharpformat",
+			"intellisense", "intellisense-behavior", "intellisense-appearance", "colortheme",
+			"formatting", "codesnippets", "languagebundles", "analysis", "analysis-csharp",
+			"codestylepanel", "codeactions", "codegeneration", "coderules", "xmlschemas",
+			"naming", "codeformatting", "standardheader", "vcgeneral", "vccommit", "git",
+			"changelog", "nugetgeneral", "packagesources", "feedback", "maintenance", "fsharp",
+			"docfood", "docfoodoptions", "docfoodexpansions", "docfoodacronyms", "docfoodnothe",
+			"docfoodofthereordering", "docfoodrules", "perfdiag",
+		};
+		foreach (var id in ids) {
+			SelectPanel (id);
+			Avalonia.Threading.Dispatcher.UIThread.RunJobs ();
+			var visible = new List<string> ();
+			static bool TextHasLetters (string s) => s.Any (char.IsLetter);
+			void Walk (Avalonia.Visual v)
+			{
+				if (v is TextBlock { Text.Length: > 0 } tb && TextHasLetters (tb.Text))
+					visible.Add (tb.Text);
+				if (v is Avalonia.Controls.ContentControl { Content: string s } && TextHasLetters (s))
+					visible.Add (s);
+				if (v is TextBox { Watermark.Length: > 0 } box && TextHasLetters (box.Watermark))
+					visible.Add (box.Watermark);
+				foreach (var c in Avalonia.VisualTree.VisualExtensions.GetVisualChildren (v))
+					Walk (c);
+			}
+			if (PanelStyle?.Parent is Avalonia.Controls.Panel host)
+				foreach (var child in host.Children)
+					if (child.IsVisible) Walk (child);
+			var combos = new List<string> ();
+			void WalkCombo (Avalonia.Visual v)
+			{
+				if (v is ComboBoxItem { Content: string content })
+					combos.Add (content);
+				foreach (var c in Avalonia.VisualTree.VisualExtensions.GetVisualChildren (v))
+					WalkCombo (c);
+			}
+			if (PanelStyle?.Parent is Avalonia.Controls.Panel host2)
+				foreach (var child in host2.Children)
+					if (child.IsVisible) WalkCombo (child);
+			MainWindow.Instance?.Output ($"[prefs-qa-all] id={id} header='{HeaderTitle?.Text}' texts=[{string.Join ("|", visible)}] combos=[{string.Join ("|", combos)}]");
+		}
+		Close ();
 	}
 
 	// ---------- Language ----------
@@ -2712,6 +2766,12 @@ public partial class PreferencesDialog : Window
 		HeaderTitle!.Text = node.Label;
 		SetIcon (HeaderIcon!, node.Icon);
 		MainWindow.Instance?.Output ($"[prefs-panel] {id} | {node.Label} | icon={node.Icon} | placeholder={!functionalPanels.Contains (id)}");
+
+		// ComboBox items materialize their Content as a TextBlock only after layout,
+		// so the window-level pass can miss them when a panel first becomes visible.
+		MonoDevelop.Ide.Controls.XamlTranslation.Translate (PanelHeader!);
+		if (PanelStyle?.Parent is Avalonia.Controls.Panel panelHost)
+			MonoDevelop.Ide.Controls.XamlTranslation.Translate (panelHost);
 
 		if (id == "style") {
 			// Legacy key MonoDevelop.Ide.UserInterfaceTheme: "" (Default/system, the Linux

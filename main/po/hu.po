@@ -146,17 +146,15 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1199
 msgid "'null' checking:"
-msgstr ""
+msgstr "\"null\" ellenőrzése:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1196
-#, fuzzy
 msgid "'this.' preferences:"
-msgstr "_Frissítő referenciák:"
+msgstr "\"this.\" beállításai:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1198
-#, fuzzy
 msgid "'var' preferences:"
-msgstr "_Frissítő referenciák:"
+msgstr "\"var\" beállításai:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1447
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:829
@@ -442,9 +440,8 @@ msgstr "ASP.NET webszolgáltatás"
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:11
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1568
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1571
-#, fuzzy
 msgid ".NET Core"
-msgstr ".NET program"
+msgstr ".NET Core"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore/DotNetCoreDevCertsTool.cs:46
 #, fuzzy
@@ -534,9 +531,8 @@ msgid ".NET Runtime"
 msgstr "Futtatókörnyezet:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:25
-#, fuzzy
 msgid ".NET Runtimes"
-msgstr "Futtatókörnyezet:"
+msgstr ".NET futtatókörnyezetek"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:272
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:283
@@ -1656,7 +1652,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:750
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:826
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Scaffolding/Scaffolders/EmptyApiControllerScaffolder.cs:34
 #, fuzzy
@@ -1672,9 +1668,8 @@ msgid "API Controller with read / write actions"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:876
-#, fuzzy
 msgid "API Documentation"
-msgstr "Dokumentáció"
+msgstr "API-dokumentáció"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Templates.addin.xml:137
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:251
@@ -2101,9 +2096,8 @@ msgstr "Aktív nézet"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:368
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:209
-#, fuzzy
 msgid "Active Runtime"
-msgstr "Aktív nézet"
+msgstr "Aktív futtatókörnyezet"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:490
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/EnvironmentVariableCollectionEditor.cs:67
@@ -2278,9 +2272,8 @@ msgstr "Fájlok hozzá_adása..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:261
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:268
-#, fuzzy
 msgid "Add View..."
-msgstr "Fájlok hozzáadása"
+msgstr "Nézet hozzáadása..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:972
 #, fuzzy
@@ -2482,9 +2475,8 @@ msgid "Add the user defined header to the top of the file"
 msgstr "Beszúrja a fájl elejére a felhasználó által definiált fejlécet"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:179
-#, fuzzy
 msgid "Add to Ignore List"
-msgstr "Kihagyott tesztek megjelenítése"
+msgstr "Hozzáadás a figyelmen kívül hagyottak listájához"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.ExtractInterface/ExtractInterfaceDialog.cs:155
 #, fuzzy
@@ -2683,9 +2675,8 @@ msgid "Advanced Settings"
 msgstr "Alapbeállítások"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:138
-#, fuzzy
 msgid "Advanced options"
-msgstr "Alapbeállítások"
+msgstr "Speciális beállítások"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:74
 msgid "Adventure style game"
@@ -2809,7 +2800,7 @@ msgstr "_Nem biztonságos kód engedélyezése"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:112
 msgid "Allow implicit property evaluation and method invocation"
-msgstr ""
+msgstr "Implicit tulajdonságkiértékelés és metódushívás engedélyezése"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:146
 msgid "Alpha updates (very often, very unstable)"
@@ -2831,16 +2822,14 @@ msgstr "Váltakozó felépítés"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:77
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:146
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:105
-#, fuzzy
 msgid "Always"
 msgstr "Mindig"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:49
 msgid "Always ask for conversion"
-msgstr ""
+msgstr "Mindig kérdezzen rá az átalakításra"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:51
-#, fuzzy
 msgid "Always convert line endings"
 msgstr "Ugrás a következő sorra"
 
@@ -3069,9 +3058,8 @@ msgid "App URL:"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:151
-#, fuzzy
 msgid "Appearance"
-msgstr "<b>Whitespace</b>"
+msgstr "Megjelenés"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:77
 #, fuzzy
@@ -3198,7 +3186,7 @@ msgstr "Alapértelmezett irányelvek"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:371
 msgid "Apply Policy..."
-msgstr ""
+msgstr "Házirend alkalmazása..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.StashManagerDialog.cs:55
 msgid "Apply and Remove"
@@ -3472,7 +3460,6 @@ msgstr "Argumentumok:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:369
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:100
-#, fuzzy
 msgid "Arguments"
 msgstr "Argumentumok:"
 
@@ -3680,9 +3667,8 @@ msgstr "Szerző"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:171
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:150
-#, fuzzy
 msgid "Authors"
-msgstr "Szerző"
+msgstr "Szerzők"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.cs:390
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.AuthorSectionAccessible.cs:61
@@ -3730,29 +3716,24 @@ msgid "Automatically check for updates:"
 msgstr "A talált fájlok automatikusan kerüljenek bele a projektbe"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:87
-#, fuzzy
 msgid "Automatically format block on }"
-msgstr "XML tagek automatikus bezárása"
+msgstr "} jelnél a blok automatikus formázása"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:96
-#, fuzzy
 msgid "Automatically format on paste"
-msgstr "A talált fájlok automatikusan kerüljenek bele a projektbe"
+msgstr "Automatikus formázás beillesztéskor"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:92
-#, fuzzy
 msgid "Automatically format on return"
-msgstr "XML tagek automatikus bezárása"
+msgstr "Automatikus formázás Enter nyomásakor"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:82
-#, fuzzy
 msgid "Automatically format statement on ;"
-msgstr "A talált fájlok automatikusan kerüljenek bele a projektbe"
+msgstr "; jelnél az utasítás automatikus formázása"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:77
-#, fuzzy
 msgid "Automatically format when typing"
-msgstr "XML tagek automatikus bezárása"
+msgstr "Automatikus formázás gépelés közben"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItemTitleTab.cs:325
 #, fuzzy
@@ -3780,12 +3761,11 @@ msgstr "XML tagek automatikus bezárása"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:2145
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:29
 msgid "Automatically stash/unstash changes when switching branches"
-msgstr ""
+msgstr "Váltásnál a módosítások automatikus elmentése és visszaállítása"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:71
-#, fuzzy
 msgid "Automatically stash/unstash local changes"
-msgstr "XML tagek automatikus bezárása"
+msgstr "Helyi módosítások automatikus elmentése és visszaállítása"
 
 #: ../src/addins/MonoDevelop.GtkCore/Gui/MonoDevelop.GtkCore.Dialogs.GtkDesignerOptionsPanelWidget.cs:24
 msgid ""
@@ -3868,9 +3848,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.BehaviorPanel.cs:246
-#, fuzzy
 msgid "Backspace removes indentation"
-msgstr "<b>Címkék behúzása</b>"
+msgstr "A Backspace eltávolítja a behúzást"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/PackageSourceViewModelChecker.cs:175
 msgid "Bad request"
@@ -4436,7 +4415,7 @@ msgstr "Hívás lista"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:115
 msgid "Call string-conversion function on objects in variables windows"
-msgstr ""
+msgstr "Stringátalakító függvény hívása a változóablakok objektumaira"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:42
 msgid "Camera tools, etc."
@@ -4525,9 +4504,8 @@ msgstr "Ugrás egy fájlhoz a jelenlegi munkaterületen"
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:192
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:133
 #: ../external/xwt/Xwt/Xwt/Command.cs:61
-#, fuzzy
 msgid "Cancel"
-msgstr "A fordítás le lett állítva"
+msgstr "Mégse"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/DirtyFilesDialog.cs:123
 #, fuzzy
@@ -5611,7 +5589,7 @@ msgstr "Betöltés..."
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.PreviewVisualizers/PreviewVisualizerWindow.cs:63
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:479
 #: ../external/xwt/Xwt/Xwt/Command.cs:64
-#, fuzzy
+
 msgid "Close"
 msgstr "_Bezárás"
 
@@ -5755,9 +5733,8 @@ msgid "Code"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:132
-#, fuzzy
 msgid "Code Actions"
-msgstr "Gyakori műveletek"
+msgstr "Kódműveletek"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:74
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:75
@@ -5768,12 +5745,10 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:40
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:104
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:108
-#, fuzzy
 msgid "Code Formatting"
-msgstr "Formázás"
+msgstr "Kódformázás"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:133
-#, fuzzy
 msgid "Code Generation"
 msgstr "Kódgenerálás"
 
@@ -5785,24 +5760,20 @@ msgid "Code Navigation"
 msgstr "Navigáció"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:134
-#, fuzzy
 msgid "Code Rules"
-msgstr "Beállítások visszaállítása"
+msgstr "Kódszabályok"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:32
-#, fuzzy
 msgid "Code Snippets"
-msgstr "Szöveg töredékek"
+msgstr "Kódrészletek"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:338
-#, fuzzy
 msgid "Code Style"
-msgstr "Szöveg stílus"
+msgstr "Kódstílus"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1201
-#, fuzzy
 msgid "Code block preferences:"
-msgstr "Kiválasztott referenciák:"
+msgstr "Kódblokk beállításai:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/ProjectOperations.cs:2622
 msgid "Code completion database generation"
@@ -5836,9 +5807,8 @@ msgid "Collection to iterate through"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:153
-#, fuzzy
 msgid "Color Theme"
-msgstr "<b>Színséma</b>"
+msgstr "Színtéma"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:204
 msgid "Color themes (Visual Studio, Xamarin Studio, TextMate) "
@@ -6043,9 +6013,8 @@ msgid "Compiling resource {0} with {1}"
 msgstr "Az erőforrás ({0}) fordítása a következővel: {1}"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1047
-#, fuzzy
 msgid "Complete Word"
-msgstr "Beágyazott névterek"
+msgstr "Szó kiegészítése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1182
 #, fuzzy
@@ -6326,7 +6295,6 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:93
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:190
-#, fuzzy
 msgid "Continue"
 msgstr "Folytatás"
 
@@ -6360,14 +6328,12 @@ msgid "Controller name:"
 msgstr "Ugrás fájlhoz..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:256
-#, fuzzy
 msgid "Controller..."
-msgstr "Ugrás fájlhoz..."
+msgstr "Vezérlő..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:360
-#, fuzzy
 msgid "Convert Solution Format..."
-msgstr "Kijelölt projekt vagy megoldás konvertálása másik formátumba"
+msgstr "Megoldásformátum konvertálása..."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor/SourceEditorWidget.cs:905
 #, fuzzy
@@ -6408,7 +6374,7 @@ msgstr "Ugrás a következő sorra"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:978
 #: ../external/xwt/Xwt/Xwt/Command.cs:69
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:138
-#, fuzzy
+
 msgid "Copy"
 msgstr "_Másolás"
 
@@ -6463,14 +6429,12 @@ msgid "Copying files..."
 msgstr "Fájlok másolása..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/AboutMonoDevelopTabPage.cs:113
-#, fuzzy
 msgid "Copyright"
-msgstr "_Copyright:"
+msgstr "Copyright:"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:249
-#, fuzzy
 msgid "Copyright:"
-msgstr "_Copyright:"
+msgstr "Szerzői jog:"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:49
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:59
@@ -7487,9 +7451,8 @@ msgid "Current Profile:"
 msgstr "Aktuális fájl"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring/AnalyzeCurrentProjectHandler.cs:56
-#, fuzzy
 msgid "Current Project"
-msgstr "Jelenlegi projekt"
+msgstr "Aktuális projekt"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:410
 #, fuzzy
@@ -7649,7 +7612,7 @@ msgstr "Új osztály létrehozása"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:686
 #: ../external/xwt/Xwt/Xwt/Command.cs:70
-#, fuzzy
+
 msgid "Cut"
 msgstr "_Kivágás"
 
@@ -7695,7 +7658,7 @@ msgstr "Elvet"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/IDEStyleOptionsPanel.cs:204
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:150
 msgid "Dark"
-msgstr ""
+msgstr "Sötét"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:95
 msgid "Data visualization software"
@@ -7732,9 +7695,8 @@ msgid "Debug"
 msgstr "Hibakeresés"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:66
-#, fuzzy
 msgid "Debug All Tests"
-msgstr "Hibakeresés"
+msgstr "Összes teszt hibakeresése"
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:36
 #, fuzzy
@@ -7767,9 +7729,8 @@ msgstr "Üres forrásfájl"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:63
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:477
-#, fuzzy
 msgid "Debug Test"
-msgstr "Hibakeresés"
+msgstr "Teszt hibakeresése"
 
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:471
 #, fuzzy
@@ -7777,9 +7738,8 @@ msgid "Debug Test ({0})"
 msgstr "Következő mutatása ({0})"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:83
-#, fuzzy
 msgid "Debug Test at Caret"
-msgstr "Hibakeresés"
+msgstr "Teszt hibakeresése a kurzornál"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:128
 #, fuzzy
@@ -7807,9 +7767,8 @@ msgstr "Hibakeresés a jelenlegi projektben"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:235
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:245
-#, fuzzy
 msgid "Debug information:"
-msgstr "Hibakeresési információk integrálása"
+msgstr "Hibakeresési információ:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:61
 #, fuzzy
@@ -8293,7 +8252,7 @@ msgstr "Fejlesztőknek szóló oldalak"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:105
 msgid "Diagnostic"
-msgstr ""
+msgstr "Diagnosztika"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:146
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:150
@@ -8435,9 +8394,8 @@ msgid "Disable Version Control for this solution"
 msgstr "Létrehoz egy üres C megoldást."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Dialogs/VersionControlGeneralOptionsPanel.cs:43
-#, fuzzy
 msgid "Disable Version Control globally"
-msgstr "Verziókövetési irányelv"
+msgstr "Verziókövetés globális letiltása"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/ViewCommandHandlers.cs:527
 #, fuzzy
@@ -8515,7 +8473,7 @@ msgstr "Nem"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1208
 msgid "Do not prefer 'this.'"
-msgstr ""
+msgstr "Ne részesítse előnyben a \"this.\" használatát"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CompilerOptionsPanelWidget.cs:204
 msgid "Do not reference mscorlib.dll"
@@ -8674,9 +8632,8 @@ msgstr "Dokumentumok"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:829
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:202
-#, fuzzy
 msgid "Document List"
-msgstr "Dokumentumok"
+msgstr "Dokumentumlista"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:153
 #, fuzzy
@@ -8767,22 +8724,20 @@ msgid "Downloads"
 msgstr "<b>Betűtípus</b>"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:905
-#, fuzzy
 msgid "Dump Accessibility Tree"
-msgstr "Hozzáférhetőségi segédprogram"
+msgstr "Hozzáférhetőségi fa kiírása"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:908
-#, fuzzy
 msgid "Dump Accessibility Tree (10s)"
-msgstr "Hozzáférhetőségi segédprogram"
+msgstr "Hozzáférhetőségi fa kiírása (10 mp)"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:902
 msgid "Dump UI Tree"
-msgstr ""
+msgstr "Felhasználói felület fájának kiírása"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:15
 msgid "Dump live widgets"
-msgstr ""
+msgstr "Élő vezérlők kiírása"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:201
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:192
@@ -8870,9 +8825,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:733
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ToolsCommands.cs:102
-#, fuzzy
 msgid "Edit Custom Tools..."
-msgstr "Egyéni szabályok"
+msgstr "Egyedi eszközök szerkesztése..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:356
 #, fuzzy
@@ -8974,7 +8928,7 @@ msgstr "Regex elemek"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1234
 msgid "Elsewhere"
-msgstr ""
+msgstr "Máshol"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:28
 msgid "Email application"
@@ -9198,9 +9152,8 @@ msgid "Enable automated test support"
 msgstr "Gettext támogatás engedélyezése"
 
 #: ../src/addins/MonoDevelop.DocFood/gtk-gui/MonoDevelop.DocFood.Options.OptionsPanelWidget.cs:33
-#, fuzzy
 msgid "Enable automatic documentation"
-msgstr "_XML dokumentáció generálása"
+msgstr "Automatikus dokumentáció engedélyezése"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.GeneralOptionsPanel.cs:172
 msgid "Enable code _folding"
@@ -9230,9 +9183,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:155
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:156
-#, fuzzy
 msgid "Enable or Disable All Breakpoints"
-msgstr "Töréspont be- vagy kikapcsolása"
+msgstr "Összes töréspont engedélyezése vagy letiltása"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:149
 #, fuzzy
@@ -9253,17 +9205,15 @@ msgstr "Referenciák szinkronizálásának engedélyezése"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:66
 msgid "Enable source analysis of open files"
-msgstr ""
+msgstr "Nyitott fájlok forráselemzésének engedélyezése"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:68
-#, fuzzy
 msgid "Enable source analysis of whole solution"
-msgstr "_Megoldás bezárása"
+msgstr "Forráselemzés engedélyezése a teljes megoldáshoz"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:70
-#, fuzzy
 msgid "Enable text editor unit test integration"
-msgstr "_XML dokumentáció generálása"
+msgstr "Szövegszerkesztő és egységtesztek integrációjának engedélyezése"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:148
 msgid "Enable/Disable Breakpoint"
@@ -9333,7 +9283,7 @@ msgstr "Mérnöki szoftver (pl. CAD alkalmazások)"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:22
 msgid "Enhance Sample output file"
-msgstr ""
+msgstr "Mintakimeneti fájl bővítése"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ViewCommands.cs:236
 #, fuzzy
@@ -9885,9 +9835,8 @@ msgid "Error opening file."
 msgstr "Hiba történt a(z) „{0}” fájl olvasása közben."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:60
-#, fuzzy
 msgid "Error or Warning"
-msgstr "Figyelmeztetések megjelenítése"
+msgstr "Hiba vagy figyelmeztetés"
 
 #: ../src/addins/Xml/Editor/XmlTextEditorExtension.cs:767
 msgid "Error reading file '{0}'."
@@ -10029,9 +9978,8 @@ msgid "Errors"
 msgstr "Hiba"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:22
-#, fuzzy
 msgid "Errors and Warnings"
-msgstr "F_igyelmeztetések mellőzése:"
+msgstr "Hibák és figyelmeztetések"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CustomTools/CustomToolService.cs:212
 #, fuzzy
@@ -10373,9 +10321,8 @@ msgid "Export Policies"
 msgstr "Projekt exportálása"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:374
-#, fuzzy
 msgid "Export Policy..."
-msgstr "Exportálás..."
+msgstr "Házirend exportálása..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.ExportSolutionDialog.cs:32
 #, fuzzy
@@ -10403,9 +10350,8 @@ msgid "Expression not supported."
 msgstr "Kifejezés kiértékelő"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1202
-#, fuzzy
 msgid "Expression preferences:"
-msgstr "_Frissítő referenciák:"
+msgstr "Kifejezés beállításai:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:659
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:755
@@ -10524,9 +10470,8 @@ msgstr "Unix integráció"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:223
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:257
-#, fuzzy
 msgid "F# Interactive"
-msgstr "Interfész metódus"
+msgstr "F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:121
 #, fuzzy
@@ -10534,9 +10479,8 @@ msgid "F# Script File"
 msgstr "Fájl kijelölése"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:50
-#, fuzzy
 msgid "F# Settings"
-msgstr "Beállítások"
+msgstr "F# beállításai"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:125
 #, fuzzy
@@ -10671,7 +10615,7 @@ msgstr "'Hulló téglák' játék"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:48
 msgid "Feedback"
-msgstr ""
+msgstr "Visszajelzés"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitConfigurationDialog.cs:307
 msgid "Fetch"
@@ -10713,9 +10657,8 @@ msgid "Field name"
 msgstr "Mező neve:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1200
-#, fuzzy
 msgid "Field preferences:"
-msgstr "Kiválasztott referenciák:"
+msgstr "Mező beállításai:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:57
 #, fuzzy
@@ -11086,9 +11029,8 @@ msgid "Find Method Overloads"
 msgstr "_Referenciák keresése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:953
-#, fuzzy
 msgid "Find Next Like Selection"
-msgstr "Kijelölés következő találata"
+msgstr "A kijelöléshez hasonló következő találat"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:958
 #, fuzzy
@@ -11258,31 +11200,27 @@ msgstr "_Megjegyzések:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:13
 msgid "Fonts"
-msgstr ""
+msgstr "Betűk"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:83
-#, fuzzy
 msgid "For Errors"
-msgstr "Hibák megjelenítése"
+msgstr "Hibákhoz"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:84
 msgid "For Errors and Warnings"
-msgstr ""
+msgstr "Hibákhoz és figyelmeztetésekhez"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1232
-#, fuzzy
 msgid "For built-in types"
-msgstr "Nyomtatási kép"
+msgstr "Beépített típusokhoz"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1228
-#, fuzzy
 msgid "For locals, parameters and members"
-msgstr "Tag implementálása/felülírása..."
+msgstr "Helyi változókhoz, paraméterekhez és tagokhoz"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1229
-#, fuzzy
 msgid "For member access expressions"
-msgstr "Feltétel-kifejezés:"
+msgstr "Taghozzáférési kifejezésekhez"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/RestoreAndUninstallNuGetPackageAction.cs:135
 msgid "Forcing a NuGet package to be removed may break the build."
@@ -11890,9 +11828,8 @@ msgid "Getting restore information for solution {0}"
 msgstr "Egyedi _beállítások használata ennél a megoldásnál"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:83
-#, fuzzy
 msgid "Git"
-msgstr "Gtk"
+msgstr "Git"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.CredentialsDialog.cs:22
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/XwtCredentialsDialog.cs:49
@@ -11993,9 +11930,8 @@ msgid "Go to Breakpoint"
 msgstr "Töréspontok"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:273
-#, fuzzy
 msgid "Go to Controller"
-msgstr "Ugrás fájlhoz..."
+msgstr "Ugrás a vezérlőhöz"
 
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:72
 msgid "Go to Download Page"
@@ -12036,9 +11972,8 @@ msgid "Go to Type..."
 msgstr "Ugrás egy típusra..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:264
-#, fuzzy
 msgid "Go to View"
-msgstr "Nézet módosítása"
+msgstr "Ugrás a nézethez"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Refactoring/GotoBaseDeclarationHandler.cs:50
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/RefactoringOperationsHandler.fs:505
@@ -12120,9 +12055,8 @@ msgid "Go to end of line"
 msgstr "Ugrás a sor végére"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:71
-#, fuzzy
 msgid "Go to failure"
-msgstr "Ugrás egy adott fájlhoz"
+msgstr "Ugrás a hibahelyre"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1018
 msgid "Go to next bookmark"
@@ -12346,9 +12280,8 @@ msgstr "Szövegszerkesztő"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/CommandSearchCategory.cs:41
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:189
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:112
-#, fuzzy
 msgid "Hidden"
-msgstr "Elrejtés"
+msgstr "Rejtett"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:575
 msgid "Hide"
@@ -12366,9 +12299,8 @@ msgid "Hide Categories"
 msgstr "NUnit kategóriák"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1229
-#, fuzzy
 msgid "Hide Current Message"
-msgstr "Oldal frissítése"
+msgstr "Aktuális üzenet elrejtése"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:83
 #, fuzzy
@@ -12392,11 +12324,11 @@ msgstr "Magas"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:151
 msgid "High Contrast Dark"
-msgstr ""
+msgstr "Magas kontrasztú sötét"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:152
 msgid "High Contrast Light"
-msgstr ""
+msgstr "Magas kontrasztú világos"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.MarkerPanel.cs:102
 msgid "Highlight _current line"
@@ -13036,25 +12968,24 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:17
-#, fuzzy
 msgid "Induce Hang"
-msgstr "Megszorítás törlése"
+msgstr "Függés kiváltása"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:11
 msgid "Induce Managed Crash"
-msgstr ""
+msgstr "Felügyelt összeomlás kiváltása"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:14
 msgid "Induce Native Crash"
-msgstr ""
+msgstr "Nativ összeomlás kiváltása"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:8
 msgid "Induce UI Thread Crash"
-msgstr ""
+msgstr "Felhasználói felület szálának összeomlása"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:97
 msgid "Info"
-msgstr ""
+msgstr "Információ"
 
 #: ../external/xwt/Xwt/Xwt/MessageDialog.cs:136
 #, fuzzy
@@ -13206,7 +13137,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:73
 msgid "Insert carets at all matching"
-msgstr ""
+msgstr "Kurzorok elhelyezése minden találatnál"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1176
 msgid "Insert line break after the caret"
@@ -13217,9 +13148,8 @@ msgid "Insert new line"
 msgstr "Új sor beszúrása"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:69
-#, fuzzy
 msgid "Insert next matching caret"
-msgstr "Összetartozó zárójel beszúrása"
+msgstr "Következő találatnál kurzor elhelyezése"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:483
 #, fuzzy
@@ -13409,7 +13339,7 @@ msgstr "<b>Behúzás</b>"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:737
 msgid "Instrumentation Monitor"
-msgstr ""
+msgstr "Instrumentációs figyelő"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/Ide.cs:606
 msgid "Instrumentation service enabled"
@@ -13422,7 +13352,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:148
 msgid "IntelliSense"
-msgstr ""
+msgstr "IntelliSense"
 
 #: ../external/nrefactory/ICSharpCode.NRefactory/Analysis/AbiComparer.cs:133
 msgid "Interafce {0} has changed."
@@ -13838,9 +13768,8 @@ msgstr "A nyelv ('{0}') sikeresen létre lett hozva."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:33
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Editor.TextMate/TextMateBundleOptionsPanelWidget.cs:72
-#, fuzzy
 msgid "Language Bundles"
-msgstr "Nyelvi beállítások"
+msgstr "Nyelvi csomagok"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Editor.TextMate.TextMateBundleOptionsPanelWidget.cs:41
 msgid ""
@@ -13942,7 +13871,6 @@ msgid "Leave empty if is set in a Razor _viewstart file"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:50
-#, fuzzy
 msgid "Leave line endings as is"
 msgstr "Sorvég:"
 
@@ -14006,7 +13934,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:149
 #: ../external/xwt/Xwt/Xwt/ColorSelector.cs:172
 msgid "Light"
-msgstr ""
+msgstr "Világos"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:664
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/CommentTasksView.cs:119
@@ -14225,7 +14153,7 @@ msgstr "Zárolás..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/LogView.cs:44
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:151
-#, fuzzy
+
 msgid "Log"
 msgstr "Nap_ló"
 
@@ -14500,7 +14428,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:24
 msgid "Manage Branches and Remotes"
-msgstr ""
+msgstr "Ágak és távoli tárolók kezelése"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:85
 #, fuzzy
@@ -14543,9 +14471,8 @@ msgid "Manage packages for the solution"
 msgstr "Csomagkonfiguráció mentése a megoldásban"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:41
-#, fuzzy
 msgid "Manage stashes"
-msgstr "Bővítmények menedzselése"
+msgstr "Mentett változatok kezelése"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/NoSourceView.cs:71
 msgid "Manage the locations used to find source files in the {0}"
@@ -14561,9 +14488,8 @@ msgid "Manifest File"
 msgstr "Célnév"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:911
-#, fuzzy
 msgid "Mark Log"
-msgstr "Üzenetek naplója"
+msgstr "Napló megjelölése"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:48
 #, fuzzy
@@ -14781,7 +14707,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:27
 msgid "Merge Branch..."
-msgstr ""
+msgstr "Ág összeolvasztása..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.ConflictResolutionDialog.cs:19
 #, fuzzy
@@ -14889,7 +14815,7 @@ msgstr "MIME típusok"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:102
 msgid "Minimal"
-msgstr ""
+msgstr "Minimális"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:582
 msgid "Minimize"
@@ -15060,9 +14986,8 @@ msgid "MonoDevelop Log Directory"
 msgstr "MonoDevelop indítási könyvtár"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:49
-#, fuzzy
 msgid "MonoDevelop Maintenance"
-msgstr "MonoDevelop csomag"
+msgstr "MonoDevelop karbantartás"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/CustomStringTagProvider.cs:54
 msgid "MonoDevelop Startup Directory"
@@ -15144,9 +15069,8 @@ msgid "Move cursor to previous error or search match"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:81
-#, fuzzy
 msgid "Move last caret down"
-msgstr "Legutóbbi művelet visszavonása"
+msgstr "Utolsó kurzor lefelé mozgatása"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1114
 msgid "Move the line or highlighted selection down"
@@ -15461,9 +15385,8 @@ msgid "Navigate"
 msgstr "Navigációs előzmények"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:999
-#, fuzzy
 msgid "Navigate To..."
-msgstr "Navigáció"
+msgstr "Navigálás ide..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:632
 msgid "Navigate _Back"
@@ -15517,7 +15440,6 @@ msgstr "Hálózati alkalmazás (pl. webböngésző)"
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:58
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:144
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:106
-#, fuzzy
 msgid "Never"
 msgstr "Visszaállítás"
 
@@ -15548,9 +15470,8 @@ msgid "New BSD License"
 msgstr "New BSD licensz"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:119
-#, fuzzy
 msgid "New Breakpoint…"
-msgstr "Új töréspont..."
+msgstr "Új töréspont…"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:251
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:236
@@ -15563,9 +15484,8 @@ msgid "New Dialog..."
 msgstr "Új párbeszédablak..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:127
-#, fuzzy
 msgid "New Exception Catchpoint"
-msgstr "Kivételek"
+msgstr "Új kivétel-fogáspont"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.NewFileDialog.cs:57
 msgid "New File"
@@ -15585,9 +15505,8 @@ msgid "New Format:"
 msgstr "Új formátum:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:123
-#, fuzzy
 msgid "New Function Breakpoint"
-msgstr "Új töréspont..."
+msgstr "Új függvénytöréspont"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/GroupPicker.cs:128
 msgid "New Group"
@@ -15631,14 +15550,12 @@ msgid "New Project..."
 msgstr "Új _projekt..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:893
-#, fuzzy
 msgid "New Scaffolding..."
-msgstr "Új nyelv..."
+msgstr "Új állványozás..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:69
-#, fuzzy
 msgid "New Solution..."
-msgstr "Új m_egoldás..."
+msgstr "Új megoldás..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/UserTasksView.cs:126
 msgid "New Task"
@@ -15766,9 +15683,8 @@ msgstr "Hírekre mutató hivatkozások"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:84
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:163
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:335
-#, fuzzy
 msgid "Next"
-msgstr "_Következő tipp"
+msgstr "Következő"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:80
 #, fuzzy
@@ -15776,13 +15692,12 @@ msgid "Next Change"
 msgstr "_Következő ablak"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:63
-#, fuzzy
 msgid "Next Error"
-msgstr "Szövegszerkesztő"
+msgstr "Következő hiba"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:53
 msgid "Next Issue in File"
-msgstr ""
+msgstr "Következő probléma a fájlban"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageTipOfTheDaySection.cs:74
 #, fuzzy
@@ -15799,9 +15714,8 @@ msgstr "Dokumentumok"
 #: ../src/addins/MacPlatform/MacPlatform.cs:405
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:105
 #: ../external/xwt/Xwt/Xwt/Command.cs:63
-#, fuzzy
 msgid "No"
-msgstr "N"
+msgstr "Nem"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Templates/CodeTranslationFileDescriptionTemplate.cs:164
 msgid "No CodeDomProvider was found for the language '{0}'."
@@ -16197,14 +16111,12 @@ msgid "Omit XML declaration"
 msgstr "_Deklaráció megkeresése"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:78
-#, fuzzy
 msgid "On Errors"
-msgstr "Hiba"
+msgstr "Hibáknál"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:79
-#, fuzzy
 msgid "On Errors or Warnings"
-msgstr "nincsenek figyelmeztetések"
+msgstr "Hibáknál vagy figyelmeztetéseknél"
 
 #: ../src/addins/ChangeLogAddIn/Gui/MonoDevelop.ChangeLogAddIn.ProjectOptionPanelWidget.cs:106
 msgid "One ChangeLog in each directory"
@@ -16215,9 +16127,8 @@ msgid "One ChangeLog in the project root directory"
 msgstr "Egyetlen ChangeLog fájl a projekt gyökérkönyvtárában"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:685
-#, fuzzy
 msgid "One Column"
-msgstr "Oszlopok"
+msgstr "Egy oszlop"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:686
 #, fuzzy
@@ -16287,9 +16198,8 @@ msgid "Open Glade File"
 msgstr "_Fájl újratöltése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:888
-#, fuzzy
 msgid "Open Log Directory"
-msgstr "Gyökérkönyvtár"
+msgstr "Naplókönyvtár megnyitása"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/PackageSourcesLoadErrorWidget.UI.cs:76
 #, fuzzy
@@ -16307,14 +16217,12 @@ msgid "Open Resource Folder"
 msgstr "_Könyvtár megnyitása"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:45
-#, fuzzy
 msgid "Open Service Details"
-msgstr "Stetic fájl megnyitása"
+msgstr "Szolgáltatás részleteinek megjelenítése"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:42
-#, fuzzy
 msgid "Open Service Gallery"
-msgstr "Stetic fájl megnyitása"
+msgstr "Szolgáltatások gyűjteménye"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.HighlightingPanel.cs:106
 #, fuzzy
@@ -16383,7 +16291,7 @@ msgid "Open {0}"
 msgstr "{0} megnyitása"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageRecentProjectsList.cs:98
-#, fuzzy
+
 msgid "Open..."
 msgstr "_Megnyitás"
 
@@ -16594,9 +16502,8 @@ msgid "Output directory variable:"
 msgstr "Célkönyvtár változó:"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/GlobalOptionsDialog.cs:26
-#, fuzzy
 msgid "Output directory:"
-msgstr "Célkönyvtár változó:"
+msgstr "Kimeneti könyvtár:"
 
 #: ../src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft/CustomSoftDebuggerEngine.cs:225
 #, fuzzy
@@ -16687,9 +16594,8 @@ msgid "P_roject version:"
 msgstr "P_rojekt verziója:"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1607
-#, fuzzy
 msgid "Pack"
-msgstr "Csomag"
+msgstr "Csomagolás"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/SelectReferenceDialog.cs:300
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/PackageReferencePanel.cs:97
@@ -16964,7 +16870,7 @@ msgstr "Jelszó:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:694
 #: ../external/xwt/Xwt/Xwt/Command.cs:71
-#, fuzzy
+
 msgid "Paste"
 msgstr "_Beillesztés"
 
@@ -17041,7 +16947,7 @@ msgstr "Beillesztés a vágólapról"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:47
 msgid "Performance Diagnostics"
-msgstr ""
+msgstr "Teljesítmény-diagnosztika"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/Project.cs:2037
 msgid "Performing main compilation…"
@@ -17166,9 +17072,8 @@ msgstr "Platform:"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:224
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:256
-#, fuzzy
 msgid "Platform target:"
-msgstr "Platform:"
+msgstr "Célplatform:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/MultiConfigItemOptionsPanel.cs:118
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/NewConfigurationDialog.cs:108
@@ -17277,9 +17182,8 @@ msgid "Policies to set or replace:"
 msgstr ""
 
 #: ../src/addins/MacPlatform/MacPlatform.cs:570
-#, fuzzy
 msgid "Policies..."
-msgstr "Alapértelmezett irányelvek"
+msgstr "Házirendek..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/CodeFormattingPanel.cs:302
 #, fuzzy
@@ -17304,7 +17208,7 @@ msgstr "_Irányelv"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:37
 msgid "Pop stash"
-msgstr ""
+msgstr "Mentett változat visszaállítása"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:509
 msgid "Popping stash"
@@ -17364,7 +17268,7 @@ msgstr "Előző mutatása ({0})"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1266
 msgid "Prefer 'is null' for reference equality checks"
-msgstr ""
+msgstr "Az \"is null\" használata referencia-egyenlőségi ellenőrzésekhez"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1207
 #, fuzzy
@@ -17372,49 +17276,40 @@ msgid "Prefer 'this.'"
 msgstr "Tabulátor eltávolítása"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1219
-#, fuzzy
 msgid "Prefer 'var'"
-msgstr "Watch"
+msgstr "A \"var\" használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1286
-#, fuzzy
 msgid "Prefer Braces"
-msgstr "Tulajdonságok"
+msgstr "Kapcsos zárójel használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1238
-#, fuzzy
 msgid "Prefer auto properties"
-msgstr "Töréspont tulajdonságai"
+msgstr "Automatikus tulajdonságok használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1264
-#, fuzzy
 msgid "Prefer coalesce expression"
-msgstr "Feltétel-kifejezés:"
+msgstr "Összeolvasztó kifejezés használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1244
-#, fuzzy
 msgid "Prefer collection initializer"
-msgstr "MonoDevelop-ba konvertálás"
+msgstr "Gyűjtemény-inicializátor használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1263
-#, fuzzy
 msgid "Prefer conditional delegate call"
-msgstr "Feltétel-kifejezés:"
+msgstr "Feltételes delegált hívás használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1259
-#, fuzzy
 msgid "Prefer deconstructed variable declaration"
-msgstr "_Deklaráció megkeresése"
+msgstr "Dekonstruált változódeklaráció használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1249
-#, fuzzy
 msgid "Prefer explicit tuple name"
-msgstr "Explicit"
+msgstr "Kifejezett tuple-név használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1220
-#, fuzzy
 msgid "Prefer explicit type"
-msgstr "Explicit"
+msgstr "Kifejezett típus használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1214
 #, fuzzy
@@ -17422,59 +17317,52 @@ msgid "Prefer framework type"
 msgstr "Cél_név"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1252
-#, fuzzy
 msgid "Prefer inferred anonymous type member names"
-msgstr "Ugrás a következő sorra"
+msgstr "Következtetett névtelen típusú tagnevek használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1251
 msgid "Prefer inferred tuple element names"
-msgstr ""
+msgstr "Következtetett tuple-elemnevek használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1258
-#, fuzzy
 msgid "Prefer inlined variable declaration"
-msgstr "_Deklaráció megkeresése"
+msgstr "Beágyazott változódeklaráció használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1253
 msgid "Prefer local function over anonymous function"
-msgstr ""
+msgstr "Helyi függvény használata névtelen függvény helyett"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1265
 msgid "Prefer null propagation"
-msgstr ""
+msgstr "Null-terjedés használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1243
-#, fuzzy
 msgid "Prefer object initializer"
-msgstr "MonoDevelop-ba konvertálás"
+msgstr "Objektum-inicializátor használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1246
 msgid "Prefer pattern matching over 'as' with 'null' check"
-msgstr ""
+msgstr "Mintázatillesztés használata az \"as\" és \"null\" ellenőrzés helyett"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1245
 msgid "Prefer pattern matching over 'is' with 'cast' check"
-msgstr ""
+msgstr "Mintázatillesztés használata az \"is\" és cast ellenőrzés helyett"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1213
-#, fuzzy
 msgid "Prefer predefined type"
-msgstr "Referencia tábla"
+msgstr "Előre definiált típus használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1269
-#, fuzzy
 msgid "Prefer readonly"
-msgstr "Csak olvasható"
+msgstr "Readonly használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1250
-#, fuzzy
 msgid "Prefer simple 'default' expression"
-msgstr "Feltétel-kifejezés:"
+msgstr "Egyszerű \"default\" kifejezés használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1262
-#, fuzzy
 msgid "Prefer throw-expression"
-msgstr "ASP.NET beállítások"
+msgstr "Throw-kifejezés használata"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/Workbench.cs:680
 msgid "Preferences"
@@ -17573,9 +17461,8 @@ msgid "Preview:"
 msgstr "Előnézet:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/GtkNewProjectDialogBackend.UI.cs:307
-#, fuzzy
 msgid "Previous"
-msgstr "Előző mutatása ({0})"
+msgstr "Előző"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:79
 #, fuzzy
@@ -17583,13 +17470,12 @@ msgid "Previous Change"
 msgstr "Változások át_tekintése"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:68
-#, fuzzy
 msgid "Previous Error"
-msgstr "Előző könyvjelző"
+msgstr "Előző hiba"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:58
 msgid "Previous Issue in File"
-msgstr ""
+msgstr "Előző probléma a fájlban"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:184
 #, fuzzy
@@ -17674,9 +17560,8 @@ msgid "Process T4 Templates"
 msgstr "Sablon"
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:41
-#, fuzzy
 msgid "Process T4 Templates..."
-msgstr "Sablon"
+msgstr "T4 sablonok feldolgozása..."
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:42
 #, fuzzy
@@ -17691,7 +17576,7 @@ msgstr "Programfájlok"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:9
 msgid "Profile for 5 seconds"
-msgstr ""
+msgstr "Profilozás 5 másodpercig"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core/BrandingService.cs:119
 #, fuzzy
@@ -18066,9 +17951,8 @@ msgstr "Publikálás..."
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:235
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:132
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:890
-#, fuzzy
 msgid "Publish"
-msgstr "Publikálás..."
+msgstr "Közzététel"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/PublishCommand.cs:131
 #, fuzzy
@@ -18082,9 +17966,8 @@ msgid "Publish to Folder"
 msgstr "Új megoldás könyvtár"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:886
-#, fuzzy
 msgid "Publish to Folder..."
-msgstr "Könyvtár kijelölése"
+msgstr "Közzététel mappába..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Commands/PublishToFolderProfilesCommandHandler.cs:28
 msgid "Publish to {0} - {1}"
@@ -18115,9 +17998,8 @@ msgid "Push Changes"
 msgstr "Változások megtekintése"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:14
-#, fuzzy
 msgid "Push Changes..."
-msgstr "ChangeLog megtekintése..."
+msgstr "Változások küldése..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.EditRemoteDialog.cs:110
 #, fuzzy
@@ -18183,19 +18065,19 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1226
 msgid "Qualify event access with 'this'"
-msgstr ""
+msgstr "Esemény hozzáférésének minősítése \"this\"-vel"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1223
 msgid "Qualify field access with 'this'"
-msgstr ""
+msgstr "Mező hozzáférésének minősítése \"this\"-vel"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1225
 msgid "Qualify method access with 'this'"
-msgstr ""
+msgstr "Metódus hozzáférésének minősítése \"this\"-vel"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1224
 msgid "Qualify property access with 'this'"
-msgstr ""
+msgstr "Tulajdonság hozzáférésének minősítése \"this\"-vel"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/RegexElements.xml:93
 msgid "Quantifiers"
@@ -18248,7 +18130,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:101
 msgid "Quiet"
-msgstr ""
+msgstr "Csendes"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs:251
 msgid "Quit"
@@ -18459,7 +18341,7 @@ msgstr "Tabulátor eltávolítása"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:30
 msgid "Rebase to Branch..."
-msgstr ""
+msgstr "Átalapozás ágra..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:1373
 msgid "Rebasing"
@@ -18674,9 +18556,8 @@ msgstr "_Regex keresés"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:61
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:70
-#, fuzzy
 msgid "Regex Toolkit"
-msgstr "_Regex eszköztár"
+msgstr "Regex eszközkészlet"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:470
 #, fuzzy
@@ -18802,9 +18683,8 @@ msgid "Remove"
 msgstr "Eltávolítás"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:162
-#, fuzzy
 msgid "Remove All Breakpoints"
-msgstr "Töréspont törlése"
+msgstr "Összes töréspont eltávolítása"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPad.cs:338
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:136
@@ -18831,9 +18711,8 @@ msgstr "Megjegyzési feladat másolása"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:48
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:57
-#, fuzzy
 msgid "Remove Service…"
-msgstr "Tabulátor eltávolítása"
+msgstr "Szolgáltatás eltávolítása…"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:56
 #, fuzzy
@@ -18855,9 +18734,8 @@ msgid "Remove an item from the project"
 msgstr "Egy elem eltávolítása a projektből"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:182
-#, fuzzy
 msgid "Remove from Ignore List"
-msgstr "_Eltávolítás a projektből"
+msgstr "Eltávolítás a figyelmen kívül hagyottak listájáról"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:241
 #, fuzzy
@@ -18869,9 +18747,8 @@ msgid "Remove integer checks:"
 msgstr "Integer ellenőrzések eltávolítása:"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:77
-#, fuzzy
 msgid "Remove last caret"
-msgstr "A_rgumentumok bekérése"
+msgstr "Utolsó kurzor eltávolítása"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/AddRemoveMoveCommand.cs:144
 #, fuzzy
@@ -18926,9 +18803,8 @@ msgid "Remove this scope expression"
 msgstr "Töréspont törlése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:128
-#, fuzzy
 msgid "Remove trailing whitespace"
-msgstr "So_rvégi whitespace karakterek eltávolítása"
+msgstr "A sorvégi szóközök eltávolítása"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/ConnectedServices.cs:177
 #, fuzzy
@@ -19167,9 +19043,8 @@ msgid "Replacing {0}: existing file is older."
 msgstr "{0} cseréje: a létrező fájl régebbi."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:745
-#, fuzzy
 msgid "Replay Session..."
-msgstr "Cse_re..."
+msgstr "Munkamenet visszajátszása..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:303
 #, fuzzy
@@ -19244,9 +19119,8 @@ msgid "Rerun Tests"
 msgstr "Teszt futtatása"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:74
-#, fuzzy
 msgid "Rerun test"
-msgstr "Teszt futtatása"
+msgstr "Teszt újrafuttatása"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpInteractivePad.fs:433
 msgid "Reset"
@@ -19656,11 +19530,11 @@ msgstr "Célkönyvtár:"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:85
 msgid "Rotate primary caret down"
-msgstr ""
+msgstr "Elsődleges kurzor forgatása lefelé"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:89
 msgid "Rotate primary caret up"
-msgstr ""
+msgstr "Elsődleges kurzor forgatása felfelé"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.Execution/IExecutionModeSet.cs:57
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.addin.xml:178
@@ -19675,14 +19549,12 @@ msgstr "Futtatás"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:380
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:593
-#, fuzzy
 msgid "Run Code Analysis on Project"
-msgstr "ILAsm konzolos alkalmazás"
+msgstr "Kódelemzés futtatása a projekten"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:377
-#, fuzzy
 msgid "Run Code Analysis on Solution"
-msgstr "_Megoldás bezárása"
+msgstr "Kódelemzés futtatása a megoldáson"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:589
 msgid "Run Code Analysis on {0}"
@@ -19730,9 +19602,8 @@ msgid "Run Test With"
 msgstr "Megnyitás a kijelölt programmal"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:82
-#, fuzzy
 msgid "Run Test at Caret"
-msgstr "Megnyitás a kijelölt programmal"
+msgstr "Teszt futtatása a kurzornál"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:185
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:186
@@ -19746,9 +19617,8 @@ msgstr "Unit tesztek futtatása"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:48
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:240
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:59
-#, fuzzy
 msgid "Run With"
-msgstr "Megnyitás a kijelölt programmal"
+msgstr "Futtatás ezzel"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:308
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:309
@@ -19983,9 +19853,8 @@ msgid "SDK"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:27
-#, fuzzy
 msgid "SDK Locations"
-msgstr "Hely"
+msgstr "SDK-helyek"
 
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore/DotNetCoreSystemInformation.cs:141
 #, fuzzy
@@ -20066,7 +19935,7 @@ msgstr "Konfiguráció:"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/AddPackageSourceDialog.UI.cs:135
 #: ../external/xwt/Xwt/Xwt/Command.cs:72
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:123
-#, fuzzy
+
 msgid "Save"
 msgstr "M_entés"
 
@@ -20257,9 +20126,8 @@ msgid "Scientific software"
 msgstr "Tudományos alkalmazás"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:77
-#, fuzzy
 msgid "Scope"
-msgstr "Hibakeresés befejezése"
+msgstr "Hatókör"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/BasicOptionPanelWidget.cs:43
 msgid "Script name not provided"
@@ -20653,9 +20521,8 @@ msgid "Select Scaffolder"
 msgstr "Könyvtár kijelölése"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:84
-#, fuzzy
 msgid "Select Test at Caret"
-msgstr "Teszt kiválasztása a fában"
+msgstr "Teszt kijelölése a kurzornál"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.SelectEncodingsDialog.cs:53
 #, fuzzy
@@ -21299,9 +21166,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:197
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:145
-#, fuzzy
 msgid "Selection"
-msgstr "Kiválasztás"
+msgstr "Kijelölés"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:564
 msgid "Selects  the  Garbage Collector engine for Mono to use."
@@ -21318,20 +21184,19 @@ msgstr ""
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:265
 msgid "Send current file to F# Interactive"
-msgstr ""
+msgstr "Aktuális fájl küldése az F# Interactive-nek"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:279
 msgid "Send line to F# Interactive"
-msgstr ""
+msgstr "Sor küldése az F# Interactive-nek"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:286
 msgid "Send references to F# Interactive"
-msgstr ""
+msgstr "Hivatkozások küldése az F# Interactive-nek"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:272
-#, fuzzy
 msgid "Send selection to F# Interactive"
-msgstr "Ugrás a következő sorra"
+msgstr "Kijelölés küldése az F# Interactive-nek"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:266
 #, fuzzy
@@ -21383,7 +21248,7 @@ msgstr "Kiszolgáló:"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:15
 msgid "Service Capabilities"
-msgstr ""
+msgstr "Szolgáltatási képességek"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:167
 #, fuzzy
@@ -21564,7 +21429,7 @@ msgstr "Kódgenerálás"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:172
 msgid "Show Current Execution Line"
-msgstr ""
+msgstr "Aktuális végrehajtási sor megjelenítése"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:79
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:88
@@ -21644,9 +21509,8 @@ msgid "Show More"
 msgstr "Hibák megjelenítése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:620
-#, fuzzy
 msgid "Show Next"
-msgstr "Következő mutatása ({0})"
+msgstr "Következő megjelenítése"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:164
 #, fuzzy
@@ -21686,9 +21550,8 @@ msgid "Show Parameter Value"
 msgstr "Paraméterlista megjelenítése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:626
-#, fuzzy
 msgid "Show Previous"
-msgstr "Előző mutatása ({0})"
+msgstr "Előző megjelenítése"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:180
 #, fuzzy
@@ -21791,13 +21654,12 @@ msgid "Show categories"
 msgstr "Kategóriákba rendezés"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:101
-#, fuzzy
 msgid "Show completion item filters"
-msgstr "Megoldás elem _fájl"
+msgstr "Kiegészítési elemek szűrőinek megjelenítése"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:105
 msgid "Show completion list after a character is deleted"
-msgstr ""
+msgstr "Kiegészítési lista megjelenítése karakter törlése után"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:73
 #, fuzzy
@@ -21834,7 +21696,7 @@ msgstr "Megjelenítés a munkaasztali menüben"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:118
 msgid "Show inherited class members in a base class group"
-msgstr ""
+msgstr "Örökölt osztálytagok megjelenítése az alaposztály-csoportban"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:84
 #, fuzzy
@@ -21968,7 +21830,7 @@ msgstr "Érvényes fordítások megjelenítése"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:61
 msgid "Show visible glyphs for word wrap"
-msgstr ""
+msgstr "Szótörés látható jeleinek megjelenítése"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageOptionPanel.cs:45
 msgid "Show welcome page on startup"
@@ -22076,7 +21938,7 @@ msgstr "Fájl útvonala"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:118
 msgid "Skip building unmodified projects"
-msgstr ""
+msgstr "Módosítatlan projektek fordításának kihagyása"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1329
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:749
@@ -22353,7 +22215,7 @@ msgstr "Forrás"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:130
 msgid "Source Analysis"
-msgstr ""
+msgstr "Forráskód-elemzés"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/DefaultPolicyPanels.addin.xml:16
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:36
@@ -22387,9 +22249,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:150
-#, fuzzy
 msgid "Sources"
-msgstr "Forrás"
+msgstr "Források"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects.Text/TextEncoding.cs:188
 msgid "South European"
@@ -22589,7 +22450,7 @@ msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:12
 msgid "SpinDump for 5 seconds"
-msgstr ""
+msgstr "SpinDump futtatása 5 másodpercig"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Shell/GtkShellDocumentViewContainer.cs:90
 #, fuzzy
@@ -22672,7 +22533,7 @@ msgstr "_Futtatás külső konzolon"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:741
 msgid "Start Session Recorder"
-msgstr ""
+msgstr "Munkamenet-rögzítő indítása"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageCommands.cs:52
 #, fuzzy
@@ -22682,7 +22543,7 @@ msgstr "Gtk# ablak"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:304
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:279
 msgid "Start Without Debugging"
-msgstr ""
+msgstr "Indítás hibakeresés nélkül"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:63
 #, fuzzy
@@ -22714,7 +22575,7 @@ msgstr "Beillesztés a vágólapról"
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Commands.cs:29
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:6
 msgid "Start monitoring UIThread hangs"
-msgstr ""
+msgstr "Felhasználói felület szálának figyelése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:303
 msgid "Start program without debugging"
@@ -22811,7 +22672,7 @@ msgstr "A megoldást sikerült telepíteni."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:33
 msgid "Stash..."
-msgstr ""
+msgstr "Mentés..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/MergeDialog.cs:74
 msgid "Stash/unstash local changes before/after rebasing"
@@ -22872,13 +22733,12 @@ msgid "Step Over"
 msgstr "Átlépés"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:80
-#, fuzzy
 msgid "Step into external code"
-msgstr "Futtatás külső konzolban"
+msgstr "Lépés a külső kódba"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:78
 msgid "Step over properties and operators"
-msgstr ""
+msgstr "Tulajdonságok és operátorok átlépése"
 
 #: ../src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.NodeBuilders/StockIconsNodeBuilder.cs:59
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/StockIconSelectorItem.cs:13
@@ -22900,14 +22760,12 @@ msgid "Stop Debugger"
 msgstr "Hibakereső"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:132
-#, fuzzy
 msgid "Stop Debugging"
-msgstr "Hibakereső"
+msgstr "Hibakeresés leállítása"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:182
-#, fuzzy
 msgid "Stop Evaluation"
-msgstr "Kiértékelés..."
+msgstr "Kiértékelés leállítása"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:338
 msgid "Stop current build or application execution"
@@ -23104,7 +22962,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:108
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:257
 msgid "Surround With..."
-msgstr ""
+msgstr "Körülvétele..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1059
 msgid "Surrounds selection with a snippet when something is selected"
@@ -23117,7 +22975,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1052
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1053
 msgid "Switch Completion/Suggestion Mode"
-msgstr ""
+msgstr "Kiegészítési/javaslati mód váltása"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:591
 msgid "Switch active layout"
@@ -23149,9 +23007,8 @@ msgstr "Szövegszerkesztő"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:19
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:48
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:63
-#, fuzzy
 msgid "Switch to Branch"
-msgstr "Szövegszerkesztő"
+msgstr "Váltás ágra"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/TextEditorCommands.cs:121
 #, fuzzy
@@ -23394,9 +23251,8 @@ msgstr "Feladatlista"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:15
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Pads.addin.xml:34
-#, fuzzy
 msgid "Tasks"
-msgstr "Feladatlista"
+msgstr "Feladatok"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:60
 msgid "Telephony tools, to dial a number, manage PBX, ..."
@@ -24020,7 +23876,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.KeyBindingsPanel.cs:157
 msgid "The current scheme has conflicting key bindings"
-msgstr ""
+msgstr "Az aktuális séma ütköző billentyű-hozzárendeléseket tartalmaz"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:130
 #, fuzzy
@@ -25546,9 +25402,8 @@ msgid "Toggle Breakpoint"
 msgstr "Töréspont hozzáadása/törlése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1240
-#, fuzzy
 msgid "Toggle Issues"
-msgstr "Blokk kinyitás/bezárása"
+msgstr "Problémák megjelenítése/elrejtése"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:176
 msgid "Toggle _All Folds"
@@ -25580,9 +25435,8 @@ msgid "Toggle for toolbox to use full layout"
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:19
-#, fuzzy
 msgid "Toggle profiling"
-msgstr "Töréspont hozzáadása/törlése"
+msgstr "Profilozás be/ki kapcsolása"
 
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/MacToolbox.cs:357
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/Toolbox.cs:181
@@ -25822,9 +25676,8 @@ msgid "Turns on the unsupported security manager (off by default)."
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:678
-#, fuzzy
 msgid "Two Columns"
-msgstr "Oszlopok"
+msgstr "Két oszlop"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:679
 msgid "Two Editor Columns"
@@ -26345,9 +26198,8 @@ msgstr "Nincs verzió"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.NodeBuilders/PackageReferenceNode.cs:205
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore.NodeBuilders/PackageDependencyNode.cs:210
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:220
-#, fuzzy
 msgid "Update"
-msgstr "_Frissítés"
+msgstr "Frissítés"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1404
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:787
@@ -26456,9 +26308,8 @@ msgstr[1] "Webes referencia frissítése"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:125
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:373
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:223
-#, fuzzy
 msgid "Updates"
-msgstr "_Frissítés"
+msgstr "Frissítések"
 
 #: ../src/addins/MonoDevelop.Gettext/MonoDevelop.Gettext.addin.xml:32
 msgid "Updates all translation files."
@@ -26566,9 +26417,8 @@ msgid "Use Default"
 msgstr "Alapértelmezett"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1033
-#, fuzzy
 msgid "Use Selection for Find"
-msgstr "Kijelölt szöveg _nagybetűssé tétele"
+msgstr "Kijelölés használata kereséshez"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1037
 #, fuzzy
@@ -26615,34 +26465,28 @@ msgid "Use existing Makefiles"
 msgstr "A meglévő Makefile-ok használata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1367
-#, fuzzy
 msgid "Use expression body for accessors"
-msgstr "Töréspont törlése"
+msgstr "Kifejezéstörzs használata hozzáférőkhöz"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1339
-#, fuzzy
 msgid "Use expression body for constructors"
-msgstr "Kifejezés kiírása a kimenetre"
+msgstr "Kifejezéstörzs használata konstruktorokhoz"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1360
-#, fuzzy
 msgid "Use expression body for indexers"
-msgstr "Töréspont törlése"
+msgstr "Kifejezéstörzs használata indexelőkhöz"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1332
-#, fuzzy
 msgid "Use expression body for methods"
-msgstr "Töréspont törlése"
+msgstr "Kifejezéstörzs használata metódusokhoz"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1346
-#, fuzzy
 msgid "Use expression body for operators"
-msgstr "Töréspont törlése"
+msgstr "Kifejezéstörzs használata operátorokhoz"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1353
-#, fuzzy
 msgid "Use expression body for properties"
-msgstr "Töréspont törlése"
+msgstr "Kifejezéstörzs használata tulajdonságokhoz"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.GtkProjectConfigurationWidget.cs:245
 #, fuzzy
@@ -26665,9 +26509,8 @@ msgid "Use the MonoDevelop configuration:"
 msgstr "Alapértelmezett konfiguráció:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:59
-#, fuzzy
 msgid "Use the Rebase option for merging"
-msgstr "Kijelölt szöveg _nagybetűssé tétele"
+msgstr "A Rebase lehetőség használata az összeolvasztáshoz"
 
 #: ../src/addins/MonoDevelop.Autotools/Gui/MonoDevelop.Autotools.MakefileSwitchEditorWidget.cs:57
 msgid ""
@@ -26857,9 +26700,8 @@ msgid "Variable name"
 msgstr "Változó"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1203
-#, fuzzy
 msgid "Variable preferences:"
-msgstr "_Frissítő referenciák:"
+msgstr "Változó beállításai:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.CodeRefactorings/ConvertToEnum/ConvertToEnumDialog.cs:60
 #, fuzzy
@@ -27042,9 +26884,8 @@ msgid "View (Pads)"
 msgstr "Nézet:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:131
-#, fuzzy
 msgid "View Breakpoints"
-msgstr "Töréspontok"
+msgstr "Töréspontok megjelenítése"
 
 #: ../src/addins/ChangeLogAddIn/CommitDialogExtensionWidget.cs:62
 msgid "View ChangeLog..."
@@ -27075,9 +26916,8 @@ msgid "View disassembly in the {0}"
 msgstr ""
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:260
-#, fuzzy
 msgid "View..."
-msgstr "Nézet"
+msgstr "Megjelenítés..."
 
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/AssemblyBrowserWidget.cs:264
 msgid "Visibility"
@@ -27399,9 +27239,8 @@ msgid "When hit count is less than or equal to"
 msgstr "Megáll, ha a kifejezés változik"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1279
-#, fuzzy
 msgid "When on multiple lines"
-msgstr "A kódblokk az utasítás-zárójellel egy _sorban keződjön"
+msgstr "Több soron lévő esetén"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1325
 #, fuzzy
@@ -27449,7 +27288,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1233
 msgid "When variable type is apparent"
-msgstr ""
+msgstr "Amikor a változó típusa nyilvánvaló"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.DeployDialog.cs:403
 msgid "Where do you want to save this configuration?"
@@ -27753,7 +27592,7 @@ msgstr "XML szerkesztő"
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:104
 #: ../external/xwt/Xwt/Xwt/Command.cs:62
 msgid "Yes"
-msgstr ""
+msgstr "Igen"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/FileConflictResolver.cs:37
 #, fuzzy
@@ -29551,9 +29390,8 @@ msgid "copy {0}"
 msgstr "{0} megnyitása"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.GenerateType/GenerateTypeDialog.cs:284
-#, fuzzy
 msgid "default"
-msgstr "Alapértelmezett"
+msgstr "alapértelmezett"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:176
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:287
@@ -29785,9 +29623,8 @@ msgid "pkg-config folder"
 msgstr "pkg-config könyvtár"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1197
-#, fuzzy
 msgid "predefined type preferences:"
-msgstr "_Frissítő referenciák:"
+msgstr "előre definiált típus beállításai:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:210
 #, fuzzy
@@ -32969,9 +32806,9 @@ msgstr "A MonoDevelopról"
 #~ msgid "Emacs"
 #~ msgstr "GNU/Emacs"
 
-#, fuzzy
-#~ msgid "Email"
-#~ msgstr "_Email cím:"
+
+msgid "Email"
+msgstr "E-mail"
 
 #~ msgid "Email Address:"
 #~ msgstr "E-mail cím:"
@@ -34091,9 +33928,9 @@ msgstr "A MonoDevelopról"
 #~ msgid "Member list"
 #~ msgstr "Tagok"
 
-#, fuzzy
-#~ msgid "Message bubbles"
-#~ msgstr "Üzenet stílusa"
+
+msgid "Message bubbles"
+msgstr "Üzenetbuborékok"
 
 #, fuzzy
 #~ msgid "Message bubbles error count"
@@ -36032,9 +35869,9 @@ msgstr "Kész"
 #~ msgid "Source:"
 #~ msgstr "Forrás:"
 
-#, fuzzy
-#~ msgid "Spaces"
-#~ msgstr "Szóközök"
+
+msgid "Spaces"
+msgstr "Szóközök"
 
 #, fuzzy
 #~ msgid "Spacious"
@@ -37716,22 +37553,22 @@ msgstr "Összesen"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(Nincs)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Rövidítések"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Formátumváltásokhoz adjon hozzá egy visszavonási lépést"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Minden módosított fájlhoz adjon hozzá egy sort"
 
 msgid "Add to open solution"
 msgstr "Hozzáadás a nyitott megoldáshoz"
@@ -37740,85 +37577,85 @@ msgid "Add to project:"
 msgstr "Hozzáadás a projekthez:"
 
 msgid "Add…"
-msgstr ""
+msgstr "Hozzáadás…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Sor F# Interactive felé küldésekor lépjen a következő sorra"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Üzenet szövegének igazítása"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Csak mássalhangzókból (pl. sql) és/vagy nagybetűkből (pl. HTML) álló szavakat rövidítésnek tekintünk. A rövidítések felismerése a rövidítések meghatározásával javítható."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Alkalmazás a nyitott szerkesztőkre"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Névterek hozzárendelése a könyvtárak neveihez"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Források automatikus letöltése"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Frissítések automatikus keresése"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Elemek automatikus kiegészítése"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Zárójelek automatikus beszúrása"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Záró részletek automatikus beszúrása"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Megoldás megnyitásakor a csomagok automatikus visszaállítása."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "A keresési minta kis- és nagybetű-érzékenységének automatikus beállítása"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Elérhető színtémák"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Fordítás előtt"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Tallózás…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Fordíts a végrehajtás előtt"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Fordíts a tesztek futtatása előtt"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Több projekt párhuzamos fordítása"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "C# kódműveletek (refaktorálás). A művelet letiltásához vegye ki a pipát (ugyanazok a CodeActions.C#.* kulcsok, mint a GTK felületen; alapértelmezés szerint engedélyezve)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "C# kódstílus-beállítások (ugyanazokkal a Roslyn-kulcsokkal tárolva, mint a GTK felület; az élő előnézet a kiválasztott stílust mutatja)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "ChangeLog frissítési módja"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Megoldás megnyitásakor ellenőrizze a csomagfrissítéseket."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Kódrészletek"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Felhasználó által meghatározott feladatok színei #RRGGBB formátumban."
 
 msgid "Company"
-msgstr ""
+msgstr "Cég"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Fordító elérési útja"
 
 msgid "Count"
 msgstr ""
@@ -37830,334 +37667,334 @@ msgid "Create a directory for the solution"
 msgstr "Könyvtár létrehozása a megoldáshoz"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Biztonsági másolat készítése a fájlokról mentés előtt"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Alapértelmezett projektkönyvtár"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Szimbólumok definiálása:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "Ne hozzon létre ChangeLog-bejegyzéseket"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Ne tegyen semmit"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Behúzási jelölők rajzolása"
 
 msgid "Editor"
-msgstr ""
+msgstr "Szerkesztő"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Üres környezet"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Animációk engedélyezése a szövegszerkesztőben"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Automatizált tesztelés engedélyezése"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Kódautomatikus kiegészítés engedélyezése"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Műszeresítés engedélyezése"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Optimalizációk engedélyezése"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Kijelölést körülvevő billentyűk engedélyezése"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Diagnosztikai naplózás engedélyezése"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Kiértékelés"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Kiértékelési időtúllépés (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Kibővítések"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "A kibővítések a rövidítést a teljes szóhoz rendelik (pl. 'arg' → 'argument'), így a generátor 'argumenteket' olvas 'arg' helyett."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "F# fordító"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "XML sémákhoz kötött fájlkiterjesztések"
 
 msgid "File format default"
-msgstr ""
+msgstr "Alapértelmezett fájlformátum"
 
 msgid "File name"
-msgstr ""
+msgstr "Teljes név"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Širina datoteke (stolpec ravnila)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Szűrő:"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "A kiegészítési lista szűrése böngészhető tagok szerint"
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Lapos könyvtárstruktúra"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Megjegyzésblokkok alapértelmezetten becsukott állapotban"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Régiók alapértelmezett becsukása"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Túlcsordulási ellenőrzések generálása"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Nem nyilvános tagok csoportosítása a változóablakokban"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Statikus tagok csoportosítása a változóablakokban"
 
 msgid "Header text"
-msgstr ""
+msgstr "Fejléc"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Hierarchikus könyvtárstruktúra"
 
 msgid "High priority"
-msgstr ""
+msgstr "Magas prioritás"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Módosított sorok kiemelése"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Jelenlegi sor kiemelése"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Azonosítóhivatkozások kiemelése"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Egyező zárójelek kiemelése"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Módosítható kötések kiemelése a szerkesztőben (aláhúzva)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Figyelmeztetések mellőzése:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Kódrészletek felvétele a kiegészítési listába"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Kulcsszavak felvétele a kiegészítési listába"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "A szabványos fejléc beillesztése az új fájlokba"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Minden bejegyzés behúzása"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Behúzás szélessége"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Behúzás szóközökkel"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Behúzás tabulátorokkal"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Behúzási mód"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Kezdőkönyvtár"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Telepített nyelvi csomagok"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Telepített futtatókörnyezetek"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Integráció a verziókövetéssel"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Ugrás az elsőre"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "A fájl neve és az üzenetek külön sorokban"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Sorvégi"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "A futtatókörnyezet-szolgáltatás által regisztrált futtatókörnyezetek listája; az alapértelmezett a régi MonoDevelop.Ide.DefaultTargetRuntime kulccsal van tárolva."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Előző megoldás betöltése"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Dokumentumok megnyitásakor töltse be a korábbi felhasználói tulajdonságokat"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Alacsony prioritás"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "MSBuild részletessége"
 
 msgid "Macros"
-msgstr ""
+msgstr "Makrók"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "A makrók ${Tag} alakban bővülnek a dokumentációs sablonokban. A DocFood konfigurációban (Macros) tárolódnak, ugyanabban az XML-ben, amelyet a generátor olvas."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Margó és összecsukás"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Menüparancs"
 
 msgid "Message header"
-msgstr ""
+msgstr "Üzenet fejléce"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Microsoft .NET Core SDK helye"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Lejjebb"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Feljebb"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Nincs tabulátor nem tabulátor karakterek után"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Normál prioritás"
 
 msgid "On startup"
-msgstr ""
+msgstr "Indításkor"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Könyvtár megnyitása"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Kimeneti ablak"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Csomagok visszaállítása"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Csomagfrissítések"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Csomagforrások"
 
 msgid "Pad"
-msgstr ""
+msgstr "Ablak"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "A sorrend megváltoztatásához használt előtagok:"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Mentés kérése"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "A NuGet.Config olvasása/írása a NuGet.Configuration beállításain keresztül (ugyanaz a háttér, mint a GTK felületen)."
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Mentéskor formázza át a dokumentumot"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Hibákat és használati adatokat küld a MonoDevelop fejlesztéséhez."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "Véglegesítéskor ChangeLog-bejegyzés kötelező minden fájlhoz"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Visszaállítás alapértelmezésre"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Erőforrások elnevezése"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "MonoDevelop újraindítása"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Futtatás figyelmeztetések esetén is"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Összes fájl mentése"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "A sémák a MonoDevelop adatmappáján belüli XmlSchemas mappában vannak; a kiterjesztések az XmlEditor.AddIn.Options alatti Association* tulajdonságokban (ugyanúgy, mint a GTK-ban)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Oszlopvonalzó megjelenítése"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Fordítás után mutassa a hibapanelet"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Összecsukási margó megjelenítése"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Függvénytípus-aláírások megjelenítése a szerkesztőben"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Ugrás jobbra egy karakterrel"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Nem importált névterek elemeinek megjelenítése"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Sorszámok megjelenítése"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Eljárássorok elválasztóinak megjelenítése"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Séma-megjegyzések megjelenítése"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Kezdőablak megjelenítése"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Intelligens pontosvessző-elhelyezés"
 
 msgid "Solution name:"
 msgstr "A megoldás neve:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "Forrás URL-címe"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -38175,160 +38012,160 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "ColorScheme (világos) / ColorScheme-Dark (sötét) néven tárolva a MonoDevelopProperties.xml-ben, ugyanazokkal a kulcsokkal, mint a GTK felületen. A felhasználói témák a ColorThemes mappában vannak."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "DotNetCoreRuntimeFileName néven tárolva (ugyanaz a kulcs, mint a GTK-ban); módosítása újra kiértékeli a nyitott .NET Core projekteket."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Beágyazott FontProperties néven tárolva a MonoDevelopProperties.xml-ben, ugyanazokkal a kulcsokkal, mint a GTK felületen."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "A MonoDevelopProperties.xml fájlban a PackageManagementSettings alatt beágyazott tulajdonságokként tárolva, ugyanúgy, mint a GTK-ban."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Az XmlEditor.AddIn.Options alatt beágyazott tulajdonságokként tárolva, ugyanúgy, mint a GTK felületen."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "A globális házirendkészlet ChangeLogPolicy bejegyzéseként tárolva, ugyanúgy, mint a GTK-ban."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "A globális házirendkészlet DotNetNamingPolicy bejegyzéseként tárolva (Policies/UserDefault.mdpolicy.xml), ugyanúgy, mint a GTK-ban."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "A globális házirendkészlet StandardHeader bejegyzéseként tárolva (Policies/UserDefault.mdpolicy.xml), ugyanúgy, mint a GTK-ban."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "A globális házirendkészlet TextStylePolicy bejegyzéseként tárolva (ugyanazokkal a kulcsokkal, mint a GTK-ban). A MIME-típusonkénti házirendkészlet-kiválasztó fa a bővítményrendszert igényli."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "A globális házirendkészlet VersionControlPolicy bejegyzéseként tárolva, ugyanúgy, mint a GTK-ban."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "A VersionControl.config fájlban tárolva (ugyanaz, amelyet a GTK olvas; a tárolók megmaradnak)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "A régi CompletionOptionsHideAdvancedMembers kulccsal tárolva."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "A régi MonoDevelop.Debugger.DebuggingService.* kulcsokkal tárolva a MonoDevelopProperties.xml-ben."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "A régi PerformanceDiagnosticsAddIn.OutputPath kulccsal tárolva."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "A régi MonoDevelop.AnalysisCore.AnalysisEnabled_V2 és Testing.EnableUnitTestEditorIntegration kulcsokkal tárolva. A „Teljes megoldás” egy nyelvenkénti Roslyn-beállítástól függ, és addig marad letiltva, amíg a Roslyn-hivatkozás nincs bekötve."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "A régi MonoDevelop.VersionControl.Git.* kulcsokkal tárolva a MonoDevelopProperties.xml-ben."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Ugyanazokkal a nyelvenkénti Roslyn-kulcsokkal tárolva, amelyeket a GTK az OptionKey.GetPropertyName() segítségével számol ki."
 
 msgid "System"
-msgstr ""
+msgstr "Rendszer"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "A Rendszer az operációs rendszer világos/sötét beállítását követi. A régi GTK párbeszéd a telepített GTK témákat sorolta fel; az új felület ezeket a Fluent változatokhoz rendeli."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "A Tab billentyű újra behúzza a kijelölést"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Tabulátor szélessége"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tabulátorok"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Szövegfájlok formázása"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "A hibakereső belelép a kódba, és olyan függőségekben fut ki kivételre, amelyek nem részei a projektnek, például csomagokban és hivatkozásokban."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "A dokumentációs szabályok XML-ben vannak meghatározva. A teljes magyarázatért kattintson a Súgóra."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Ezek a beállítások a MonoDevelop következő indításakor lépnek érvénybe."
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Ez a beállításpanel egy bővítményből származik, és még nincs bekötve az új felületbe."
 
 msgid "Trademark"
-msgstr ""
+msgstr "Védjegy"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Figyelmeztetések kezelése hibaként"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Golyóhasználata minden bejegyzéshez"
 
 msgid "Use git for version control"
 msgstr "Git használata verziókezeléshez"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Javaslatmód használata (gépelés közben ne véglegesítsen)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Az alapértelmezett F# fordító használata"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Az alapértelmezett névtér használata minden névtér gyökereként"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "A legközelebbi ChangeLog-fájl használata"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Az új változófa-nézet használata"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Felhasználói felület nyelve"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Felhasználói felület témája"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Felhasználói XML-sémák"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "A felhasználói csomagok a LanguageBundles mappában vannak; a beépített csomagokat az IDE biztosítja."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Ütközések megtekintése"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Visual Studio-stílus (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Figyelmeztetési szint:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Figyelmeztetések"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Szótördelési mód"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Sortörés"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Azok a szavak, amelyek a kezdő „of the”-vel átrendezhetők (pl. „a list of the items”), és az előtagok, amelyek az átrendezést kiváltják."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Szavak, amelyek a generált összefoglalókban soha nem kapják a „the” előtagot (pl. „the index” csak akkor marad „the index”, ha az „index” nincs a listán)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Sorok törése 60 karakter után"
 
 msgid "_Scope:"
 msgstr ""
@@ -38337,7 +38174,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -38425,3 +38262,15 @@ msgstr "Razor nézetoldalt hoz létre."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Razor nézetindító oldalt hoz létre."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Közvetlenül szerkeszti a globális szabálykészlet fájlját (ugyanazt, amelyet a GTK Kódszabályok lapja). Szabálysorok: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "UI tervező"
+
+
+msgid "Rules"
+msgstr "Szabályok"

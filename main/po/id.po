@@ -142,17 +142,15 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1199
 msgid "'null' checking:"
-msgstr ""
+msgstr "Pemeriksaan 'null':"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1196
-#, fuzzy
 msgid "'this.' preferences:"
-msgstr "_Update referensi:"
+msgstr "Preferensi 'this.':"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1198
-#, fuzzy
 msgid "'var' preferences:"
-msgstr "_Update referensi:"
+msgstr "Preferensi 'var':"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1447
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:829
@@ -438,9 +436,8 @@ msgstr "Buat servis web ASP.NET."
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:11
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1568
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1571
-#, fuzzy
 msgid ".NET Core"
-msgstr "Tambah Sumber"
+msgstr ".NET Core"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore/DotNetCoreDevCertsTool.cs:46
 #, fuzzy
@@ -508,7 +505,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:37
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:95
 msgid ".NET Naming Policies"
-msgstr ""
+msgstr "Kebijakan penamaan .NET"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/PortableFrameworkSubsetNodeBuilder.cs:62
 msgid ".NET Portable Subset"
@@ -530,9 +527,8 @@ msgid ".NET Runtime"
 msgstr "Runtime:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:25
-#, fuzzy
 msgid ".NET Runtimes"
-msgstr "Runtime:"
+msgstr "Runtime .NET"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:272
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:283
@@ -1652,7 +1648,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:750
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:826
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Scaffolding/Scaffolders/EmptyApiControllerScaffolder.cs:34
 #, fuzzy
@@ -1668,9 +1664,8 @@ msgid "API Controller with read / write actions"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:876
-#, fuzzy
 msgid "API Documentation"
-msgstr "Dokumentasi"
+msgstr "Dokumentasi API"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Templates.addin.xml:137
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:251
@@ -2106,9 +2101,8 @@ msgstr "Rancangan Aktif"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:368
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:209
-#, fuzzy
 msgid "Active Runtime"
-msgstr "Rancangan Aktif"
+msgstr "Runtime aktif"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:490
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/EnvironmentVariableCollectionEditor.cs:67
@@ -2283,9 +2277,8 @@ msgstr "Tambah File..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:261
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:268
-#, fuzzy
 msgid "Add View..."
-msgstr "Tambah file"
+msgstr "Tambah tampilan..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:972
 #, fuzzy
@@ -2302,9 +2295,8 @@ msgid "Add _Platform Implementation..."
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/Gui/MonoDevelop.VersionControl.CommitMessageStylePanelWidget.cs:109
-#, fuzzy
 msgid "Add a blank line between messages"
-msgstr "_Masukkan baris kosong antar member"
+msgstr "Tambahkan baris kosong antar pesan"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:177
 msgid "Add a new binding for this command"
@@ -2492,9 +2484,8 @@ msgid "Add the user defined header to the top of the file"
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:179
-#, fuzzy
 msgid "Add to Ignore List"
-msgstr "Tampilkan tes terabaikan"
+msgstr "Tambahkan ke daftar abaian"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.ExtractInterface/ExtractInterfaceDialog.cs:155
 #, fuzzy
@@ -2696,9 +2687,8 @@ msgid "Advanced Settings"
 msgstr "Pengaturan Dasar"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:138
-#, fuzzy
 msgid "Advanced options"
-msgstr "Pengaturan Dasar"
+msgstr "Opsi lanjutan"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:74
 msgid "Adventure style game"
@@ -2821,7 +2811,7 @@ msgstr "Bolehkan kode '_unsafe'"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:112
 msgid "Allow implicit property evaluation and method invocation"
-msgstr ""
+msgstr "Izinkan evaluasi properti implisit dan pemanggilan metode"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:146
 msgid "Alpha updates (very often, very unstable)"
@@ -2843,18 +2833,16 @@ msgstr "Konstruksi Pergantian"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:77
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:146
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:105
-#, fuzzy
 msgid "Always"
-msgstr "Selalu ditampilkan"
+msgstr "Selalu"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:49
 msgid "Always ask for conversion"
-msgstr ""
+msgstr "Selalu tanyakan konversi"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:51
-#, fuzzy
 msgid "Always convert line endings"
-msgstr "Ke baris selanjunya"
+msgstr "Selalu konversi akhir baris"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/FileCopyMode.cs:38
 #, fuzzy
@@ -3056,7 +3044,7 @@ msgstr ""
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:146
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:211
 msgid "Any CPU"
-msgstr ""
+msgstr "CPU apa pun"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Policies.addin.xml:33
 #, fuzzy
@@ -3083,9 +3071,8 @@ msgid "App URL:"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:151
-#, fuzzy
 msgid "Appearance"
-msgstr "<b>Pola</b>"
+msgstr "Tampilan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:77
 #, fuzzy
@@ -3211,7 +3198,7 @@ msgstr "Compiler:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:371
 msgid "Apply Policy..."
-msgstr ""
+msgstr "Terapkan kebijakan..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.StashManagerDialog.cs:55
 msgid "Apply and Remove"
@@ -3488,9 +3475,8 @@ msgstr "Argumen:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:369
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:100
-#, fuzzy
 msgid "Arguments"
-msgstr "Argumen:"
+msgstr "Argumen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/AssemblyRunConfigurationEditor.cs:114
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/ProcessRunConfigurationEditor.cs:77
@@ -3538,9 +3524,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/DisplayBinding.cs:47
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/AssemblyBrowserViewContent.cs:67
-#, fuzzy
 msgid "Assembly Browser"
-msgstr "Web Browser"
+msgstr "Penjelajah assembly"
 
 #: ../src/addins/VBNetBinding/templates/AssemblyInfo.xft.xml:9
 #: ../src/addins/CSharpBinding/templates/AssemblyInfo.xft.xml:9
@@ -3634,7 +3619,7 @@ msgstr "Word processor"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:80
 msgid "Attach to Process..."
-msgstr ""
+msgstr "Lampirkan ke proses..."
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.AttachToProcessDialog.cs:44
 msgid "Attach to:"
@@ -3675,9 +3660,8 @@ msgstr "Pengarang"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:11
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:42
-#, fuzzy
 msgid "Author Information"
-msgstr "Informasi Solusi"
+msgstr "Informasi penulis"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitCommitDialogExtensionWidget.cs:88
 #, fuzzy
@@ -3700,9 +3684,8 @@ msgstr "Pengarang"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:171
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:150
-#, fuzzy
 msgid "Authors"
-msgstr "Pengarang"
+msgstr "Penulis"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.cs:390
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.AuthorSectionAccessible.cs:61
@@ -3750,23 +3733,23 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:87
 msgid "Automatically format block on }"
-msgstr ""
+msgstr "Format blok otomatis saat mengetik }"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:96
 msgid "Automatically format on paste"
-msgstr ""
+msgstr "Format otomatis saat menempel"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:92
 msgid "Automatically format on return"
-msgstr ""
+msgstr "Format otomatis saat menekan Enter"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:82
 msgid "Automatically format statement on ;"
-msgstr ""
+msgstr "Format pernyataan otomatis saat mengetik ;"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:77
 msgid "Automatically format when typing"
-msgstr ""
+msgstr "Format otomatis saat mengetik"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItemTitleTab.cs:325
 msgid "Automatically hide the pad when it loses focus"
@@ -3791,16 +3774,16 @@ msgstr ""
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:2145
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:29
 msgid "Automatically stash/unstash changes when switching branches"
-msgstr ""
+msgstr "Simpan/aktifkan kembali perubahan otomatis saat berganti cabang"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:71
 msgid "Automatically stash/unstash local changes"
-msgstr ""
+msgstr "Simpan/aktifkan kembali perubahan lokal otomatis"
 
 #: ../src/addins/MonoDevelop.GtkCore/Gui/MonoDevelop.GtkCore.Dialogs.GtkDesignerOptionsPanelWidget.cs:24
 msgid ""
 "Automatically switch to the \"GUI Builder\" layout when opening the designer"
-msgstr ""
+msgstr "Beralih otomatis ke tata letak \"GUI Builder\" saat membuka perancang"
 
 #: ../src/addins/MonoDevelop.Autotools/MonoDevelop.Autotools.addin.xml:35
 msgid "Autotools"
@@ -3882,9 +3865,8 @@ msgstr ""
 "Contoh, (\\w)\\satu menemukan karakter dobel."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.BehaviorPanel.cs:246
-#, fuzzy
 msgid "Backspace removes indentation"
-msgstr "<b>Indentasi Label</b>"
+msgstr "Backspace menghapus indentasi"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/PackageSourceViewModelChecker.cs:175
 msgid "Bad request"
@@ -4464,7 +4446,7 @@ msgstr "Semua Situasi"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:115
 msgid "Call string-conversion function on objects in variables windows"
-msgstr ""
+msgstr "Panggil fungsi konversi string pada objek di jendela variabel"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:42
 msgid "Camera tools, etc."
@@ -4553,9 +4535,8 @@ msgstr "Buka file dalam solusi ini"
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:192
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:133
 #: ../external/xwt/Xwt/Xwt/Command.cs:61
-#, fuzzy
 msgid "Cancel"
-msgstr "Pembangunan dibatalkan"
+msgstr "Batal"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/DirtyFilesDialog.cs:123
 #, fuzzy
@@ -5633,7 +5614,6 @@ msgstr "Memuat..."
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.PreviewVisualizers/PreviewVisualizerWindow.cs:63
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:479
 #: ../external/xwt/Xwt/Xwt/Command.cs:64
-#, fuzzy
 msgid "Close"
 msgstr "Tutup"
 
@@ -5780,9 +5760,8 @@ msgid "Code"
 msgstr "Source Code"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:132
-#, fuzzy
 msgid "Code Actions"
-msgstr "Aksi yang Biasa"
+msgstr "Tindakan kode"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:74
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:75
@@ -5793,14 +5772,12 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:40
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:104
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:108
-#, fuzzy
 msgid "Code Formatting"
-msgstr "Memformat"
+msgstr "Pemformatan kode"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:133
-#, fuzzy
 msgid "Code Generation"
-msgstr "Generasi Code"
+msgstr "Pembuatan kode"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:19
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:51
@@ -5810,24 +5787,20 @@ msgid "Code Navigation"
 msgstr "Navigasi"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:134
-#, fuzzy
 msgid "Code Rules"
-msgstr "Ulang Opsi/Pilihan"
+msgstr "Aturan kode"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:32
-#, fuzzy
 msgid "Code Snippets"
-msgstr "Ulang Opsi/Pilihan"
+msgstr "Cuplikan kode"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:338
-#, fuzzy
 msgid "Code Style"
-msgstr "Ulang Opsi/Pilihan"
+msgstr "Gaya kode"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1201
-#, fuzzy
 msgid "Code block preferences:"
-msgstr "Referensi dari yang Terseleksi:"
+msgstr "Preferensi blok kode:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/ProjectOperations.cs:2622
 msgid "Code completion database generation"
@@ -5861,9 +5834,8 @@ msgid "Collection to iterate through"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:153
-#, fuzzy
 msgid "Color Theme"
-msgstr "<b>Elemen</b>"
+msgstr "Tema warna"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:204
 msgid "Color themes (Visual Studio, Xamarin Studio, TextMate) "
@@ -6072,9 +6044,8 @@ msgid "Compiling resource {0} with {1}"
 msgstr "Compile sumber {0} dengan {1}"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1047
-#, fuzzy
 msgid "Complete Word"
-msgstr "Nested namespaces"
+msgstr "Lengkapi kata"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1182
 #, fuzzy
@@ -6358,9 +6329,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:93
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:190
-#, fuzzy
 msgid "Continue"
-msgstr "Konteiner"
+msgstr "Lanjutkan"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/IdeStartup.cs:657
 #, fuzzy
@@ -6392,14 +6362,12 @@ msgid "Controller name:"
 msgstr "_Ke Baris..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:256
-#, fuzzy
 msgid "Controller..."
-msgstr "_Ke Baris..."
+msgstr "Controller..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:360
-#, fuzzy
 msgid "Convert Solution Format..."
-msgstr "Pilih proyek atau solusi."
+msgstr "Konversi format solusi..."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor/SourceEditorWidget.cs:905
 #, fuzzy
@@ -6440,7 +6408,7 @@ msgstr "Ke baris selanjunya"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:978
 #: ../external/xwt/Xwt/Xwt/Command.cs:69
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:138
-#, fuzzy
+
 msgid "Copy"
 msgstr "GAndakan/_Copy"
 
@@ -6497,12 +6465,11 @@ msgid "Copying files..."
 msgstr "GAndakan file..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/AboutMonoDevelopTabPage.cs:113
-#, fuzzy
 msgid "Copyright"
-msgstr "Hak cipta:"
+msgstr "Hak cipta"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:249
-#, fuzzy
+
 msgid "Copyright:"
 msgstr "Hak cipta:"
 
@@ -7529,9 +7496,8 @@ msgid "Current Profile:"
 msgstr "Current file"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring/AnalyzeCurrentProjectHandler.cs:56
-#, fuzzy
 msgid "Current Project"
-msgstr "Hapus proyek terbaru"
+msgstr "Proyek saat ini"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:410
 #, fuzzy
@@ -7692,9 +7658,8 @@ msgstr "Buat class baru"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:686
 #: ../external/xwt/Xwt/Xwt/Command.cs:70
-#, fuzzy
 msgid "Cut"
-msgstr "Cu_t"
+msgstr "Potong"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:49
 msgid "Cut the selection"
@@ -7739,7 +7704,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/IDEStyleOptionsPanel.cs:204
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:150
 msgid "Dark"
-msgstr ""
+msgstr "Gelap"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:95
 msgid "Data visualization software"
@@ -7776,9 +7741,8 @@ msgid "Debug"
 msgstr "Debug"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:66
-#, fuzzy
 msgid "Debug All Tests"
-msgstr "Debug"
+msgstr "Debug semua tes"
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:36
 #, fuzzy
@@ -7811,9 +7775,8 @@ msgstr "File Sumber Kosong"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:63
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:477
-#, fuzzy
 msgid "Debug Test"
-msgstr "Debug"
+msgstr "Debug tes"
 
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:471
 #, fuzzy
@@ -7821,9 +7784,8 @@ msgid "Debug Test ({0})"
 msgstr "Perlihatkan Selanjutnya ({0})"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:83
-#, fuzzy
 msgid "Debug Test at Caret"
-msgstr "Debug"
+msgstr "Debug tes di kursor"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:128
 #, fuzzy
@@ -7852,9 +7814,8 @@ msgstr "Hapus proyek terbaru"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:235
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:245
-#, fuzzy
 msgid "Debug information:"
-msgstr "Masukkan informasi debug"
+msgstr "Informasi debug:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:61
 #, fuzzy
@@ -7864,9 +7825,8 @@ msgstr "Ekspresi"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:928
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:271
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:281
-#, fuzzy
 msgid "Debugger"
-msgstr "Debug"
+msgstr "Debugger"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:930
 #, fuzzy
@@ -8303,9 +8263,8 @@ msgstr "Aplikasi Tampilan Destkop dan alat Manajemen Warna"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebugCommands.cs:230
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:83
-#, fuzzy
 msgid "Detach"
-msgstr "Cari"
+msgstr "Lepaskan"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:104
 #, fuzzy
@@ -8350,7 +8309,7 @@ msgstr "Link Pengembangan"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:105
 msgid "Diagnostic"
-msgstr ""
+msgstr "Diagnostik"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:146
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:150
@@ -8499,9 +8458,8 @@ msgid "Disable Version Control for this solution"
 msgstr "Buat solusi C kosong"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Dialogs/VersionControlGeneralOptionsPanel.cs:43
-#, fuzzy
 msgid "Disable Version Control globally"
-msgstr "Kontrol Versi"
+msgstr "Nonaktifkan kontrol versi secara global"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/ViewCommandHandlers.cs:527
 #, fuzzy
@@ -8580,7 +8538,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1208
 msgid "Do not prefer 'this.'"
-msgstr ""
+msgstr "Jangan gunakan 'this.'"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CompilerOptionsPanelWidget.cs:204
 msgid "Do not reference mscorlib.dll"
@@ -8747,9 +8705,8 @@ msgstr "Dokumen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:829
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:202
-#, fuzzy
 msgid "Document List"
-msgstr "Dokumen"
+msgstr "Daftar dokumen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:153
 #, fuzzy
@@ -8841,22 +8798,20 @@ msgid "Downloads"
 msgstr "<b>Huruf</b>"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:905
-#, fuzzy
 msgid "Dump Accessibility Tree"
-msgstr "Accessibility"
+msgstr "Dump pohon aksesibilitas"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:908
-#, fuzzy
 msgid "Dump Accessibility Tree (10s)"
-msgstr "Accessibility"
+msgstr "Dump pohon aksesibilitas (10 dtk)"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:902
 msgid "Dump UI Tree"
-msgstr ""
+msgstr "Dump pohon UI"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:15
 msgid "Dump live widgets"
-msgstr ""
+msgstr "Dump widget aktif"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:201
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:192
@@ -8943,9 +8898,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:733
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ToolsCommands.cs:102
-#, fuzzy
 msgid "Edit Custom Tools..."
-msgstr "Custom policy"
+msgstr "Edit alat kustom..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:356
 #, fuzzy
@@ -9045,7 +8999,7 @@ msgstr "Elemen Regex"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1234
 msgid "Elsewhere"
-msgstr ""
+msgstr "Di tempat lain"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:28
 msgid "Email application"
@@ -9269,9 +9223,8 @@ msgid "Enable automated test support"
 msgstr "Aktifkan dukungan gettext"
 
 #: ../src/addins/MonoDevelop.DocFood/gtk-gui/MonoDevelop.DocFood.Options.OptionsPanelWidget.cs:33
-#, fuzzy
 msgid "Enable automatic documentation"
-msgstr "Hasilkan _xml dokumentasi"
+msgstr "Aktifkan dokumentasi otomatis"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.GeneralOptionsPanel.cs:172
 msgid "Enable code _folding"
@@ -9301,9 +9254,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:155
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:156
-#, fuzzy
 msgid "Enable or Disable All Breakpoints"
-msgstr "Bersihkan Semua Breakpoints"
+msgstr "Aktifkan atau nonaktifkan semua breakpoint"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:149
 #, fuzzy
@@ -9324,22 +9276,19 @@ msgstr "Aktifkan sinkronisasi referensi"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:66
 msgid "Enable source analysis of open files"
-msgstr ""
+msgstr "Aktifkan analisis sumber pada file yang terbuka"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:68
-#, fuzzy
 msgid "Enable source analysis of whole solution"
-msgstr "Tutup So_lusi"
+msgstr "Aktifkan analisis sumber untuk seluruh solusi"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:70
-#, fuzzy
 msgid "Enable text editor unit test integration"
-msgstr "Hasilkan _xml dokumentasi"
+msgstr "Aktifkan integrasi pengujian unit editor teks"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:148
-#, fuzzy
 msgid "Enable/Disable Breakpoint"
-msgstr "Bersihkan Semua Breakpoints"
+msgstr "Aktifkan/nonaktifkan breakpoint"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:169
 #, fuzzy
@@ -9405,7 +9354,7 @@ msgstr "Software teknik, seperti program CAD"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:22
 msgid "Enhance Sample output file"
-msgstr ""
+msgstr "Perkaya file keluaran contoh"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ViewCommands.cs:236
 #, fuzzy
@@ -9957,9 +9906,8 @@ msgid "Error opening file."
 msgstr "Kesalahan membaca file {0} : "
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:60
-#, fuzzy
 msgid "Error or Warning"
-msgstr "Perlihatkan Peringatan"
+msgstr "Kesalahan atau peringatan"
 
 #: ../src/addins/Xml/Editor/XmlTextEditorExtension.cs:767
 #, fuzzy
@@ -10101,9 +10049,8 @@ msgid "Errors"
 msgstr "Kesalahan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:22
-#, fuzzy
 msgid "Errors and Warnings"
-msgstr "_Abaikan peringatan:"
+msgstr "Kesalahan dan peringatan"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CustomTools/CustomToolService.cs:212
 #, fuzzy
@@ -10448,9 +10395,8 @@ msgid "Export Policies"
 msgstr "Ekspor Proyek"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:374
-#, fuzzy
 msgid "Export Policy..."
-msgstr "Eksport..."
+msgstr "Ekspor kebijakan..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.ExportSolutionDialog.cs:32
 #, fuzzy
@@ -10469,9 +10415,8 @@ msgstr "Ekspor UI ke Glade file"
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.ExpressionEvaluatorDialog.cs:20
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:168
-#, fuzzy
 msgid "Expression Evaluator"
-msgstr "Ekspresi"
+msgstr "Evaluator ekspresi"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:108
 #, fuzzy
@@ -10479,9 +10424,8 @@ msgid "Expression not supported."
 msgstr "Ekspresi"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1202
-#, fuzzy
 msgid "Expression preferences:"
-msgstr "_Update referensi:"
+msgstr "Preferensi ekspresi:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:659
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:755
@@ -10600,9 +10544,8 @@ msgstr "Integrasi Unix"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:223
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:257
-#, fuzzy
 msgid "F# Interactive"
-msgstr "Ubah nama Metode"
+msgstr "F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:121
 #, fuzzy
@@ -10610,9 +10553,8 @@ msgid "F# Script File"
 msgstr "Pilih File"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:50
-#, fuzzy
 msgid "F# Settings"
-msgstr "Pengaturan"
+msgstr "Pengaturan F#"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:125
 #, fuzzy
@@ -10751,7 +10693,7 @@ msgstr "Permainan falling blocks"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:48
 msgid "Feedback"
-msgstr ""
+msgstr "Umpan balik"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitConfigurationDialog.cs:307
 msgid "Fetch"
@@ -10793,9 +10735,8 @@ msgid "Field name"
 msgstr "Nama field:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1200
-#, fuzzy
 msgid "Field preferences:"
-msgstr "Referensi dari yang Terseleksi:"
+msgstr "Preferensi field:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:57
 #, fuzzy
@@ -11177,9 +11118,8 @@ msgid "Find Method Overloads"
 msgstr "Cari re_ferensi"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:953
-#, fuzzy
 msgid "Find Next Like Selection"
-msgstr "Cari Solusi Selanjutnya"
+msgstr "Cari berikutnya seperti pilihan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:958
 #, fuzzy
@@ -11349,31 +11289,27 @@ msgstr "_Komentar:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:13
 msgid "Fonts"
-msgstr ""
+msgstr "Font"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:83
-#, fuzzy
 msgid "For Errors"
-msgstr "Perlihatkan Kesalahan"
+msgstr "Untuk kesalahan"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:84
 msgid "For Errors and Warnings"
-msgstr ""
+msgstr "Untuk kesalahan dan peringatan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1232
-#, fuzzy
 msgid "For built-in types"
-msgstr "Tampilan Cetak"
+msgstr "Untuk jenis bawaan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1228
-#, fuzzy
 msgid "For locals, parameters and members"
-msgstr "Pencarian selesai."
+msgstr "Untuk variabel lokal, parameter, dan anggota"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1229
-#, fuzzy
 msgid "For member access expressions"
-msgstr "Ekspresi"
+msgstr "Untuk ekspresi akses anggota"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/RestoreAndUninstallNuGetPackageAction.cs:135
 msgid "Forcing a NuGet package to be removed may break the build."
@@ -11697,9 +11633,8 @@ msgstr "General"
 
 #: ../src/addins/VBNetBinding/VBNetBinding.addin.xml:33
 #: ../src/addins/AspNet/Execution/XspOptionsPanelWidget.cs:100
-#, fuzzy
 msgid "General Options"
-msgstr "<b>Opsi General</b>"
+msgstr "Opsi umum"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:378
 #, fuzzy
@@ -11742,9 +11677,8 @@ msgid "Generate Type"
 msgstr "Ubah nama Properti"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:355
-#, fuzzy
 msgid "Generate XML documentation:"
-msgstr "Hasilkan _xml dokumentasi"
+msgstr "Hasilkan dokumentasi XML:"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:170
 #, fuzzy
@@ -11989,7 +11923,7 @@ msgstr "Pilih konfigurasi target untuk setiap item solusi:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:83
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.CredentialsDialog.cs:22
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/XwtCredentialsDialog.cs:49
@@ -12090,9 +12024,8 @@ msgid "Go to Breakpoint"
 msgstr "Toggle Breakpoint"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:273
-#, fuzzy
 msgid "Go to Controller"
-msgstr "_Ke Baris..."
+msgstr "Ke controller"
 
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:72
 msgid "Go to Download Page"
@@ -12134,9 +12067,8 @@ msgid "Go to Type..."
 msgstr "Menuju Tipe..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:264
-#, fuzzy
 msgid "Go to View"
-msgstr "Pandangan yang Lebih Tua"
+msgstr "Ke tampilan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Refactoring/GotoBaseDeclarationHandler.cs:50
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/RefactoringOperationsHandler.fs:505
@@ -12219,9 +12151,8 @@ msgid "Go to end of line"
 msgstr "Ke akhir baris"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:71
-#, fuzzy
 msgid "Go to failure"
-msgstr "Ke Baris"
+msgstr "Ke kegagalan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1018
 #, fuzzy
@@ -12450,9 +12381,8 @@ msgstr "Penyunting Teks"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/CommandSearchCategory.cs:41
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:189
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:112
-#, fuzzy
 msgid "Hidden"
-msgstr "Sembunyikan"
+msgstr "Tersembunyi"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:575
 msgid "Hide"
@@ -12470,9 +12400,8 @@ msgid "Hide Categories"
 msgstr "Kategori NUnit Categories"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1229
-#, fuzzy
 msgid "Hide Current Message"
-msgstr "Memuat ulang halaman ini"
+msgstr "Sembunyikan pesan saat ini"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:83
 #, fuzzy
@@ -12496,11 +12425,11 @@ msgstr "Tinggi"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:151
 msgid "High Contrast Dark"
-msgstr ""
+msgstr "Kontras tinggi gelap"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:152
 msgid "High Contrast Light"
-msgstr ""
+msgstr "Kontras tinggi terang"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.MarkerPanel.cs:102
 #, fuzzy
@@ -13139,25 +13068,24 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:17
-#, fuzzy
 msgid "Induce Hang"
-msgstr "Drop Constraint"
+msgstr "Picu hang"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:11
 msgid "Induce Managed Crash"
-msgstr ""
+msgstr "Picu crash terkelola"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:14
 msgid "Induce Native Crash"
-msgstr ""
+msgstr "Picu crash native"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:8
 msgid "Induce UI Thread Crash"
-msgstr ""
+msgstr "Picu crash thread UI"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:97
 msgid "Info"
-msgstr ""
+msgstr "Info"
 
 #: ../external/xwt/Xwt/Xwt/MessageDialog.cs:136
 #, fuzzy
@@ -13311,7 +13239,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:73
 msgid "Insert carets at all matching"
-msgstr ""
+msgstr "Sisipkan kursor di semua kecocokan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1176
 msgid "Insert line break after the caret"
@@ -13323,9 +13251,8 @@ msgid "Insert new line"
 msgstr "Berikan Sebelum"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:69
-#, fuzzy
 msgid "Insert next matching caret"
-msgstr "Highlight tanda kurung yang _cocok"
+msgstr "Sisipkan kursor cocok berikutnya"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:483
 #, fuzzy
@@ -13516,7 +13443,7 @@ msgstr "<b>Indentasi</b>"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:737
 msgid "Instrumentation Monitor"
-msgstr ""
+msgstr "Monitor instrumentasi"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/Ide.cs:606
 msgid "Instrumentation service enabled"
@@ -13529,7 +13456,7 @@ msgstr "Enable ChangeLog integration with Version Control"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:148
 msgid "IntelliSense"
-msgstr ""
+msgstr "IntelliSense"
 
 #: ../external/nrefactory/ICSharpCode.NRefactory/Analysis/AbiComparer.cs:133
 msgid "Interafce {0} has changed."
@@ -13951,9 +13878,8 @@ msgstr "Bahasa '{0}' telah ditambahkan."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:33
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Editor.TextMate/TextMateBundleOptionsPanelWidget.cs:72
-#, fuzzy
 msgid "Language Bundles"
-msgstr "Pengaturan bahasa"
+msgstr "Paket bahasa"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Editor.TextMate.TextMateBundleOptionsPanelWidget.cs:41
 msgid ""
@@ -14057,9 +13983,8 @@ msgid "Leave empty if is set in a Razor _viewstart file"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:50
-#, fuzzy
 msgid "Leave line endings as is"
-msgstr "Encoding Tersedia:"
+msgstr "Biarkan akhir baris apa adanya"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:592
 msgid "Leave statements and member declarations on the same line"
@@ -14121,7 +14046,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:149
 #: ../external/xwt/Xwt/Xwt/ColorSelector.cs:172
 msgid "Light"
-msgstr ""
+msgstr "Terang"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:664
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/CommentTasksView.cs:119
@@ -14326,9 +14251,8 @@ msgid "Location:"
 msgstr "Lokasi:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:163
-#, fuzzy
 msgid "Lock"
-msgstr "Dock"
+msgstr "Kunci"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:199
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion/MonoDevelop.VersionControl.Subversion/SubversionRepository.cs:143
@@ -14348,7 +14272,6 @@ msgstr "Memuat..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/LogView.cs:44
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:151
-#, fuzzy
 msgid "Log"
 msgstr "Log"
 
@@ -14635,7 +14558,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:24
 msgid "Manage Branches and Remotes"
-msgstr ""
+msgstr "Kelola cabang dan remote"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:85
 #, fuzzy
@@ -14678,9 +14601,8 @@ msgid "Manage packages for the solution"
 msgstr "Simpan konfigurasi paket dalam solusi"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:41
-#, fuzzy
 msgid "Manage stashes"
-msgstr "ChangeLog Add-in"
+msgstr "Kelola stash"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/NoSourceView.cs:71
 msgid "Manage the locations used to find source files in the {0}"
@@ -14696,9 +14618,8 @@ msgid "Manifest File"
 msgstr "Nama Target"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:911
-#, fuzzy
 msgid "Mark Log"
-msgstr "Log Pesan"
+msgstr "Tandai log"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:48
 #, fuzzy
@@ -14964,7 +14885,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:27
 msgid "Merge Branch..."
-msgstr ""
+msgstr "Gabungkan cabang..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.ConflictResolutionDialog.cs:19
 #, fuzzy
@@ -15077,7 +14998,7 @@ msgstr "Tipe Mime"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:102
 msgid "Minimal"
-msgstr ""
+msgstr "Minimal"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:582
 msgid "Minimize"
@@ -15250,9 +15171,8 @@ msgid "MonoDevelop Log Directory"
 msgstr "Direktori MonoDevelop Startup"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:49
-#, fuzzy
 msgid "MonoDevelop Maintenance"
-msgstr "Paket MonoDevelop"
+msgstr "Pemeliharaan MonoDevelop"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/CustomStringTagProvider.cs:54
 msgid "MonoDevelop Startup Directory"
@@ -15336,9 +15256,8 @@ msgid "Move cursor to previous error or search match"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:81
-#, fuzzy
 msgid "Move last caret down"
-msgstr "Undo aksi terakhir"
+msgstr "Pindahkan kursor terakhir ke bawah"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1114
 msgid "Move the line or highlighted selection down"
@@ -15664,9 +15583,8 @@ msgid "Navigate"
 msgstr "Ma_ju"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:999
-#, fuzzy
 msgid "Navigate To..."
-msgstr "Navigasi"
+msgstr "Navigasi ke..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:632
 msgid "Navigate _Back"
@@ -15727,9 +15645,8 @@ msgstr "Aplikasi Network seperti web browser"
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:58
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:144
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:106
-#, fuzzy
 msgid "Never"
-msgstr "Kembali"
+msgstr "Tidak pernah"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:197
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:188
@@ -15759,9 +15676,8 @@ msgid "New BSD License"
 msgstr "Lisensi BSD baru"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:119
-#, fuzzy
 msgid "New Breakpoint…"
-msgstr "Toggle Breakpoint"
+msgstr "Breakpoint baru…"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:251
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:236
@@ -15774,9 +15690,8 @@ msgid "New Dialog..."
 msgstr "Dialog Baru..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:127
-#, fuzzy
 msgid "New Exception Catchpoint"
-msgstr "Pilihan"
+msgstr "Catchpoint pengecualian baru"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.NewFileDialog.cs:57
 #, fuzzy
@@ -15797,9 +15712,8 @@ msgid "New Format:"
 msgstr "Format file:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:123
-#, fuzzy
 msgid "New Function Breakpoint"
-msgstr "Toggle Breakpoint"
+msgstr "Breakpoint fungsi baru"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/GroupPicker.cs:128
 msgid "New Group"
@@ -15844,14 +15758,12 @@ msgid "New Project..."
 msgstr "Proy_ek Baru"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:893
-#, fuzzy
 msgid "New Scaffolding..."
-msgstr "Lokasi baru..."
+msgstr "Scaffolding baru..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:69
-#, fuzzy
 msgid "New Solution..."
-msgstr "Solusi Baru"
+msgstr "Solusi baru..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/UserTasksView.cs:126
 msgid "New Task"
@@ -15980,9 +15892,8 @@ msgstr "Daftar PAndangan"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:84
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:163
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:335
-#, fuzzy
 msgid "Next"
-msgstr "_Tip Selanjutnya"
+msgstr "Berikutnya"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:80
 #, fuzzy
@@ -15990,13 +15901,12 @@ msgid "Next Change"
 msgstr "_Jendela Selanjutnya"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:63
-#, fuzzy
 msgid "Next Error"
-msgstr "Penyunting Teks"
+msgstr "Kesalahan berikutnya"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:53
 msgid "Next Issue in File"
-msgstr ""
+msgstr "Masalah berikutnya dalam file"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageTipOfTheDaySection.cs:74
 #, fuzzy
@@ -16013,9 +15923,8 @@ msgstr "Dokumen"
 #: ../src/addins/MacPlatform/MacPlatform.cs:405
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:105
 #: ../external/xwt/Xwt/Xwt/Command.cs:63
-#, fuzzy
 msgid "No"
-msgstr "N"
+msgstr "Tidak"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Templates/CodeTranslationFileDescriptionTemplate.cs:164
 msgid "No CodeDomProvider was found for the language '{0}'."
@@ -16423,14 +16332,12 @@ msgid "Omit XML declaration"
 msgstr "Menu_ju ke deklarasi"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:78
-#, fuzzy
 msgid "On Errors"
-msgstr "Kesalahan"
+msgstr "Saat kesalahan"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:79
-#, fuzzy
 msgid "On Errors or Warnings"
-msgstr "tidak ada peringatan"
+msgstr "Saat kesalahan atau peringatan"
 
 #: ../src/addins/ChangeLogAddIn/Gui/MonoDevelop.ChangeLogAddIn.ProjectOptionPanelWidget.cs:106
 msgid "One ChangeLog in each directory"
@@ -16441,9 +16348,8 @@ msgid "One ChangeLog in the project root directory"
 msgstr "Satu ChangeLog dalam direktori pusat proyek"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:685
-#, fuzzy
 msgid "One Column"
-msgstr "Kolom"
+msgstr "Satu kolom"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:686
 #, fuzzy
@@ -16514,9 +16420,8 @@ msgid "Open Glade File"
 msgstr "_Reload File"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:888
-#, fuzzy
 msgid "Open Log Directory"
-msgstr "Direktori target:"
+msgstr "Buka direktori log"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/PackageSourcesLoadErrorWidget.UI.cs:76
 #, fuzzy
@@ -16534,14 +16439,12 @@ msgid "Open Resource Folder"
 msgstr "Buka Folder"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:45
-#, fuzzy
 msgid "Open Service Details"
-msgstr "Buka Stetic File"
+msgstr "Buka detail layanan"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:42
-#, fuzzy
 msgid "Open Service Gallery"
-msgstr "Buka Stetic File"
+msgstr "Buka galeri layanan"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.HighlightingPanel.cs:106
 #, fuzzy
@@ -16615,9 +16518,8 @@ msgid "Open {0}"
 msgstr "Membuka {0}"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageRecentProjectsList.cs:98
-#, fuzzy
 msgid "Open..."
-msgstr "Bu_ka..."
+msgstr "Buka..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Documents/DocumentManager.cs:296
 msgid "Opening {0}"
@@ -16825,9 +16727,8 @@ msgid "Output directory variable:"
 msgstr "Variabel direktori output:"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/GlobalOptionsDialog.cs:26
-#, fuzzy
 msgid "Output directory:"
-msgstr "Variabel direktori output:"
+msgstr "Direktori keluaran:"
 
 #: ../src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft/CustomSoftDebuggerEngine.cs:225
 #, fuzzy
@@ -16918,9 +16819,8 @@ msgid "P_roject version:"
 msgstr "Versi proyek:"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1607
-#, fuzzy
 msgid "Pack"
-msgstr "Paket"
+msgstr "Kemas"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/SelectReferenceDialog.cs:300
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/PackageReferencePanel.cs:97
@@ -17197,9 +17097,8 @@ msgstr "Password:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:694
 #: ../external/xwt/Xwt/Xwt/Command.cs:71
-#, fuzzy
 msgid "Paste"
-msgstr "_Paste"
+msgstr "Tempel"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:56
 #, fuzzy
@@ -17276,7 +17175,7 @@ msgstr "Paste dari clipboard"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:47
 msgid "Performance Diagnostics"
-msgstr ""
+msgstr "Diagnostik Kinerja"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/Project.cs:2037
 msgid "Performing main compilation…"
@@ -17402,7 +17301,7 @@ msgstr "Plural"
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:224
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:256
 msgid "Platform target:"
-msgstr ""
+msgstr "Target platform:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/MultiConfigItemOptionsPanel.cs:118
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/NewConfigurationDialog.cs:108
@@ -17511,9 +17410,8 @@ msgid "Policies to set or replace:"
 msgstr ""
 
 #: ../src/addins/MacPlatform/MacPlatform.cs:570
-#, fuzzy
 msgid "Policies..."
-msgstr "Compiler:"
+msgstr "Kebijakan..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/CodeFormattingPanel.cs:302
 msgid "Policy"
@@ -17536,7 +17434,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:37
 msgid "Pop stash"
-msgstr ""
+msgstr "Ambil stash"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:509
 msgid "Popping stash"
@@ -17599,7 +17497,7 @@ msgstr "Perlihatkan Sebelumnya ({0})"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1266
 msgid "Prefer 'is null' for reference equality checks"
-msgstr ""
+msgstr "Gunakan 'is null' untuk pemeriksaan kesetaraan referensi"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1207
 #, fuzzy
@@ -17607,49 +17505,40 @@ msgid "Prefer 'this.'"
 msgstr "Pindah"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1219
-#, fuzzy
 msgid "Prefer 'var'"
-msgstr "Jalur"
+msgstr "Gunakan 'var'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1286
-#, fuzzy
 msgid "Prefer Braces"
-msgstr "Preferensi"
+msgstr "Gunakan kurung kurawal"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1238
-#, fuzzy
 msgid "Prefer auto properties"
-msgstr "Bangun Properti"
+msgstr "Gunakan properti otomatis"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1264
-#, fuzzy
 msgid "Prefer coalesce expression"
-msgstr "Ekspresi"
+msgstr "Gunakan ekspresi coalesce"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1244
-#, fuzzy
 msgid "Prefer collection initializer"
-msgstr "Dari MonoDevelop"
+msgstr "Gunakan inisialisator koleksi"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1263
-#, fuzzy
 msgid "Prefer conditional delegate call"
-msgstr "Dari MonoDevelop"
+msgstr "Gunakan panggilan delegat bersyarat"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1259
-#, fuzzy
 msgid "Prefer deconstructed variable declaration"
-msgstr "Menu_ju ke deklarasi"
+msgstr "Gunakan deklarasi variabel terdekomposisi"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1249
-#, fuzzy
 msgid "Prefer explicit tuple name"
-msgstr "(subexpression)"
+msgstr "Gunakan nama tuple eksplisit"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1220
-#, fuzzy
 msgid "Prefer explicit type"
-msgstr "(subexpression)"
+msgstr "Gunakan tipe eksplisit"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1214
 #, fuzzy
@@ -17657,58 +17546,52 @@ msgid "Prefer framework type"
 msgstr "Nama Target"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1252
-#, fuzzy
 msgid "Prefer inferred anonymous type member names"
-msgstr "Ke baris selanjunya"
+msgstr "Gunakan nama anggota tipe anonim yang disimpulkan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1251
 msgid "Prefer inferred tuple element names"
-msgstr ""
+msgstr "Gunakan nama elemen tuple yang disimpulkan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1258
-#, fuzzy
 msgid "Prefer inlined variable declaration"
-msgstr "Menu_ju ke deklarasi"
+msgstr "Gunakan deklarasi variabel sebaris"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1253
 msgid "Prefer local function over anonymous function"
-msgstr ""
+msgstr "Utamakan fungsi lokal daripada fungsi anonim"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1265
 msgid "Prefer null propagation"
-msgstr ""
+msgstr "Gunakan propagasi null"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1243
-#, fuzzy
 msgid "Prefer object initializer"
-msgstr "Dari MonoDevelop"
+msgstr "Gunakan inisialisator objek"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1246
 msgid "Prefer pattern matching over 'as' with 'null' check"
-msgstr ""
+msgstr "Gunakan pencocokan pola daripada 'as' dengan pemeriksaan 'null'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1245
 msgid "Prefer pattern matching over 'is' with 'cast' check"
-msgstr ""
+msgstr "Gunakan pencocokan pola daripada 'is' dengan pemeriksaan cast"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1213
-#, fuzzy
 msgid "Prefer predefined type"
-msgstr "Tabel Referensi"
+msgstr "Gunakan tipe bawaan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1269
-#, fuzzy
 msgid "Prefer readonly"
-msgstr "Siap"
+msgstr "Gunakan readonly"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1250
 msgid "Prefer simple 'default' expression"
-msgstr ""
+msgstr "Gunakan ekspresi 'default' sederhana"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1262
-#, fuzzy
 msgid "Prefer throw-expression"
-msgstr "Opsi ASP.NET"
+msgstr "Gunakan ekspresi throw"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/Workbench.cs:680
 msgid "Preferences"
@@ -17807,9 +17690,8 @@ msgid "Preview:"
 msgstr "Preview"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/GtkNewProjectDialogBackend.UI.cs:307
-#, fuzzy
 msgid "Previous"
-msgstr "Perlihatkan Sebelumnya ({0})"
+msgstr "Sebelumnya"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:79
 #, fuzzy
@@ -17817,13 +17699,12 @@ msgid "Previous Change"
 msgstr "Lihat Perubahan"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:68
-#, fuzzy
 msgid "Previous Error"
-msgstr "Bookmark Sebelumnya"
+msgstr "Kesalahan sebelumnya"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:58
 msgid "Previous Issue in File"
-msgstr ""
+msgstr "Masalah sebelumnya dalam file"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:184
 #, fuzzy
@@ -17908,9 +17789,8 @@ msgid "Process T4 Templates"
 msgstr "Pola"
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:41
-#, fuzzy
 msgid "Process T4 Templates..."
-msgstr "Pola"
+msgstr "Proses templat T4..."
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:42
 #, fuzzy
@@ -17925,7 +17805,7 @@ msgstr "Program files"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:9
 msgid "Profile for 5 seconds"
-msgstr ""
+msgstr "Profilkan selama 5 detik"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core/BrandingService.cs:119
 #, fuzzy
@@ -18303,9 +18183,8 @@ msgstr "Publikasikan..."
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:235
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:132
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:890
-#, fuzzy
 msgid "Publish"
-msgstr "Publikasikan..."
+msgstr "Publikasikan"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/PublishCommand.cs:131
 #, fuzzy
@@ -18319,9 +18198,8 @@ msgid "Publish to Folder"
 msgstr "Tambah ke Solusi"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:886
-#, fuzzy
 msgid "Publish to Folder..."
-msgstr "Pilih Folder"
+msgstr "Publikasikan ke folder..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Commands/PublishToFolderProfilesCommandHandler.cs:28
 msgid "Publish to {0} - {1}"
@@ -18352,9 +18230,8 @@ msgid "Push Changes"
 msgstr "Lihat Perubahan"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:14
-#, fuzzy
 msgid "Push Changes..."
-msgstr "Lihat ChangeLog..."
+msgstr "Kirim perubahan..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.EditRemoteDialog.cs:110
 #, fuzzy
@@ -18420,19 +18297,19 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1226
 msgid "Qualify event access with 'this'"
-msgstr ""
+msgstr "Kualifikasi akses event dengan 'this'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1223
 msgid "Qualify field access with 'this'"
-msgstr ""
+msgstr "Kualifikasi akses field dengan 'this'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1225
 msgid "Qualify method access with 'this'"
-msgstr ""
+msgstr "Kualifikasi akses metode dengan 'this'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1224
 msgid "Qualify property access with 'this'"
-msgstr ""
+msgstr "Kualifikasi akses properti dengan 'this'"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/RegexElements.xml:93
 msgid "Quantifiers"
@@ -18485,7 +18362,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:101
 msgid "Quiet"
-msgstr ""
+msgstr "Tenang"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs:251
 msgid "Quit"
@@ -18699,7 +18576,7 @@ msgstr "Pindah"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:30
 msgid "Rebase to Branch..."
-msgstr ""
+msgstr "Rebase ke cabang..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:1373
 msgid "Rebasing"
@@ -18916,9 +18793,8 @@ msgstr "Regex Library"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:61
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:70
-#, fuzzy
 msgid "Regex Toolkit"
-msgstr "_Regex Toolkit"
+msgstr "Kotak alat regex"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:470
 #, fuzzy
@@ -18971,7 +18847,7 @@ msgstr "_Berhubungan dengan jalur output:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:167
 msgid "Release Lock"
-msgstr ""
+msgstr "Lepaskan kunci"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:425
 msgid "Release Notes:"
@@ -19046,9 +18922,8 @@ msgid "Remove"
 msgstr "Pindah"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:162
-#, fuzzy
 msgid "Remove All Breakpoints"
-msgstr "Toggle Breakpoint"
+msgstr "Hapus semua breakpoint"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPad.cs:338
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:136
@@ -19075,9 +18950,8 @@ msgstr "GAndakan comment task"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:48
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:57
-#, fuzzy
 msgid "Remove Service…"
-msgstr "Pindah"
+msgstr "Hapus layanan…"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:56
 #, fuzzy
@@ -19100,9 +18974,8 @@ msgid "Remove an item from the project"
 msgstr "_Pindahkan Dari Proyek"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:182
-#, fuzzy
 msgid "Remove from Ignore List"
-msgstr "_Pindahkan Dari Proyek"
+msgstr "Hapus dari daftar abaian"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:241
 #, fuzzy
@@ -19115,9 +18988,8 @@ msgid "Remove integer checks:"
 msgstr "Pindahkan Trigger"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:77
-#, fuzzy
 msgid "Remove last caret"
-msgstr "_Cepat untuk argumen"
+msgstr "Hapus kursor terakhir"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/AddRemoveMoveCommand.cs:144
 #, fuzzy
@@ -19173,9 +19045,8 @@ msgid "Remove this scope expression"
 msgstr "Toggle Breakpoint"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:128
-#, fuzzy
 msgid "Remove trailing whitespace"
-msgstr "Ganti Tabs menjadi Spasi"
+msgstr "Hapus spasi di akhir baris"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/ConnectedServices.cs:177
 #, fuzzy
@@ -19418,9 +19289,8 @@ msgid "Replacing {0}: existing file is older."
 msgstr "Ganti {0}: file yang sudah ada lebih tua."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:745
-#, fuzzy
 msgid "Replay Session..."
-msgstr "_Mengganti..."
+msgstr "Putar ulang sesi..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:303
 #, fuzzy
@@ -19493,9 +19363,8 @@ msgid "Rerun Tests"
 msgstr "Jalankan Tes"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:74
-#, fuzzy
 msgid "Rerun test"
-msgstr "Jalankan Tes"
+msgstr "Jalankan ulang tes"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpInteractivePad.fs:433
 msgid "Reset"
@@ -19910,11 +19779,11 @@ msgstr "Direktori target:"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:85
 msgid "Rotate primary caret down"
-msgstr ""
+msgstr "Putar kursor utama ke bawah"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:89
 msgid "Rotate primary caret up"
-msgstr ""
+msgstr "Putar kursor utama ke atas"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.Execution/IExecutionModeSet.cs:57
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.addin.xml:178
@@ -19929,14 +19798,12 @@ msgstr "Jalankan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:380
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:593
-#, fuzzy
 msgid "Run Code Analysis on Project"
-msgstr "Proyek Konsol ILAsm"
+msgstr "Jalankan analisis kode pada proyek"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:377
-#, fuzzy
 msgid "Run Code Analysis on Solution"
-msgstr "Tutup So_lusi"
+msgstr "Jalankan analisis kode pada solusi"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:589
 msgid "Run Code Analysis on {0}"
@@ -19984,9 +19851,8 @@ msgid "Run Test With"
 msgstr "Buka Dengan"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:82
-#, fuzzy
 msgid "Run Test at Caret"
-msgstr "Buka Dengan"
+msgstr "Jalankan tes di kursor"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:185
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:186
@@ -19994,16 +19860,14 @@ msgid "Run To Cursor"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:53
-#, fuzzy
 msgid "Run Unit Tests"
-msgstr "Tes Unit"
+msgstr "Jalankan tes unit"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:48
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:240
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:59
-#, fuzzy
 msgid "Run With"
-msgstr "Buka Dengan"
+msgstr "Jalankan dengan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:308
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:309
@@ -20241,9 +20105,8 @@ msgid "SDK"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:27
-#, fuzzy
 msgid "SDK Locations"
-msgstr "Lokasi"
+msgstr "Lokasi SDK"
 
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore/DotNetCoreSystemInformation.cs:141
 #, fuzzy
@@ -20324,7 +20187,6 @@ msgstr "Konfigurasi"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/AddPackageSourceDialog.UI.cs:135
 #: ../external/xwt/Xwt/Xwt/Command.cs:72
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:123
-#, fuzzy
 msgid "Save"
 msgstr "Simpan"
 
@@ -20524,9 +20386,8 @@ msgid "Scientific software"
 msgstr "Software pengetahuan alam"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:77
-#, fuzzy
 msgid "Scope"
-msgstr "Stop"
+msgstr "Cakupan"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/BasicOptionPanelWidget.cs:43
 msgid "Script name not provided"
@@ -20930,9 +20791,8 @@ msgid "Select Scaffolder"
 msgstr "Pilih Folder"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:84
-#, fuzzy
 msgid "Select Test at Caret"
-msgstr "Pilih tes dalam tree"
+msgstr "Pilih tes di kursor"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.SelectEncodingsDialog.cs:53
 #, fuzzy
@@ -21554,9 +21414,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:197
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:145
-#, fuzzy
 msgid "Selection"
-msgstr "_Pilih"
+msgstr "Pilihan"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:564
 msgid "Selects  the  Garbage Collector engine for Mono to use."
@@ -21573,20 +21432,19 @@ msgstr ""
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:265
 msgid "Send current file to F# Interactive"
-msgstr ""
+msgstr "Kirim file saat ini ke F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:279
 msgid "Send line to F# Interactive"
-msgstr ""
+msgstr "Kirim baris ke F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:286
 msgid "Send references to F# Interactive"
-msgstr ""
+msgstr "Kirim referensi ke F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:272
-#, fuzzy
 msgid "Send selection to F# Interactive"
-msgstr "Ke baris selanjunya"
+msgstr "Kirim pilihan ke F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:266
 #, fuzzy
@@ -21637,7 +21495,7 @@ msgstr "Server:"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:15
 msgid "Service Capabilities"
-msgstr ""
+msgstr "Kemampuan layanan"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:167
 #, fuzzy
@@ -21819,7 +21677,7 @@ msgstr "Generasi Code"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:172
 msgid "Show Current Execution Line"
-msgstr ""
+msgstr "Tampilkan baris eksekusi saat ini"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:79
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:88
@@ -21830,9 +21688,8 @@ msgid "Show Details"
 msgstr "Detail"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:165
-#, fuzzy
 msgid "Show Disassembly"
-msgstr "_Sign this assembly"
+msgstr "Tampilkan disassembly"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:186
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:187
@@ -21901,9 +21758,8 @@ msgid "Show More"
 msgstr "Perlihatkan Kesalahan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:620
-#, fuzzy
 msgid "Show Next"
-msgstr "Perlihatkan Selanjutnya ({0})"
+msgstr "Tampilkan berikutnya"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:164
 #, fuzzy
@@ -21943,9 +21799,8 @@ msgid "Show Parameter Value"
 msgstr "Perlihatkan Daftar Parameter"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:626
-#, fuzzy
 msgid "Show Previous"
-msgstr "Perlihatkan Sebelumnya ({0})"
+msgstr "Tampilkan sebelumnya"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:180
 #, fuzzy
@@ -22050,13 +21905,12 @@ msgid "Show categories"
 msgstr "Susun berdasarkan kategori"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:101
-#, fuzzy
 msgid "Show completion item filters"
-msgstr "Item Solusi"
+msgstr "Tampilkan filter item pelengkapan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:105
 msgid "Show completion list after a character is deleted"
-msgstr ""
+msgstr "Tampilkan daftar pelengkapan setelah karakter dihapus"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:73
 #, fuzzy
@@ -22094,7 +21948,7 @@ msgstr "Tampilkan dalam menu destkop"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:118
 msgid "Show inherited class members in a base class group"
-msgstr ""
+msgstr "Tampilkan anggota kelas yang diwariskan dalam grup kelas dasar"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:84
 #, fuzzy
@@ -22232,7 +22086,7 @@ msgstr "Tampilkan tes gagal"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:61
 msgid "Show visible glyphs for word wrap"
-msgstr ""
+msgstr "Tampilkan glif terlihat untuk pembungkusan baris"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageOptionPanel.cs:45
 msgid "Show welcome page on startup"
@@ -22342,7 +22196,7 @@ msgstr "Jalur File"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:118
 msgid "Skip building unmodified projects"
-msgstr ""
+msgstr "Lewati build proyek yang tidak diubah"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1329
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:749
@@ -22619,7 +22473,7 @@ msgstr "Sumber:"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:130
 msgid "Source Analysis"
-msgstr ""
+msgstr "Analisis Kode Sumber"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/DefaultPolicyPanels.addin.xml:16
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:36
@@ -22654,9 +22508,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:150
-#, fuzzy
 msgid "Sources"
-msgstr "Sumber:"
+msgstr "Sumber"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects.Text/TextEncoding.cs:188
 msgid "South European"
@@ -22913,7 +22766,7 @@ msgstr "Rincikan 0 pengulangan jika mungkin, atau satu (lazy ?)."
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:12
 msgid "SpinDump for 5 seconds"
-msgstr ""
+msgstr "SpinDump selama 5 detik"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Shell/GtkShellDocumentViewContainer.cs:90
 #, fuzzy
@@ -22997,7 +22850,7 @@ msgstr "Jalankan pada konsol eksternal"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:741
 msgid "Start Session Recorder"
-msgstr ""
+msgstr "Mulai perekam sesi"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageCommands.cs:52
 #, fuzzy
@@ -23007,7 +22860,7 @@ msgstr "Jendela Gtk#"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:304
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:279
 msgid "Start Without Debugging"
-msgstr ""
+msgstr "Mulai tanpa debugging"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:63
 #, fuzzy
@@ -23039,7 +22892,7 @@ msgstr "Paste dari clipboard"
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Commands.cs:29
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:6
 msgid "Start monitoring UIThread hangs"
-msgstr ""
+msgstr "Mulai pemantauan hang UIThread"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:303
 msgid "Start program without debugging"
@@ -23136,7 +22989,7 @@ msgstr "Solusi sukses di-deploy"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:33
 msgid "Stash..."
-msgstr ""
+msgstr "Stash..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/MergeDialog.cs:74
 msgid "Stash/unstash local changes before/after rebasing"
@@ -23197,13 +23050,12 @@ msgid "Step Over"
 msgstr "step Over"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:80
-#, fuzzy
 msgid "Step into external code"
-msgstr "Jalankan dalam konsol eksternal"
+msgstr "Masuk ke kode eksternal"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:78
 msgid "Step over properties and operators"
-msgstr ""
+msgstr "Lewati properti dan operator"
 
 #: ../src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.NodeBuilders/StockIconsNodeBuilder.cs:59
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/StockIconSelectorItem.cs:13
@@ -23225,14 +23077,12 @@ msgid "Stop Debugger"
 msgstr "Debug"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:132
-#, fuzzy
 msgid "Stop Debugging"
-msgstr "Debug"
+msgstr "Hentikan debugging"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:182
-#, fuzzy
 msgid "Stop Evaluation"
-msgstr "Menyimpan..."
+msgstr "Hentikan evaluasi"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:338
 msgid "Stop current build or application execution"
@@ -23430,7 +23280,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:108
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:257
 msgid "Surround With..."
-msgstr ""
+msgstr "Kelilingi dengan..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1059
 msgid "Surrounds selection with a snippet when something is selected"
@@ -23443,7 +23293,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1052
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1053
 msgid "Switch Completion/Suggestion Mode"
-msgstr ""
+msgstr "Alihkan mode pelengkapan/saran"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:591
 #, fuzzy
@@ -23475,9 +23325,8 @@ msgstr "Penyunting teks"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:19
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:48
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:63
-#, fuzzy
 msgid "Switch to Branch"
-msgstr "Penyunting teks"
+msgstr "Beralih ke cabang"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/TextEditorCommands.cs:121
 #, fuzzy
@@ -23713,7 +23562,7 @@ msgstr "Nama Target"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.BinariesZipEditorWidget.cs:140
 msgid "Target platform:"
-msgstr ""
+msgstr "Platform target:"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.FileCopyConfigurationSelector.cs:33
 msgid "Target:"
@@ -23726,9 +23575,8 @@ msgstr "Daftar Task"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:15
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Pads.addin.xml:34
-#, fuzzy
 msgid "Tasks"
-msgstr "Daftar Task"
+msgstr "Tugas"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:60
 msgid "Telephony tools, to dial a number, manage PBX, ..."
@@ -24356,7 +24204,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.KeyBindingsPanel.cs:157
 msgid "The current scheme has conflicting key bindings"
-msgstr ""
+msgstr "Tata letak kunci saat ini memiliki konflik binding."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:130
 #, fuzzy
@@ -25882,9 +25730,8 @@ msgid "Toggle Breakpoint"
 msgstr "Toggle Breakpoint"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1240
-#, fuzzy
 msgid "Toggle Issues"
-msgstr "Aksi Toggle"
+msgstr "Alihkan masalah"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:176
 #, fuzzy
@@ -25917,9 +25764,8 @@ msgid "Toggle for toolbox to use full layout"
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:19
-#, fuzzy
 msgid "Toggle profiling"
-msgstr "Toggle Breakpoint"
+msgstr "Alihkan profiling"
 
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/MacToolbox.cs:357
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/Toolbox.cs:181
@@ -26160,9 +26006,8 @@ msgid "Turns on the unsupported security manager (off by default)."
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:678
-#, fuzzy
 msgid "Two Columns"
-msgstr "Kolom"
+msgstr "Dua kolom"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:679
 msgid "Two Editor Columns"
@@ -26559,9 +26404,8 @@ msgid "Unit test '{0}' could not be loaded."
 msgstr "Tidak dapat memuat file '{0}'"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/BehaviorPanel.cs:46
-#, fuzzy
 msgid "Unix"
-msgstr "NUnit"
+msgstr "Unix"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/TextStylePolicyPanel.cs:73
 msgid "Unix / Mac"
@@ -26686,7 +26530,6 @@ msgstr "Tidak ada versi"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.NodeBuilders/PackageReferenceNode.cs:205
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore.NodeBuilders/PackageDependencyNode.cs:210
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:220
-#, fuzzy
 msgid "Update"
 msgstr "Update"
 
@@ -26798,9 +26641,8 @@ msgstr[1] "Update Referensi Web"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:125
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:373
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:223
-#, fuzzy
 msgid "Updates"
-msgstr "Update"
+msgstr "Pembaruan"
 
 #: ../src/addins/MonoDevelop.Gettext/MonoDevelop.Gettext.addin.xml:32
 msgid "Updates all translation files."
@@ -26911,9 +26753,8 @@ msgid "Use Default"
 msgstr "Default"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1033
-#, fuzzy
 msgid "Use Selection for Find"
-msgstr "_Uppercase Seleksi"
+msgstr "Gunakan pilihan untuk pencarian"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1037
 #, fuzzy
@@ -26961,33 +26802,28 @@ msgid "Use existing Makefiles"
 msgstr "Gunakan Makefile yang sudah ada"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1367
-#, fuzzy
 msgid "Use expression body for accessors"
-msgstr "Toggle Breakpoint"
+msgstr "Gunakan body ekspresi untuk aksesor"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1339
 msgid "Use expression body for constructors"
-msgstr ""
+msgstr "Gunakan body ekspresi untuk konstruktor"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1360
-#, fuzzy
 msgid "Use expression body for indexers"
-msgstr "Toggle Breakpoint"
+msgstr "Gunakan body ekspresi untuk indekser"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1332
-#, fuzzy
 msgid "Use expression body for methods"
-msgstr "Toggle Breakpoint"
+msgstr "Gunakan body ekspresi untuk metode"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1346
-#, fuzzy
 msgid "Use expression body for operators"
-msgstr "Toggle Breakpoint"
+msgstr "Gunakan body ekspresi untuk operator"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1353
-#, fuzzy
 msgid "Use expression body for properties"
-msgstr "Toggle Breakpoint"
+msgstr "Gunakan body ekspresi untuk properti"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.GtkProjectConfigurationWidget.cs:245
 #, fuzzy
@@ -27009,9 +26845,8 @@ msgid "Use the MonoDevelop configuration:"
 msgstr "Konfigurasi yang biasa:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:59
-#, fuzzy
 msgid "Use the Rebase option for merging"
-msgstr "_Uppercase Seleksi"
+msgstr "Gunakan opsi Rebase untuk penggabungan"
 
 #: ../src/addins/MonoDevelop.Autotools/Gui/MonoDevelop.Autotools.MakefileSwitchEditorWidget.cs:57
 msgid ""
@@ -27202,9 +27037,8 @@ msgid "Variable name"
 msgstr "Ubah nama Variabel"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1203
-#, fuzzy
 msgid "Variable preferences:"
-msgstr "_Update referensi:"
+msgstr "Preferensi variabel:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.CodeRefactorings/ConvertToEnum/ConvertToEnumDialog.cs:60
 #, fuzzy
@@ -27389,9 +27223,8 @@ msgid "View (Pads)"
 msgstr "PAndangan"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:131
-#, fuzzy
 msgid "View Breakpoints"
-msgstr "Toggle Breakpoint"
+msgstr "Lihat breakpoint"
 
 #: ../src/addins/ChangeLogAddIn/CommitDialogExtensionWidget.cs:62
 msgid "View ChangeLog..."
@@ -27422,9 +27255,8 @@ msgid "View disassembly in the {0}"
 msgstr ""
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:260
-#, fuzzy
 msgid "View..."
-msgstr "PAndangan"
+msgstr "Tampilan..."
 
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/AssemblyBrowserWidget.cs:264
 #, fuzzy
@@ -27747,9 +27579,8 @@ msgid "When hit count is less than or equal to"
 msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1279
-#, fuzzy
 msgid "When on multiple lines"
-msgstr "_Mulai blok kode pada baris yang sama"
+msgstr "Saat berada pada beberapa baris"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1325
 #, fuzzy
@@ -27797,7 +27628,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1233
 msgid "When variable type is apparent"
-msgstr ""
+msgstr "Saat tipe variabel jelas"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.DeployDialog.cs:403
 msgid "Where do you want to save this configuration?"
@@ -28017,7 +27848,7 @@ msgstr "XFCE Destkop"
 #: ../src/core/MonoDevelop.Ide/templates/EmptyXMLFile.xft.xml:7
 #: ../src/addins/Xml/Properties/MonoDevelop.XmlEditor.addin.xml:89
 msgid "XML"
-msgstr ""
+msgstr "XML"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Project/CodeGenerationPanel.cs:70
 #, fuzzy
@@ -28038,7 +27869,7 @@ msgstr "Memformat"
 
 #: ../src/addins/Xml/Properties/MonoDevelop.XmlEditor.addin.xml:92
 msgid "XML Schemas"
-msgstr ""
+msgstr "Skema XML"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:19
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/MimeTypeCatalog.cs:40
@@ -28103,7 +27934,7 @@ msgstr "Edit"
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:104
 #: ../external/xwt/Xwt/Xwt/Command.cs:62
 msgid "Yes"
-msgstr ""
+msgstr "Ya"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/FileConflictResolver.cs:37
 #, fuzzy
@@ -29969,9 +29800,8 @@ msgid "copy {0}"
 msgstr "Membuka {0}"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.GenerateType/GenerateTypeDialog.cs:284
-#, fuzzy
 msgid "default"
-msgstr "Default"
+msgstr "default"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:176
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:287
@@ -30203,9 +30033,8 @@ msgid "pkg-config folder"
 msgstr "pkg-config folder"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1197
-#, fuzzy
 msgid "predefined type preferences:"
-msgstr "_Update referensi:"
+msgstr "Preferensi tipe bawaan:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:210
 #, fuzzy
@@ -34384,9 +34213,9 @@ msgstr "Tentang MonoDevelop"
 #~ msgid "Max Pool Size"
 #~ msgstr "Max Pool Size"
 
-#, fuzzy
-#~ msgid "Message bubbles"
-#~ msgstr "Pesan"
+
+msgid "Message bubbles"
+msgstr "Gelembung pesan"
 
 #, fuzzy
 #~ msgid "Message bubbles error count"
@@ -36259,9 +36088,9 @@ msgstr "Siap"
 #~ msgid "Source:"
 #~ msgstr "Sumber:"
 
-#, fuzzy
-#~ msgid "Spaces"
-#~ msgstr "_Ganti"
+
+msgid "Spaces"
+msgstr "Spasi"
 
 #, fuzzy
 #~ msgid "Spacious"
@@ -37826,22 +37655,22 @@ msgstr "Total"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(Tidak ada)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Akronim"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Tambahkan langkah urungkan untuk perubahan format"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Tambahkan satu baris untuk setiap file yang diubah"
 
 msgid "Add to open solution"
 msgstr "Tambahkan ke solusi yang terbuka"
@@ -37850,85 +37679,85 @@ msgid "Add to project:"
 msgstr "Tambahkan ke proyek:"
 
 msgid "Add…"
-msgstr ""
+msgstr "Tambah…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Lanjut ke baris berikutnya saat mengirim baris ke F# Interactive"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Ratakan teks pesan"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Semua kata yang hanya terdiri dari konsonan (misalnya sql) dan/atau huruf kapital (misalnya HTML) dianggap sebagai akronim. Namun, pengenalan akronim dapat ditingkatkan dengan mendefinisikan akronim."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Terapkan ke editor yang terbuka"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Kaitkan namespace dengan nama direktori"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Unduh sumber otomatis"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Periksa pembaruan secara otomatis"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Lengkapi elemen secara otomatis"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Sisipkan kurung kurawal otomatis"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Sisipkan fragmen penutup otomatis"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Pulihkan paket otomatis saat membuka solusi"
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Tetapkan sensitivitas huruf besar/kecil pola pencarian otomatis"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Tema warna yang tersedia"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Sebelum mengompilasi"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Telusuri…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Bangun sebelum menjalankan"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Bangun sebelum menjalankan pengujian"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Bangun beberapa proyek secara paralel"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "Tindakan kode C# (refactoring). Batalkan centang pada tindakan untuk menonaktifkannya (kunci CodeActions.C#.* yang sama dengan yang ditulis UI GTK; diaktifkan secara default)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "Opsi gaya kode C# (disimpan dengan kunci Roslyn yang sama dengan yang ditulis UI GTK; pratinjau langsung menampilkan gaya yang dipilih)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "Mode pembaruan ChangeLog"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Periksa pembaruan paket saat membuka solusi"
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Cuplikan kode"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Warna untuk tugas yang ditentukan pengguna, dalam bentuk #RRGGBB."
 
 msgid "Company"
-msgstr ""
+msgstr "Perusahaan"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Jalur kompilator"
 
 msgid "Count"
 msgstr ""
@@ -37940,337 +37769,337 @@ msgid "Create a directory for the solution"
 msgstr "Buat direktori untuk solusi"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Buat salinan cadangan file sebelum menyimpan"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Direktori proyek bawaan"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Tentukan simbol:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "Jangan buat entri ChangeLog"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Tidak melakukan apa pun"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Tampilkan penanda indentasi"
 
 msgid "Editor"
-msgstr ""
+msgstr "Editor"
 
 msgid "Email"
-msgstr ""
+msgstr "Email"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Lingkungan kosong"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Aktifkan animasi di editor teks"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Aktifkan pengujian otomatis"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Aktifkan pelengkapan kode otomatis"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Aktifkan instrumentasi"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Aktifkan optimasi"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Aktifkan kunci pengeliling pilihan"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Aktifkan sebagian pencatatan diagnostik"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Evaluasi"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Batas waktu evaluasi (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Ekspansi"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Ekspansi memetakan singkatan ke kata lengkapnya (misalnya 'arg' → 'argument') sehingga generator membaca 'arguments', bukan 'arg'."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "Kompilator F#"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "Ekstensi file yang dikaitkan dengan skema XML"
 
 msgid "File format default"
-msgstr ""
+msgstr "Bawaan format file"
 
 msgid "File name"
-msgstr ""
+msgstr "Nama file"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Lebar file (kolom penggaris)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Filter"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "Filter daftar pelengkapan berdasarkan anggota yang dapat dijelajahi"
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Struktur folder datar"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Lipat komentar secara bawaan"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Lipat wilayah secara bawaan"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Hasilkan pemeriksaan luapan"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Kelompokkan anggota non-publik di jendela variabel"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Kelompokkan anggota statis di jendela variabel"
 
 msgid "Header text"
-msgstr ""
+msgstr "Teks header"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Struktur folder hierarkis"
 
 msgid "High priority"
-msgstr ""
+msgstr "Prioritas tinggi"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Sorot baris yang diubah"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Sorot baris saat ini"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Sorot referensi pengidentifikasi"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Sorot tanda kurung yang cocok"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Sorot binding yang dapat diubah di editor (digarisbawahi)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Abaikan peringatan:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Sertakan cuplikan kode dalam daftar pelengkapan"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Sertakan kata kunci dalam daftar pelengkapan"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "Sertakan header standar pada file yang baru dibuat"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Indentasi setiap entri"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Lebar indentasi"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Indentasi dengan spasi"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Indentasi dengan tab"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Mode indentasi"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Direktori awal"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Bundel bahasa yang terpasang"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Runtime yang terpasang"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Integrasikan dengan kontrol versi"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Lompat ke yang pertama"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "Simpan nama file dan pesan pada baris terpisah"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Akhir baris"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Menampilkan runtime yang terdaftar pada layanan runtime; nilai bawaan disimpan dengan kunci lama MonoDevelop.Ide.DefaultTargetRuntime."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Muat solusi sebelumnya"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Muat properti pengguna sebelumnya saat membuka dokumen"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Prioritas rendah"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "Tingkat verbositas MSBuild"
 
 msgid "Macros"
-msgstr ""
+msgstr "Makro"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Makro diperluas sebagai ${Tag} dalam templat dokumentasi. Disimpan di konfigurasi DocFood (Macros), XML yang sama dengan yang dibaca generator."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Margin dan lipatan"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Perintah menu"
 
 msgid "Message header"
-msgstr ""
+msgstr "Header pesan"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Lokasi Microsoft .NET Core SDK"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Pindah ke bawah"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Pindah ke atas"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Jangan gunakan tab setelah karakter non-tab"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Prioritas normal"
 
 msgid "On startup"
-msgstr ""
+msgstr "Saat startup"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Buka folder"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Panel keluaran"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Pemulihan paket"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Pembaruan paket"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Sumber paket"
 
 msgid "Pad"
-msgstr ""
+msgstr "Panel"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Kata awalan untuk pengurutan ulang"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Tanyakan untuk menyimpan"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "Membaca dan menulis NuGet.Config melalui NuGet.Configuration Settings (backend yang sama dengan UI GTK)."
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Format ulang dokumen saat menyimpan"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Laporkan kesalahan dan informasi penggunaan untuk membantu MonoDevelop meningkatkan pengalaman penggunaan."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "Wajibkan entri ChangeLog untuk semua file saat melakukan commit"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Kembalikan ke nilai bawaan"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Penamaan sumber daya"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "Mulai ulang MonoDevelop"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Jalankan meskipun ada peringatan"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Simpan semua file"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "Skema berada di XmlSchemas dalam folder data MonoDevelop; ekstensi disimpan sebagai properti Association* di bawah XmlEditor.AddIn.Options (sama seperti UI GTK)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Tampilkan penggaris kolom"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Tampilkan panel kesalahan setelah build"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Tampilkan margin lipatan"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Tampilkan tanda tangan jenis fungsi di editor"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Tampilkan karakter tak terlihat"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Tampilkan item dari namespace yang belum diimpor"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Tampilkan nomor baris"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Tampilkan pemisah baris prosedur"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Tampilkan anotasi skema"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Tampilkan jendela mulai"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Penempatan titik koma pintar"
 
 msgid "Solution name:"
 msgstr "Nama solusi:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "URL sumber"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -38288,160 +38117,160 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "Disimpan sebagai ColorScheme (terang) / ColorScheme-Dark (gelap) di MonoDevelopProperties.xml, dengan kunci yang sama seperti UI GTK. Tema pengguna berada di folder ColorThemes."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "Disimpan sebagai DotNetCoreRuntimeFileName (kunci yang sama dengan UI GTK); mengubahnya mengevaluasi ulang proyek .NET Core yang terbuka."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Disimpan sebagai FontProperties (bersarang) di MonoDevelopProperties.xml, dengan kunci yang sama seperti UI GTK."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "Disimpan sebagai properti bertingkat di bawah PackageManagementSettings dalam MonoDevelopProperties.xml, sama seperti UI GTK."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Disimpan sebagai properti bertingkat di bawah XmlEditor.AddIn.Options, sama seperti UI GTK."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Disimpan sebagai entri ChangeLogPolicy pada kumpulan kebijakan global, sama seperti UI GTK."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Disimpan sebagai entri DotNetNamingPolicy pada kumpulan kebijakan global (Policies/UserDefault.mdpolicy.xml), sama seperti UI GTK."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Disimpan sebagai entri StandardHeader pada kumpulan kebijakan global (Policies/UserDefault.mdpolicy.xml), sama seperti UI GTK."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Disimpan sebagai entri TextStylePolicy pada kumpulan kebijakan global (kunci sama seperti UI GTK). Pohon pemilihan kumpulan kebijakan per MIME memerlukan mesin add-in."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Disimpan sebagai entri VersionControlPolicy pada kumpulan kebijakan global, sama seperti UI GTK."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "Disimpan di VersionControl.config (berkas yang sama dengan yang dibaca UI GTK; repositori dipertahankan)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Disimpan dengan kunci lama CompletionOptionsHideAdvancedMembers."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Disimpan dengan kunci lama MonoDevelop.Debugger.DebuggingService.* dalam MonoDevelopProperties.xml."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Disimpan dengan kunci lama PerformanceDiagnosticsAddIn.OutputPath."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Disimpan dengan kunci lama MonoDevelop.AnalysisCore.AnalysisEnabled_V2 dan Testing.EnableUnitTestEditorIntegration. 'Whole solution' bergantung pada kunci opsi Roslyn per bahasa dan tetap dinonaktifkan sampai referensi Roslyn tersambung."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Disimpan dengan kunci lama MonoDevelop.VersionControl.Git.* dalam MonoDevelopProperties.xml."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Disimpan dengan kunci Roslyn per bahasa yang sama dengan yang dihitung UI GTK melalui OptionKey.GetPropertyName."
 
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "Sistem mengikuti pengaturan terang/gelap sistem operasi. Dialog GTK lama mencantumkan tema GTK yang terpasang; UI baru memetakannya ke varian Fluent."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Tombol Tab mengindentasi ulang pilihan"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Lebar tab"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tab"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Format file teks"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "Debugger akan melangkah ke kode dan memicu pengecualian pada dependensi yang tidak dianggap sebagai bagian dari proyek, seperti paket dan referensi."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "Aturan dokumentasi didefinisikan menggunakan XML. Klik Bantuan untuk penjelasan lengkap."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Preferensi ini akan berlaku saat MonoDevelop berikutnya dimulai."
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Panel opsi ini disediakan oleh add-in dan belum terhubung ke UI baru."
 
 msgid "Trademark"
-msgstr ""
+msgstr "Merek dagang"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Perlakukan peringatan sebagai kesalahan"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Gunakan poin untuk setiap entri"
 
 msgid "Use git for version control"
 msgstr "Gunakan git untuk kontrol versi"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Gunakan mode saran (jangan terapkan saat mengetik)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Gunakan kompilator F# bawaan"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Gunakan namespace bawaan sebagai akar semua namespace"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "Gunakan file ChangeLog terdekat"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Gunakan tampilan pohon variabel baru"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Bahasa antarmuka pengguna"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Tema antarmuka pengguna"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Skema XML pengguna"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "Bundel pengguna berada di folder LanguageBundles; bundel bawaan disediakan oleh IDE."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Lihat konflik"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Gaya Visual Studio (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Tingkat peringatan:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Peringatan"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Mode pemisahan kata"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Bungkus baris"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Kata yang dapat diurutkan ulang dengan awalan 'of the' (misalnya 'a list of the items') dan kata awalan yang memicu pengurutan ulang."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Kata yang tidak pernah menggunakan awalan 'the' dalam ringkasan yang dihasilkan (misalnya 'the index' hanya menjadi 'the index' jika 'index' tidak ada dalam daftar ini)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Bungkus baris pada 60 karakter"
 
 msgid "_Scope:"
 msgstr ""
@@ -38450,7 +38279,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -38538,3 +38367,15 @@ msgstr "Membuat halaman tampilan Razor."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Membuat halaman mulai tampilan Razor."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Mengedit berkas aturan global secara langsung (berkas yang sama dengan yang diedit tab Code Rules GTK). Baris aturan: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "Perancang UI"
+
+
+msgid "Rules"
+msgstr "Aturan"

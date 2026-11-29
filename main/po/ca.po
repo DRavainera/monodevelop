@@ -151,19 +151,17 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1199
 msgid "'null' checking:"
-msgstr ""
+msgstr "Comprovació de «null»:"
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1196
-#, fuzzy
 msgid "'this.' preferences:"
-msgstr "_Actualitza les referències:"
+msgstr "Preferències de «this.»:"
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1198
-#, fuzzy
 msgid "'var' preferences:"
-msgstr "_Actualitza les referències:"
+msgstr "Preferències de «var»:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1447
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:829
@@ -447,9 +445,8 @@ msgstr "Serveis web de .NET 2.0"
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:11
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1568
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1571
-#, fuzzy
 msgid ".NET Core"
-msgstr "Programa .NET"
+msgstr ".NET Core"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore/DotNetCoreDevCertsTool.cs:46
 msgid ".NET Core Certificate Manager"
@@ -1639,7 +1636,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:750
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:826
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Scaffolding/Scaffolders/EmptyApiControllerScaffolder.cs:34
 #, fuzzy
@@ -1655,9 +1652,8 @@ msgid "API Controller with read / write actions"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:876
-#, fuzzy
 msgid "API Documentation"
-msgstr "Documentació"
+msgstr "Documentació de l’API"
 
 #
 #
@@ -2285,9 +2281,8 @@ msgstr "_Afegeix fitxers..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:261
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:268
-#, fuzzy
 msgid "Add View..."
-msgstr "Afegeix fitxers"
+msgstr "Afegeix vista..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:972
 #, fuzzy
@@ -2304,9 +2299,8 @@ msgid "Add _Platform Implementation..."
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/Gui/MonoDevelop.VersionControl.CommitMessageStylePanelWidget.cs:109
-#, fuzzy
 msgid "Add a blank line between messages"
-msgstr "_Insereix línies en blanc entre els membres"
+msgstr "Afegeix una línia en blanc entre els missatges"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:177
 msgid "Add a new binding for this command"
@@ -2490,9 +2484,8 @@ msgid "Add the user defined header to the top of the file"
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:179
-#, fuzzy
 msgid "Add to Ignore List"
-msgstr "Mostra les proves ignorades"
+msgstr "Afegeix a la llista d’ignorats"
 
 #
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.ExtractInterface/ExtractInterfaceDialog.cs:155
@@ -2699,9 +2692,8 @@ msgstr "Configuració base"
 
 #
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:138
-#, fuzzy
 msgid "Advanced options"
-msgstr "Configuració base"
+msgstr "Opcions avançades"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:74
 msgid "Adventure style game"
@@ -2830,7 +2822,7 @@ msgstr "Permet codi '_unsafe'"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:112
 msgid "Allow implicit property evaluation and method invocation"
-msgstr ""
+msgstr "Permet l'avaluació implícita de propietats i la invocació de mètodes"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:146
 msgid "Alpha updates (very often, very unstable)"
@@ -2858,12 +2850,11 @@ msgstr "Sempre"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:49
 msgid "Always ask for conversion"
-msgstr ""
+msgstr "Demanar sempre la conversió"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:51
-#, fuzzy
 msgid "Always convert line endings"
-msgstr "Permet una línia per «get»"
+msgstr "Convertir sempre els finals de línia"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/FileCopyMode.cs:38
 msgid "Always copy"
@@ -3065,7 +3056,7 @@ msgstr ""
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:146
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:211
 msgid "Any CPU"
-msgstr ""
+msgstr "Qualsevol CPU"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Policies.addin.xml:33
 msgid "Apache 2.0 License"
@@ -3092,9 +3083,8 @@ msgid "App URL:"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:151
-#, fuzzy
 msgid "Appearance"
-msgstr "<b>Espai en blanc</b>"
+msgstr "Aparença"
 
 #
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:77
@@ -3224,7 +3214,7 @@ msgstr "Polítiques per defecte"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:371
 msgid "Apply Policy..."
-msgstr ""
+msgstr "Aplica la política..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.StashManagerDialog.cs:55
 msgid "Apply and Remove"
@@ -3721,9 +3711,8 @@ msgstr "Autor"
 #
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:171
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:150
-#, fuzzy
 msgid "Authors"
-msgstr "Autor"
+msgstr "Autors"
 
 #
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.cs:390
@@ -3775,29 +3764,24 @@ msgid "Automatically check for updates:"
 msgstr "_Inclou automàticament els fitxers trobats"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:87
-#, fuzzy
 msgid "Automatically format block on }"
-msgstr "_Inclou automàticament els fitxers trobats"
+msgstr "Formata els blocs automàticament amb }"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:96
-#, fuzzy
 msgid "Automatically format on paste"
-msgstr "_Inclou automàticament els fitxers trobats"
+msgstr "Formata automàticament en enganxar"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:92
-#, fuzzy
 msgid "Automatically format on return"
-msgstr "_Inclou automàticament els fitxers trobats"
+msgstr "Formata automàticament en prémer Retorn"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:82
-#, fuzzy
 msgid "Automatically format statement on ;"
-msgstr "_Inclou automàticament els fitxers trobats"
+msgstr "Formata les instruccions automàticament amb ;"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:77
-#, fuzzy
 msgid "Automatically format when typing"
-msgstr "_Inclou automàticament els fitxers trobats"
+msgstr "Formata automàticament mentre s'escriu"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItemTitleTab.cs:325
 #, fuzzy
@@ -3825,17 +3809,16 @@ msgstr "_Inclou automàticament els fitxers trobats"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:2145
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:29
 msgid "Automatically stash/unstash changes when switching branches"
-msgstr ""
+msgstr "Desa/recupera automàticament els canvis en canviar de branca"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:71
-#, fuzzy
 msgid "Automatically stash/unstash local changes"
-msgstr "_Inclou automàticament els fitxers trobats"
+msgstr "Desa/recupera automàticament els canvis locals"
 
 #: ../src/addins/MonoDevelop.GtkCore/Gui/MonoDevelop.GtkCore.Dialogs.GtkDesignerOptionsPanelWidget.cs:24
 msgid ""
 "Automatically switch to the \"GUI Builder\" layout when opening the designer"
-msgstr ""
+msgstr "Canvia automàticament a la disposició «GUI Builder» en obrir el dissenyador"
 
 #
 #: ../src/addins/MonoDevelop.Autotools/MonoDevelop.Autotools.addin.xml:35
@@ -3912,9 +3895,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.BehaviorPanel.cs:246
-#, fuzzy
 msgid "Backspace removes indentation"
-msgstr "Sagnat"
+msgstr "La tecla Retrocés elimina el sagnat"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/PackageSourceViewModelChecker.cs:175
 msgid "Bad request"
@@ -4488,7 +4470,7 @@ msgstr "Pila de trucades"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:115
 msgid "Call string-conversion function on objects in variables windows"
-msgstr ""
+msgstr "Crida la funció de conversió a cadena als objectes de les finestres de variables"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:42
 msgid "Camera tools, etc."
@@ -4579,9 +4561,8 @@ msgstr "Vés al fitxer en l'espai de treball actual"
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:192
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:133
 #: ../external/xwt/Xwt/Xwt/Command.cs:61
-#, fuzzy
 msgid "Cancel"
-msgstr "S'ha cancel·lat"
+msgstr "Cancel·la"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/DirtyFilesDialog.cs:123
 #, fuzzy
@@ -5654,7 +5635,7 @@ msgstr "S'està carregant..."
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.PreviewVisualizers/PreviewVisualizerWindow.cs:63
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:479
 #: ../external/xwt/Xwt/Xwt/Command.cs:64
-#, fuzzy
+
 msgid "Close"
 msgstr "_Tanca"
 
@@ -5795,9 +5776,8 @@ msgid "Code"
 msgstr "CodePlex"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:132
-#, fuzzy
 msgid "Code Actions"
-msgstr "Accions habituals"
+msgstr "Accions de codi"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:74
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:75
@@ -5812,7 +5792,6 @@ msgid "Code Formatting"
 msgstr "Formatació del codi"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:133
-#, fuzzy
 msgid "Code Generation"
 msgstr "Generació de codi"
 
@@ -5825,24 +5804,20 @@ msgid "Code Navigation"
 msgstr "Navegació"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:134
-#, fuzzy
 msgid "Code Rules"
-msgstr "Reinicia les opcions"
+msgstr "Regles de codi"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:32
-#, fuzzy
 msgid "Code Snippets"
-msgstr "_Mètriques del codi"
+msgstr "Fragments de codi"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:338
-#, fuzzy
 msgid "Code Style"
-msgstr "Estil del text"
+msgstr "Estil de codi"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1201
-#, fuzzy
 msgid "Code block preferences:"
-msgstr "Referències seleccionades:"
+msgstr "Preferències de bloc de codi:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/ProjectOperations.cs:2622
 msgid "Code completion database generation"
@@ -5876,9 +5851,8 @@ msgid "Collection to iterate through"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:153
-#, fuzzy
 msgid "Color Theme"
-msgstr "<b>Esquema de colors</b>"
+msgstr "Tema de color"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:204
 msgid "Color themes (Visual Studio, Xamarin Studio, TextMate) "
@@ -6094,9 +6068,8 @@ msgid "Compiling resource {0} with {1}"
 msgstr "S'està compilant el recurs {0} amb {1}"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1047
-#, fuzzy
 msgid "Complete Word"
-msgstr "Espais de nom imbricats"
+msgstr "Completa la paraula"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1182
 #, fuzzy
@@ -6379,9 +6352,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:93
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:190
-#, fuzzy
 msgid "Continue"
-msgstr "_Continua"
+msgstr "Continua"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/IdeStartup.cs:657
 #, fuzzy
@@ -6417,9 +6389,8 @@ msgid "Controller..."
 msgstr "Controlador..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:360
-#, fuzzy
 msgid "Convert Solution Format..."
-msgstr "Converteix el project o solució seleccionat a un altre format"
+msgstr "Converteix el format de la solució..."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor/SourceEditorWidget.cs:905
 #, fuzzy
@@ -6460,7 +6431,7 @@ msgstr "Permet una línia per «get»"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:978
 #: ../external/xwt/Xwt/Xwt/Command.cs:69
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:138
-#, fuzzy
+
 msgid "Copy"
 msgstr "_Copia"
 
@@ -6516,12 +6487,11 @@ msgid "Copying files..."
 msgstr "S'estan copiant els fitxers..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/AboutMonoDevelopTabPage.cs:113
-#, fuzzy
 msgid "Copyright"
-msgstr "_Copyright:"
+msgstr "Copyright"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:249
-#, fuzzy
+
 msgid "Copyright:"
 msgstr "_Copyright:"
 
@@ -7568,7 +7538,6 @@ msgid "Current Profile:"
 msgstr "Projecte actual"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring/AnalyzeCurrentProjectHandler.cs:56
-#, fuzzy
 msgid "Current Project"
 msgstr "Projecte actual"
 
@@ -7730,7 +7699,7 @@ msgstr "Crea una classe nova"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:686
 #: ../external/xwt/Xwt/Xwt/Command.cs:70
-#, fuzzy
+
 msgid "Cut"
 msgstr "Re_talla"
 
@@ -7776,7 +7745,7 @@ msgstr "D_escarta"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/IDEStyleOptionsPanel.cs:204
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:150
 msgid "Dark"
-msgstr ""
+msgstr "Fosc"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:95
 msgid "Data visualization software"
@@ -7814,9 +7783,8 @@ msgid "Debug"
 msgstr "Depura"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:66
-#, fuzzy
 msgid "Debug All Tests"
-msgstr "Depura"
+msgstr "Depura totes les proves"
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:36
 #, fuzzy
@@ -7848,9 +7816,8 @@ msgstr "Fitxer de recursos buit"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:63
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:477
-#, fuzzy
 msgid "Debug Test"
-msgstr "Depura"
+msgstr "Depura la prova"
 
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:471
 #, fuzzy
@@ -7858,9 +7825,8 @@ msgid "Debug Test ({0})"
 msgstr "Mostra el següent ({0})"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:83
-#, fuzzy
 msgid "Debug Test at Caret"
-msgstr "Depura"
+msgstr "Depura la prova al símbol d’inserció"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:128
 #, fuzzy
@@ -7888,9 +7854,8 @@ msgstr "Depura el projecte actual"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:235
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:245
-#, fuzzy
 msgid "Debug information:"
-msgstr "Inclou informació de depuració"
+msgstr "Informació de depuració:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:61
 #, fuzzy
@@ -8371,7 +8336,7 @@ msgstr "Enllaços de desenvolupament"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:105
 msgid "Diagnostic"
-msgstr ""
+msgstr "Diagnòstic"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:146
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:150
@@ -8520,9 +8485,8 @@ msgid "Disable Version Control for this solution"
 msgstr "Obté versió de la solució pare"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Dialogs/VersionControlGeneralOptionsPanel.cs:43
-#, fuzzy
 msgid "Disable Version Control globally"
-msgstr "Control de versions"
+msgstr "Desactiva el control de versions globalment"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/ViewCommandHandlers.cs:527
 #, fuzzy
@@ -8601,7 +8565,7 @@ msgstr "No ho copiïs"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1208
 msgid "Do not prefer 'this.'"
-msgstr ""
+msgstr "No preferir «this.»"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CompilerOptionsPanelWidget.cs:204
 msgid "Do not reference mscorlib.dll"
@@ -8767,9 +8731,8 @@ msgstr "Documents"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:829
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:202
-#, fuzzy
 msgid "Document List"
-msgstr "Documents"
+msgstr "Llista de documents"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:153
 #, fuzzy
@@ -8862,21 +8825,20 @@ msgid "Downloads"
 msgstr "Baixa"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:905
-#, fuzzy
 msgid "Dump Accessibility Tree"
-msgstr "_Visibilitat:"
+msgstr "Volca l’arbre d’accessibilitat"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:908
 msgid "Dump Accessibility Tree (10s)"
-msgstr ""
+msgstr "Volca l’arbre d’accessibilitat (10 s)"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:902
 msgid "Dump UI Tree"
-msgstr ""
+msgstr "Volca l’arbre d’IU"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:15
 msgid "Dump live widgets"
-msgstr ""
+msgstr "Volca els widgets actius"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:201
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:192
@@ -8961,9 +8923,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:733
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ToolsCommands.cs:102
-#, fuzzy
 msgid "Edit Custom Tools..."
-msgstr "Eina personalitzada"
+msgstr "Edita les eines personalitzades..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:356
 #, fuzzy
@@ -9066,7 +9027,7 @@ msgstr "Canvia el nom de l'esdeveniment"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1234
 msgid "Elsewhere"
-msgstr ""
+msgstr "En un altre lloc"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:28
 #, fuzzy
@@ -9290,9 +9251,8 @@ msgid "Enable automated test support"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.DocFood/gtk-gui/MonoDevelop.DocFood.Options.OptionsPanelWidget.cs:33
-#, fuzzy
 msgid "Enable automatic documentation"
-msgstr "Genera documentació _xml"
+msgstr "Activa la documentació automàtica"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.GeneralOptionsPanel.cs:172
 msgid "Enable code _folding"
@@ -9321,9 +9281,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:155
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:156
-#, fuzzy
 msgid "Enable or Disable All Breakpoints"
-msgstr "Habilita o inabilita el punt de ruptura"
+msgstr "Habilita o inhabilita tots els punts de ruptura"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:149
 #, fuzzy
@@ -9344,17 +9303,15 @@ msgstr "Habilita la sincronització de referències"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:66
 msgid "Enable source analysis of open files"
-msgstr ""
+msgstr "Activa l'anàlisi del codi font dels fitxers oberts"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:68
-#, fuzzy
 msgid "Enable source analysis of whole solution"
-msgstr "Ta_nca totes solucions"
+msgstr "Habilita l’anàlisi del codi font de tota la solució"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:70
-#, fuzzy
 msgid "Enable text editor unit test integration"
-msgstr "Genera documentació _xml"
+msgstr "Activa la integració de proves unitàries de l'editor de text"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:148
 msgid "Enable/Disable Breakpoint"
@@ -9421,7 +9378,7 @@ msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:22
 msgid "Enhance Sample output file"
-msgstr ""
+msgstr "Millora el fitxer de sortida de Sample"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ViewCommands.cs:236
 #, fuzzy
@@ -10430,9 +10387,8 @@ msgid "Export Policies"
 msgstr "Exporta el projecte"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:374
-#, fuzzy
 msgid "Export Policy..."
-msgstr "_Exporta..."
+msgstr "Exporta la política..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.ExportSolutionDialog.cs:32
 #, fuzzy
@@ -10460,9 +10416,8 @@ msgstr "Expressió:"
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1202
-#, fuzzy
 msgid "Expression preferences:"
-msgstr "_Actualitza les referències:"
+msgstr "Preferències d’expressió:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:659
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:755
@@ -10580,9 +10535,8 @@ msgstr "Configuracions"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:223
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:257
-#, fuzzy
 msgid "F# Interactive"
-msgstr "Nom de la interfície"
+msgstr "F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:121
 #, fuzzy
@@ -10590,9 +10544,8 @@ msgid "F# Script File"
 msgstr "Seleccioneu el fitxer"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:50
-#, fuzzy
 msgid "F# Settings"
-msgstr "Paquets"
+msgstr "Configuració de F#"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:125
 #, fuzzy
@@ -10732,7 +10685,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:48
 msgid "Feedback"
-msgstr ""
+msgstr "Comentaris"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitConfigurationDialog.cs:307
 msgid "Fetch"
@@ -10777,9 +10730,8 @@ msgid "Field name"
 msgstr "Camp"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1200
-#, fuzzy
 msgid "Field preferences:"
-msgstr "Referències seleccionades:"
+msgstr "Preferències de camp:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:57
 #, fuzzy
@@ -11152,9 +11104,8 @@ msgid "Find Method Overloads"
 msgstr "_Cerca referències"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:953
-#, fuzzy
 msgid "Find Next Like Selection"
-msgstr "Cerca la següent selecció"
+msgstr "Cerca la següent coincidència amb la selecció"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:958
 #, fuzzy
@@ -11321,7 +11272,7 @@ msgstr "_Comentaris:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:13
 msgid "Fonts"
-msgstr ""
+msgstr "Tipus de lletra"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:83
 msgid "For Errors"
@@ -11332,19 +11283,16 @@ msgid "For Errors and Warnings"
 msgstr "Per a errors o avisos"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1232
-#, fuzzy
 msgid "For built-in types"
-msgstr "_Mostra la visualització prèvia de la impressió"
+msgstr "Per als tipus integrats"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1228
-#, fuzzy
 msgid "For locals, parameters and members"
-msgstr "Cerca per tipus o membres"
+msgstr "Per a variables locals, paràmetres i membres"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1229
-#, fuzzy
 msgid "For member access expressions"
-msgstr "Expressions"
+msgstr "Per a expressions d’accés a membres"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/RestoreAndUninstallNuGetPackageAction.cs:135
 msgid "Forcing a NuGet package to be removed may break the build."
@@ -11712,9 +11660,8 @@ msgid "Generate Type"
 msgstr "Canvia el nom de la propietat"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:355
-#, fuzzy
 msgid "Generate XML documentation:"
-msgstr "Genera documentació _xml"
+msgstr "Genera documentació XML:"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:170
 #, fuzzy
@@ -11963,7 +11910,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:83
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.CredentialsDialog.cs:22
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/XwtCredentialsDialog.cs:49
@@ -12065,9 +12012,8 @@ msgid "Go to Breakpoint"
 msgstr "Punts de ruptura"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:273
-#, fuzzy
 msgid "Go to Controller"
-msgstr "Controlador..."
+msgstr "Vés al controlador"
 
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:72
 #, fuzzy
@@ -12109,9 +12055,8 @@ msgid "Go to Type..."
 msgstr "Vés al tipus..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:264
-#, fuzzy
 msgid "Go to View"
-msgstr "Visualitza"
+msgstr "Vés a la vista"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Refactoring/GotoBaseDeclarationHandler.cs:50
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/RefactoringOperationsHandler.fs:505
@@ -12444,9 +12389,8 @@ msgid "Hide Categories"
 msgstr "Categories:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1229
-#, fuzzy
 msgid "Hide Current Message"
-msgstr "Torna a carregar la pàgina actual"
+msgstr "Amaga el missatge actual"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:83
 #, fuzzy
@@ -12470,11 +12414,11 @@ msgstr "Alt"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:151
 msgid "High Contrast Dark"
-msgstr ""
+msgstr "Contraste alt (fosc)"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:152
 msgid "High Contrast Light"
-msgstr ""
+msgstr "Contraste alt (clar)"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.MarkerPanel.cs:102
 msgid "Highlight _current line"
@@ -13108,25 +13052,24 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:17
-#, fuzzy
 msgid "Induce Hang"
-msgstr "Restricció"
+msgstr "Provoca un penjament"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:11
 msgid "Induce Managed Crash"
-msgstr ""
+msgstr "Provoca un error de codi gestionat"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:14
 msgid "Induce Native Crash"
-msgstr ""
+msgstr "Provoca un error natiu"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:8
 msgid "Induce UI Thread Crash"
-msgstr ""
+msgstr "Provoca un error del fil d’IU"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:97
 msgid "Info"
-msgstr ""
+msgstr "Informació"
 
 #: ../external/xwt/Xwt/Xwt/MessageDialog.cs:136
 #, fuzzy
@@ -13279,7 +13222,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:73
 msgid "Insert carets at all matching"
-msgstr ""
+msgstr "Insereix símbols d’inserció a totes les coincidències"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1176
 msgid "Insert line break after the caret"
@@ -13290,9 +13233,8 @@ msgid "Insert new line"
 msgstr "Insereix una línia nova"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:69
-#, fuzzy
 msgid "Insert next matching caret"
-msgstr "_Insereix la clau coincident"
+msgstr "Insereix el següent símbol d’inserció coincident"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:483
 #, fuzzy
@@ -13499,7 +13441,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:148
 msgid "IntelliSense"
-msgstr ""
+msgstr "IntelliSense"
 
 #: ../external/nrefactory/ICSharpCode.NRefactory/Analysis/AbiComparer.cs:133
 msgid "Interafce {0} has changed."
@@ -13911,9 +13853,8 @@ msgstr "L'operació s'ha completat amb èxit."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:33
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Editor.TextMate/TextMateBundleOptionsPanelWidget.cs:72
-#, fuzzy
 msgid "Language Bundles"
-msgstr "Paquets"
+msgstr "Paquets d’idioma"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Editor.TextMate.TextMateBundleOptionsPanelWidget.cs:41
 msgid ""
@@ -14018,9 +13959,8 @@ msgid "Leave empty if is set in a Razor _viewstart file"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:50
-#, fuzzy
 msgid "Leave line endings as is"
-msgstr "_Finals de línies:"
+msgstr "Deixa els finals de línia tal com estan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:592
 msgid "Leave statements and member declarations on the same line"
@@ -14081,7 +14021,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:149
 #: ../external/xwt/Xwt/Xwt/ColorSelector.cs:172
 msgid "Light"
-msgstr ""
+msgstr "Clar"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:664
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/CommentTasksView.cs:119
@@ -14311,7 +14251,7 @@ msgstr "S'està desplegant {0}..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/LogView.cs:44
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:151
-#, fuzzy
+
 msgid "Log"
 msgstr "_Registre"
 
@@ -14588,7 +14528,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:24
 msgid "Manage Branches and Remotes"
-msgstr ""
+msgstr "Gestiona les branques i els remots"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:85
 #, fuzzy
@@ -14634,9 +14574,8 @@ msgstr ""
 "Seleccioneu una configuració de l'objectiu per cada element de la solució:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:41
-#, fuzzy
 msgid "Manage stashes"
-msgstr "Gestiona els complements"
+msgstr "Gestiona els stashes"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/NoSourceView.cs:71
 msgid "Manage the locations used to find source files in the {0}"
@@ -14652,9 +14591,8 @@ msgid "Manifest File"
 msgstr "Fitxer objectiu"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:911
-#, fuzzy
 msgid "Mark Log"
-msgstr "Registre de missatges"
+msgstr "Marca el registre"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:48
 #, fuzzy
@@ -14876,7 +14814,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:27
 msgid "Merge Branch..."
-msgstr ""
+msgstr "Fusiona la branca..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.ConflictResolutionDialog.cs:19
 #, fuzzy
@@ -14988,9 +14926,8 @@ msgid "Mime types"
 msgstr "Tipus MIME"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:102
-#, fuzzy
 msgid "Minimal"
-msgstr "_Minimitza"
+msgstr "Mínim"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:582
 #, fuzzy
@@ -15239,9 +15176,8 @@ msgid "Move cursor to previous error or search match"
 msgstr "Mou el cursor a l'error anterior o cerca una coincidència"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:81
-#, fuzzy
 msgid "Move last caret down"
-msgstr "Desfés l'última acció"
+msgstr "Baixa l’últim símbol d’inserció"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1114
 msgid "Move the line or highlighted selection down"
@@ -15650,9 +15586,8 @@ msgid "New BSD License"
 msgstr "Nova llicència BSD"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:119
-#, fuzzy
 msgid "New Breakpoint…"
-msgstr "Punt de ruptura nou..."
+msgstr "Nou punt de ruptura…"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:251
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:236
@@ -15665,9 +15600,8 @@ msgid "New Dialog..."
 msgstr "Diàleg nou..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:127
-#, fuzzy
 msgid "New Exception Catchpoint"
-msgstr "S'ha capturat una excepció"
+msgstr "Nou punt de captura d’excepcions"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.NewFileDialog.cs:57
 msgid "New File"
@@ -15686,9 +15620,8 @@ msgid "New Format:"
 msgstr "Format nou:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:123
-#, fuzzy
 msgid "New Function Breakpoint"
-msgstr "Punt de ruptura nou..."
+msgstr "Nou punt de ruptura de funció"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/GroupPicker.cs:128
 msgid "New Group"
@@ -15732,14 +15665,12 @@ msgstr "Projecte nou"
 
 #
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:893
-#, fuzzy
 msgid "New Scaffolding..."
-msgstr "Locale nou..."
+msgstr "Nou scaffolding..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:69
-#, fuzzy
 msgid "New Solution..."
-msgstr "S_olució..."
+msgstr "Nova solució..."
 
 #
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/UserTasksView.cs:126
@@ -15872,9 +15803,8 @@ msgstr "Línies noves"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:84
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:163
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:335
-#, fuzzy
 msgid "Next"
-msgstr "Consell _següent"
+msgstr "Següent"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:80
 #, fuzzy
@@ -15882,13 +15812,12 @@ msgid "Next Change"
 msgstr "Línia següent"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:63
-#, fuzzy
 msgid "Next Error"
-msgstr "Editor de text"
+msgstr "Error següent"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:53
 msgid "Next Issue in File"
-msgstr ""
+msgstr "Següent problema del fitxer"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageTipOfTheDaySection.cs:74
 #, fuzzy
@@ -15905,9 +15834,8 @@ msgstr "_Formata el document"
 #: ../src/addins/MacPlatform/MacPlatform.cs:405
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:105
 #: ../external/xwt/Xwt/Xwt/Command.cs:63
-#, fuzzy
 msgid "No"
-msgstr "Cap"
+msgstr "No"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Templates/CodeTranslationFileDescriptionTemplate.cs:164
 msgid "No CodeDomProvider was found for the language '{0}'."
@@ -16300,29 +16228,25 @@ msgid "Omit XML declaration"
 msgstr "_Vés a la declaració"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:78
-#, fuzzy
 msgid "On Errors"
-msgstr "{0} error"
+msgstr "En errors"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:79
-#, fuzzy
 msgid "On Errors or Warnings"
-msgstr "Ignora advertiments"
+msgstr "En errors o advertiments"
 
 #
 #: ../src/addins/ChangeLogAddIn/Gui/MonoDevelop.ChangeLogAddIn.ProjectOptionPanelWidget.cs:106
-#, fuzzy
 msgid "One ChangeLog in each directory"
-msgstr "Insereix entrada al ChangeLog"
+msgstr "Un ChangeLog a cada directorio"
 
 #: ../src/addins/ChangeLogAddIn/Gui/MonoDevelop.ChangeLogAddIn.ProjectOptionPanelWidget.cs:85
 msgid "One ChangeLog in the project root directory"
-msgstr ""
+msgstr "Un ChangeLog al directori arrel del projecte"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:685
-#, fuzzy
 msgid "One Column"
-msgstr "Columnes"
+msgstr "Una columna"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:686
 msgid "One Editor Column"
@@ -16388,9 +16312,8 @@ msgid "Open Glade File"
 msgstr "Fitxer del Glade"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:888
-#, fuzzy
 msgid "Open Log Directory"
-msgstr "Directori arrel"
+msgstr "Obre el directori de registre"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/PackageSourcesLoadErrorWidget.UI.cs:76
 #, fuzzy
@@ -16408,13 +16331,12 @@ msgid "Open Resource Folder"
 msgstr "_Obre la carpeta"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:45
-#, fuzzy
 msgid "Open Service Details"
-msgstr "Detalls"
+msgstr "Obre els detalls del servei"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:42
 msgid "Open Service Gallery"
-msgstr ""
+msgstr "Obre la galeria de serveis"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.HighlightingPanel.cs:106
 #, fuzzy
@@ -16485,7 +16407,7 @@ msgid "Open {0}"
 msgstr "S'està obrint {0}"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageRecentProjectsList.cs:98
-#, fuzzy
+
 msgid "Open..."
 msgstr "_Obre..."
 
@@ -16691,9 +16613,8 @@ msgid "Output directory variable:"
 msgstr "Variable del directori de sortida:"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/GlobalOptionsDialog.cs:26
-#, fuzzy
 msgid "Output directory:"
-msgstr "Variable del directori de sortida:"
+msgstr "Directori de sortida:"
 
 #: ../src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft/CustomSoftDebuggerEngine.cs:225
 #, fuzzy
@@ -16782,7 +16703,6 @@ msgid "P_roject version:"
 msgstr "_Versió del projecte:"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1607
-#, fuzzy
 msgid "Pack"
 msgstr "Paquet"
 
@@ -17064,7 +16984,7 @@ msgstr "Contrasenya:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:694
 #: ../external/xwt/Xwt/Xwt/Command.cs:71
-#, fuzzy
+
 msgid "Paste"
 msgstr "_Enganxa"
 
@@ -17140,7 +17060,7 @@ msgstr "Enganxa el porta-retalls"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:47
 msgid "Performance Diagnostics"
-msgstr ""
+msgstr "Diagnòstic de rendiment"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/Project.cs:2037
 msgid "Performing main compilation…"
@@ -17384,9 +17304,8 @@ msgid "Policies to set or replace:"
 msgstr ""
 
 #: ../src/addins/MacPlatform/MacPlatform.cs:570
-#, fuzzy
 msgid "Policies..."
-msgstr "Polítiques per defecte..."
+msgstr "Polítiques..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/CodeFormattingPanel.cs:302
 msgid "Policy"
@@ -17410,7 +17329,7 @@ msgstr "_Política:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:37
 msgid "Pop stash"
-msgstr ""
+msgstr "Aplica i elimina l’últim stash"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:509
 msgid "Popping stash"
@@ -17468,7 +17387,7 @@ msgstr "Mostra l'anterior"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1266
 msgid "Prefer 'is null' for reference equality checks"
-msgstr ""
+msgstr "Prefereix «is null» per a les comparacions d’igualtat de referències"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1207
 #, fuzzy
@@ -17476,49 +17395,40 @@ msgid "Prefer 'this.'"
 msgstr "Suprimeix les claus"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1219
-#, fuzzy
 msgid "Prefer 'var'"
-msgstr "Camí"
+msgstr "Prefereix «var»"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1286
-#, fuzzy
 msgid "Prefer Braces"
-msgstr "Preferències"
+msgstr "Prefereix les claus"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1238
-#, fuzzy
 msgid "Prefer auto properties"
-msgstr "Propietats del punt de ruptura"
+msgstr "Prefereix les propietats automàtiques"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1264
-#, fuzzy
 msgid "Prefer coalesce expression"
-msgstr "Expressions"
+msgstr "Prefereix l’expressió coalesce"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1244
-#, fuzzy
 msgid "Prefer collection initializer"
-msgstr "Converteix a MSBuild"
+msgstr "Prefereix l’inicialitzador de col·lecció"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1263
-#, fuzzy
 msgid "Prefer conditional delegate call"
-msgstr "Converteix a MSBuild"
+msgstr "Prefereix la crida de delegat condicional"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1259
-#, fuzzy
 msgid "Prefer deconstructed variable declaration"
-msgstr "Declaració del constructor"
+msgstr "Prefereix la declaració de variable desconstruïda"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1249
-#, fuzzy
 msgid "Prefer explicit tuple name"
-msgstr "Expressió no vàlida"
+msgstr "Prefereix el nom de tupla explícit"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1220
-#, fuzzy
 msgid "Prefer explicit type"
-msgstr "Expressió no vàlida"
+msgstr "Prefereix el tipus explícit"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1214
 #, fuzzy
@@ -17527,58 +17437,52 @@ msgstr "Nom de l'objectiu"
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1252
-#, fuzzy
 msgid "Prefer inferred anonymous type member names"
-msgstr "Vés a la línia següent"
+msgstr "Prefereix els noms de membres de tipus anònim inferits"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1251
 msgid "Prefer inferred tuple element names"
-msgstr ""
+msgstr "Prefereix els noms d’elements de tupla inferits"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1258
-#, fuzzy
 msgid "Prefer inlined variable declaration"
-msgstr "Declaració de l'estructura"
+msgstr "Prefereix la declaració de variable en línia"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1253
 msgid "Prefer local function over anonymous function"
-msgstr ""
+msgstr "Prefereix una funció local davant d’una funció anònima"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1265
 msgid "Prefer null propagation"
-msgstr ""
+msgstr "Prefereix la propagació de nuls"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1243
-#, fuzzy
 msgid "Prefer object initializer"
-msgstr "Converteix a MSBuild"
+msgstr "Prefereix l’inicialitzador d’objecte"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1246
 msgid "Prefer pattern matching over 'as' with 'null' check"
-msgstr ""
+msgstr "Prefereix la coincidència de patrons abans que «as» amb comprovació de «null»"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1245
 msgid "Prefer pattern matching over 'is' with 'cast' check"
-msgstr ""
+msgstr "Prefereix la coincidència de patrons abans que «is» amb comprovació de «cast»"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1213
-#, fuzzy
 msgid "Prefer predefined type"
-msgstr "Tipus de referència"
+msgstr "Prefereix el tipus predefinit"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1269
-#, fuzzy
 msgid "Prefer readonly"
-msgstr "Només lectura"
+msgstr "Prefereix readonly"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1250
 msgid "Prefer simple 'default' expression"
-msgstr ""
+msgstr "Prefereix l’expressió «default» simple"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1262
-#, fuzzy
 msgid "Prefer throw-expression"
-msgstr "Opcions ASP.NET"
+msgstr "Prefereix l’expressió throw"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/Workbench.cs:680
 msgid "Preferences"
@@ -17674,9 +17578,8 @@ msgid "Preview:"
 msgstr "Visualització prèvia:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/GtkNewProjectDialogBackend.UI.cs:307
-#, fuzzy
 msgid "Previous"
-msgstr "Mostra l'anterior"
+msgstr "Anterior"
 
 #
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:79
@@ -17685,13 +17588,12 @@ msgid "Previous Change"
 msgstr "Visualitza el ChangeLog"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:68
-#, fuzzy
 msgid "Previous Error"
-msgstr "A_dreça d'interès anterior"
+msgstr "Error anterior"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:58
 msgid "Previous Issue in File"
-msgstr ""
+msgstr "Problema anterior del fitxer"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:184
 #, fuzzy
@@ -17775,9 +17677,8 @@ msgid "Process T4 Templates"
 msgstr "Plantilla T4"
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:41
-#, fuzzy
 msgid "Process T4 Templates..."
-msgstr "Plantilla T4"
+msgstr "Processa les plantilles T4..."
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:42
 #, fuzzy
@@ -17792,7 +17693,7 @@ msgstr "Proveïdor"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:9
 msgid "Profile for 5 seconds"
-msgstr ""
+msgstr "Perfilatge durant 5 segons"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core/BrandingService.cs:119
 #, fuzzy
@@ -18167,9 +18068,8 @@ msgstr "_Publica..."
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:235
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:132
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:890
-#, fuzzy
 msgid "Publish"
-msgstr "_Publica..."
+msgstr "Publica"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/PublishCommand.cs:131
 msgid "Publish operation completed."
@@ -18183,9 +18083,8 @@ msgstr "Afegeix una no_va carpeta de solució"
 
 #
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:886
-#, fuzzy
 msgid "Publish to Folder..."
-msgstr "Seleccioneu la carpeta"
+msgstr "Publica a la carpeta..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Commands/PublishToFolderProfilesCommandHandler.cs:28
 msgid "Publish to {0} - {1}"
@@ -18217,9 +18116,8 @@ msgstr "Visualitza els canvis"
 
 #
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:14
-#, fuzzy
 msgid "Push Changes..."
-msgstr "Visualitza el ChangeLog..."
+msgstr "Puja els canvis..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.EditRemoteDialog.cs:110
 #, fuzzy
@@ -18285,19 +18183,19 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1226
 msgid "Qualify event access with 'this'"
-msgstr ""
+msgstr "Qualifica l’accés a esdeveniments amb «this»"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1223
 msgid "Qualify field access with 'this'"
-msgstr ""
+msgstr "Qualifica l’accés a camps amb «this»"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1225
 msgid "Qualify method access with 'this'"
-msgstr ""
+msgstr "Qualifica l’accés a mètodes amb «this»"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1224
 msgid "Qualify property access with 'this'"
-msgstr ""
+msgstr "Qualifica l’accés a propietats amb «this»"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/RegexElements.xml:93
 msgid "Quantifiers"
@@ -18350,10 +18248,10 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:101
 msgid "Quiet"
-msgstr ""
+msgstr "Silenciós"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs:251
-#, fuzzy
+
 msgid "Quit"
 msgstr "_Surt"
 
@@ -18567,7 +18465,7 @@ msgstr "Suprimeix les claus"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:30
 msgid "Rebase to Branch..."
-msgstr ""
+msgstr "Rebaseja a la branca..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:1373
 msgid "Rebasing"
@@ -18782,9 +18680,8 @@ msgstr "Ce_rca expressions regulars"
 #
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:61
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:70
-#, fuzzy
 msgid "Regex Toolkit"
-msgstr "Joc d'eines d'expressions regulars"
+msgstr "Joc d’eines d’expressions regulars"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:470
 msgid "Region name"
@@ -18841,7 +18738,7 @@ msgstr "Camí relatiu de l'objectiu"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:167
 msgid "Release Lock"
-msgstr ""
+msgstr "Allibera el bloqueig"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:425
 msgid "Release Notes:"
@@ -18915,9 +18812,8 @@ msgid "Remove"
 msgstr "Suprimeix"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:162
-#, fuzzy
 msgid "Remove All Breakpoints"
-msgstr "Suprimeix el punt de ruptura"
+msgstr "Suprimeix tots els punts de ruptura"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPad.cs:338
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:136
@@ -18945,9 +18841,8 @@ msgstr "Comentaris"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:48
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:57
-#, fuzzy
 msgid "Remove Service…"
-msgstr "Suprimeix les claus"
+msgstr "Suprimeix el servei…"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:56
 #, fuzzy
@@ -18969,9 +18864,8 @@ msgid "Remove an item from the project"
 msgstr "Suprime_ix un element del projecte"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:182
-#, fuzzy
 msgid "Remove from Ignore List"
-msgstr "Suprime_ix del projecte"
+msgstr "Suprimeix de la llista d’ignorats"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:241
 #, fuzzy
@@ -18985,9 +18879,8 @@ msgid "Remove integer checks:"
 msgstr "Suprimeix activador"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:77
-#, fuzzy
 msgid "Remove last caret"
-msgstr "_Pregunta els arguments"
+msgstr "Suprimeix l’últim símbol d’inserció"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/AddRemoveMoveCommand.cs:144
 #, fuzzy
@@ -19043,9 +18936,8 @@ msgid "Remove this scope expression"
 msgstr "Suprimeix el punt de ruptura"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:128
-#, fuzzy
 msgid "Remove trailing whitespace"
-msgstr "_Suprimeix els espais finals en blanc"
+msgstr "Suprimeix els espais en blanc finals"
 
 #
 #: ../src/addins/MonoDevelop.ConnectedServices/ConnectedServices.cs:177
@@ -19293,9 +19185,8 @@ msgid "Replacing {0}: existing file is older."
 msgstr "S'està reemplaçant el fitxer existent '{0}'"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:745
-#, fuzzy
 msgid "Replay Session..."
-msgstr "_Reemplaça..."
+msgstr "Reproduïu la sessió..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:303
 #, fuzzy
@@ -19369,9 +19260,8 @@ msgid "Rerun Tests"
 msgstr "Executa prova"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:74
-#, fuzzy
 msgid "Rerun test"
-msgstr "Executa la prova"
+msgstr "Torna a executar la prova"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpInteractivePad.fs:433
 msgid "Reset"
@@ -19788,11 +19678,11 @@ msgstr "Directori arrel:"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:85
 msgid "Rotate primary caret down"
-msgstr ""
+msgstr "Mou el símbol d’inserció principal avall"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:89
 msgid "Rotate primary caret up"
-msgstr ""
+msgstr "Mou el símbol d’inserció principal amunt"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.Execution/IExecutionModeSet.cs:57
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.addin.xml:178
@@ -19807,14 +19697,12 @@ msgstr "Executa"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:380
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:593
-#, fuzzy
 msgid "Run Code Analysis on Project"
-msgstr "Projecte ILAsm de consola"
+msgstr "Executa l’anàlisi de codi al projecte"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:377
-#, fuzzy
 msgid "Run Code Analysis on Solution"
-msgstr "Ta_nca totes solucions"
+msgstr "Executa l’anàlisi de codi a la solució"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:589
 msgid "Run Code Analysis on {0}"
@@ -19861,9 +19749,8 @@ msgid "Run Test With"
 msgstr "Executa la prova amb"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:82
-#, fuzzy
 msgid "Run Test at Caret"
-msgstr "Executa la prova amb"
+msgstr "Executa la prova al símbol d’inserció"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:185
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:186
@@ -20111,9 +19998,8 @@ msgid "SDK"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:27
-#, fuzzy
 msgid "SDK Locations"
-msgstr "Ubicació"
+msgstr "Ubicacions de l’SDK"
 
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore/DotNetCoreSystemInformation.cs:141
 #, fuzzy
@@ -20193,7 +20079,7 @@ msgstr "Configuració:"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/AddPackageSourceDialog.UI.cs:135
 #: ../external/xwt/Xwt/Xwt/Command.cs:72
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:123
-#, fuzzy
+
 msgid "Save"
 msgstr "_Desa"
 
@@ -20395,9 +20281,8 @@ msgid "Scientific software"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:77
-#, fuzzy
 msgid "Scope"
-msgstr "_Abast:"
+msgstr "Àmbit"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/BasicOptionPanelWidget.cs:43
 msgid "Script name not provided"
@@ -20794,9 +20679,8 @@ msgid "Select Scaffolder"
 msgstr "Seleccioneu la carpeta"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:84
-#, fuzzy
 msgid "Select Test at Caret"
-msgstr "Tria una prova de l'arbre"
+msgstr "Selecciona la prova al símbol d’inserció"
 
 #
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.SelectEncodingsDialog.cs:53
@@ -21442,20 +21326,19 @@ msgstr ""
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:265
 msgid "Send current file to F# Interactive"
-msgstr ""
+msgstr "Envia el fitxer actual a F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:279
 msgid "Send line to F# Interactive"
-msgstr ""
+msgstr "Envia la línia a F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:286
 msgid "Send references to F# Interactive"
-msgstr ""
+msgstr "Envia les referències a F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:272
-#, fuzzy
 msgid "Send selection to F# Interactive"
-msgstr "Expandeix la selecció a la línia següent"
+msgstr "Envia la selecció a F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:266
 #, fuzzy
@@ -21508,7 +21391,7 @@ msgstr "Servidor:"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:15
 msgid "Service Capabilities"
-msgstr ""
+msgstr "Capacitats del servei"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:167
 #, fuzzy
@@ -21687,7 +21570,7 @@ msgstr "Generació de codi"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:172
 msgid "Show Current Execution Line"
-msgstr ""
+msgstr "Mostra la línia d’execució actual"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:79
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:88
@@ -21915,13 +21798,12 @@ msgid "Show categories"
 msgstr "Categories NUnit"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:101
-#, fuzzy
 msgid "Show completion item filters"
-msgstr "Mostra les proves ignorades"
+msgstr "Mostra els filtres d’elements de finalització"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:105
 msgid "Show completion list after a character is deleted"
-msgstr ""
+msgstr "Mostra la llista de finalització després de suprimir un caràcter"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:73
 msgid "Show error pad:"
@@ -21958,7 +21840,7 @@ msgstr "Mostra el menú de l'escriptori"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:118
 msgid "Show inherited class members in a base class group"
-msgstr ""
+msgstr "Mostra els membres de classe heretats en un grup de classe base"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:84
 msgid "Show message bubbles:"
@@ -22087,7 +21969,7 @@ msgstr "Mostra les traduccions vàlides"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:61
 msgid "Show visible glyphs for word wrap"
-msgstr ""
+msgstr "Mostra glifs visibles per a l'ajust de línia"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageOptionPanel.cs:45
 msgid "Show welcome page on startup"
@@ -22197,7 +22079,7 @@ msgstr "Camí del fitxer"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:118
 msgid "Skip building unmodified projects"
-msgstr ""
+msgstr "Omit la compilació de projectes no modificats"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1329
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:749
@@ -22473,7 +22355,7 @@ msgstr "Font"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:130
 msgid "Source Analysis"
-msgstr ""
+msgstr "Anàlisi del codi font"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/DefaultPolicyPanels.addin.xml:16
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:36
@@ -22507,9 +22389,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:150
-#, fuzzy
 msgid "Sources"
-msgstr "Font"
+msgstr "Fonts"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects.Text/TextEncoding.cs:188
 msgid "South European"
@@ -22714,7 +22595,7 @@ msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:12
 msgid "SpinDump for 5 seconds"
-msgstr ""
+msgstr "SpinDump durant 5 segons"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Shell/GtkShellDocumentViewContainer.cs:90
 #, fuzzy
@@ -22797,7 +22678,7 @@ msgstr "Executa a una consola e_xterna"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:741
 msgid "Start Session Recorder"
-msgstr ""
+msgstr "Inicia l’enregistrador de sessions"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageCommands.cs:52
 #, fuzzy
@@ -22807,7 +22688,7 @@ msgstr "_Finestra següent"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:304
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:279
 msgid "Start Without Debugging"
-msgstr ""
+msgstr "Inicia sense depuració"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:63
 #, fuzzy
@@ -22839,7 +22720,7 @@ msgstr "Enganxa el porta-retalls"
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Commands.cs:29
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:6
 msgid "Start monitoring UIThread hangs"
-msgstr ""
+msgstr "Inicia la supervisió dels bloquejos d’UIThread"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:303
 msgid "Start program without debugging"
@@ -22935,7 +22816,7 @@ msgstr "L'operació s'ha completat amb èxit."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:33
 msgid "Stash..."
-msgstr ""
+msgstr "Desa provisionalment..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/MergeDialog.cs:74
 msgid "Stash/unstash local changes before/after rebasing"
@@ -22996,13 +22877,12 @@ msgid "Step Over"
 msgstr "Avança sobre"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:80
-#, fuzzy
 msgid "Step into external code"
-msgstr "Executa a una consola externa"
+msgstr "Entra al codi extern"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:78
 msgid "Step over properties and operators"
-msgstr ""
+msgstr "Passa per sobre de propietats i operadors"
 
 #: ../src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.NodeBuilders/StockIconsNodeBuilder.cs:59
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/StockIconSelectorItem.cs:13
@@ -23023,14 +22903,12 @@ msgid "Stop Debugger"
 msgstr "Atura el depurador"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:132
-#, fuzzy
 msgid "Stop Debugging"
-msgstr "Atura el depurador"
+msgstr "Atura la depuració"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:182
-#, fuzzy
 msgid "Stop Evaluation"
-msgstr "S'està avaluant"
+msgstr "Atura l’avaluació"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:338
 msgid "Stop current build or application execution"
@@ -23229,7 +23107,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:108
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:257
 msgid "Surround With..."
-msgstr ""
+msgstr "Envolta amb..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1059
 msgid "Surrounds selection with a snippet when something is selected"
@@ -23241,9 +23119,8 @@ msgstr "Intercanvia els caràcters a ambdós costats del cursor"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1052
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1053
-#, fuzzy
 msgid "Switch Completion/Suggestion Mode"
-msgstr "Commuta els suggeriments de l'autocompletat"
+msgstr "Commuta el mode de finalització/suggeriment"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:591
 msgid "Switch active layout"
@@ -23274,9 +23151,8 @@ msgstr "Editor de text"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:19
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:48
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:63
-#, fuzzy
 msgid "Switch to Branch"
-msgstr "Editor de text"
+msgstr "Canvia a la branca"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/TextEditorCommands.cs:121
 #, fuzzy
@@ -23505,7 +23381,7 @@ msgid "Target framework for the Package."
 msgstr "Nom de l'objectiu"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.BinariesZipEditorWidget.cs:140
-#, fuzzy
+
 msgid "Target platform:"
 msgstr "Camí de l'objectiu"
 
@@ -23520,9 +23396,8 @@ msgstr "Llista de tasques"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:15
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Pads.addin.xml:34
-#, fuzzy
 msgid "Tasks"
-msgstr "Llista de tasques"
+msgstr "Tasques"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:60
 msgid "Telephony tools, to dial a number, manage PBX, ..."
@@ -24141,7 +24016,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.KeyBindingsPanel.cs:157
 msgid "The current scheme has conflicting key bindings"
-msgstr ""
+msgstr "L'esquema actual té assignacions de tecles en conflicto"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:130
 #, fuzzy
@@ -25659,9 +25534,8 @@ msgid "Toggle Breakpoint"
 msgstr "Commuta el punt de ruptura"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1240
-#, fuzzy
 msgid "Toggle Issues"
-msgstr "Acció"
+msgstr "Mostra/amaga els problemes"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:176
 #, fuzzy
@@ -25694,9 +25568,8 @@ msgid "Toggle for toolbox to use full layout"
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:19
-#, fuzzy
 msgid "Toggle profiling"
-msgstr "Commuta el punt de ruptura"
+msgstr "Activa/desactiva el perfilatge"
 
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/MacToolbox.cs:357
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/Toolbox.cs:181
@@ -25935,9 +25808,8 @@ msgid "Turns on the unsupported security manager (off by default)."
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:678
-#, fuzzy
 msgid "Two Columns"
-msgstr "Columnes"
+msgstr "Dues columnas"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:679
 msgid "Two Editor Columns"
@@ -26327,7 +26199,6 @@ msgid "Unit test '{0}' could not be loaded."
 msgstr "El fitxer '{0}' no s'ha pogut carregar."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/BehaviorPanel.cs:46
-#, fuzzy
 msgid "Unix"
 msgstr "Unix"
 
@@ -26566,9 +26437,8 @@ msgstr[1] "Actualitza la referència web"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:125
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:373
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:223
-#, fuzzy
 msgid "Updates"
-msgstr "Actualitza"
+msgstr "Actualitzacions"
 
 #: ../src/addins/MonoDevelop.Gettext/MonoDevelop.Gettext.addin.xml:32
 msgid "Updates all translation files."
@@ -26729,34 +26599,28 @@ msgid "Use existing Makefiles"
 msgstr "Utilitza els fitxers Makefile existents"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1367
-#, fuzzy
 msgid "Use expression body for accessors"
-msgstr "Suprimeix el punt de ruptura"
+msgstr "Usa el cos d’expressió per als accessors"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1339
-#, fuzzy
 msgid "Use expression body for constructors"
-msgstr "Plantilla pel constructor"
+msgstr "Usa el cos d’expressió per als constructors"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1360
-#, fuzzy
 msgid "Use expression body for indexers"
-msgstr "Suprimeix el punt de ruptura"
+msgstr "Usa el cos d’expressió per als indexadors"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1332
-#, fuzzy
 msgid "Use expression body for methods"
-msgstr "Suprimeix el punt de ruptura"
+msgstr "Usa el cos d’expressió per als mètodes"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1346
-#, fuzzy
 msgid "Use expression body for operators"
-msgstr "Suprimeix el punt de ruptura"
+msgstr "Usa el cos d’expressió per als operadors"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1353
-#, fuzzy
 msgid "Use expression body for properties"
-msgstr "Suprimeix el punt de ruptura"
+msgstr "Usa el cos d’expressió per a les propietats"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.GtkProjectConfigurationWidget.cs:245
 #, fuzzy
@@ -26779,9 +26643,8 @@ msgid "Use the MonoDevelop configuration:"
 msgstr "Configuració per defecte:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:59
-#, fuzzy
 msgid "Use the Rebase option for merging"
-msgstr "Usa la selecció a la cerca"
+msgstr "Fes servir l'opció Rebase per fusionar"
 
 #: ../src/addins/MonoDevelop.Autotools/Gui/MonoDevelop.Autotools.MakefileSwitchEditorWidget.cs:57
 msgid ""
@@ -26971,9 +26834,8 @@ msgstr "Nom de la variable"
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1203
-#, fuzzy
 msgid "Variable preferences:"
-msgstr "_Actualitza les referències:"
+msgstr "Preferències de variable:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.CodeRefactorings/ConvertToEnum/ConvertToEnumDialog.cs:60
 #, fuzzy
@@ -27160,9 +27022,8 @@ msgid "View (Pads)"
 msgstr "Visualitza com a:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:131
-#, fuzzy
 msgid "View Breakpoints"
-msgstr "Punts de ruptura"
+msgstr "Mostra els punts de ruptura"
 
 #
 #: ../src/addins/ChangeLogAddIn/CommitDialogExtensionWidget.cs:62
@@ -27517,9 +27378,8 @@ msgstr "Interromp quan l'expressió canviï"
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1279
-#, fuzzy
 msgid "When on multiple lines"
-msgstr "Vés a la línia següent"
+msgstr "Quan hi ha diverses línies"
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1325
@@ -27568,7 +27428,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1233
 msgid "When variable type is apparent"
-msgstr ""
+msgstr "Quan el tipus de variable és evident"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.DeployDialog.cs:403
 #, fuzzy
@@ -27809,7 +27669,7 @@ msgstr "Format XML"
 
 #: ../src/addins/Xml/Properties/MonoDevelop.XmlEditor.addin.xml:92
 msgid "XML Schemas"
-msgstr ""
+msgstr "Esquemes XML"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:19
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/MimeTypeCatalog.cs:40
@@ -27873,7 +27733,7 @@ msgstr "XmlEditor"
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:104
 #: ../external/xwt/Xwt/Xwt/Command.cs:62
 msgid "Yes"
-msgstr ""
+msgstr "Sí"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/FileConflictResolver.cs:37
 #, fuzzy
@@ -29664,7 +29524,6 @@ msgid "copy {0}"
 msgstr "copia {0}"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.GenerateType/GenerateTypeDialog.cs:284
-#, fuzzy
 msgid "default"
 msgstr "Per defecte"
 
@@ -29897,9 +29756,8 @@ msgstr ""
 
 #
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1197
-#, fuzzy
 msgid "predefined type preferences:"
-msgstr "_Actualitza les referències:"
+msgstr "preferències de tipus predefinits:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:210
 #, fuzzy
@@ -32494,9 +32352,9 @@ msgstr "Quant al MonoDevelop"
 #~ msgid "Emacs"
 #~ msgstr "Emacs"
 
-#, fuzzy
-#~ msgid "Email"
-#~ msgstr "_Correu electrònic:"
+
+msgid "Email"
+msgstr "Correu electrònic"
 
 #~ msgid "Embed as resource"
 #~ msgstr "Incrusta com a recurs"
@@ -33260,9 +33118,9 @@ msgstr "Quant al MonoDevelop"
 #~ msgid "Managing...{0}"
 #~ msgstr "S'està desant..."
 
-#, fuzzy
-#~ msgid "Message bubbles"
-#~ msgstr "_Missatge en bombolles"
+
+msgid "Message bubbles"
+msgstr "Globus de missatge"
 
 #, fuzzy
 #~ msgid "Message bubbles error count"
@@ -35756,22 +35614,22 @@ msgstr "Espais"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(cap)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Acrònims"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Afegeix un pas de desfer per als canvis de format"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Afegeix una línia per fitxer modificat"
 
 msgid "Add to open solution"
 msgstr "Afegeix a la solució oberta"
@@ -35780,85 +35638,85 @@ msgid "Add to project:"
 msgstr "Afegeix al projecte:"
 
 msgid "Add…"
-msgstr ""
+msgstr "Afegeix…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Avança a la línia següent en enviar una línia a l'F# Interactive"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Alinea el text del missatge"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Totes les paraules que consten només de consonants (com sql) i/o lletres majúscules (com HTML) es tracten com a acrònims. Tanmateix, el reconeixement d'acrònims es pot millorar definint acrònims."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Aplica als editors oberts"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Associa espais de noms amb noms de directori"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Descàrrega automàtica del codi font"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Comprova automàticament si hi ha actualitzacions"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Completa elements automàticament"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Insereix claus automàticament"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Insereix fragments de tancament automàticament"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Restaura paquets automàticament en obrir una solució."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Defineix automàticament la sensibilitat a majúscules del patró de cerca"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Temes de color disponibles"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Abans de compilar"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Navega…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Compila abans d'executar"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Compila abans d'executar les proves"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Compila diversos projectes en paral·lel"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "Accions de codi C# (refactoritzacions). Desmarca una acció per desactivar-la (les mateixes claus CodeActions.C#.* que escriu la interfície GTK; activades per defecte)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "Opcions d'estil de codi C# (desades amb les mateixes claus Roslyn que escriu la interfície GTK; la vista prèvia en directe mostra l'estil seleccionat)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "Mode d'actualització del ChangeLog"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Comprova actualitzacions de paquets en obrir una solució."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Fragments de codi"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Colors per a tasques definides per l'usuari, com a #RRGGBB."
 
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Ruta del compilador"
 
 msgid "Count"
 msgstr ""
@@ -35870,334 +35728,334 @@ msgid "Create a directory for the solution"
 msgstr "Crea un directori per a la solució"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Crea còpies de seguretat dels fitxers abans de desar"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Directori de projecte predeterminat"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Defineix símbols:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "No generis entrades al ChangeLog"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "No fer res"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Dibuixa marcadors de sagnat"
 
 msgid "Editor"
-msgstr ""
+msgstr "Editor"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Entorn buit"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Activa les animacions a l'editor de text"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Activa les proves automatitzades"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Activa la finalització automàtica de codi"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Activa la instrumentació"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Activa les optimitzacions"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Activa les tecles per envoltar la selecció"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Activa un registre de diagnòstic"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Avaluació"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Temps d'espera d'avaluació (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Expansions"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Les expansions assignen una abreujatura a la seva paraula completa (p. ex. «arg» → «argument») perquè el generador llegeixi «arguments» en lloc de «arg»."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "Compilador F#"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "Extensions de fitxer associades a esquemes XML"
 
 msgid "File format default"
-msgstr ""
+msgstr "Predeterminat del format de fitxer"
 
 msgid "File name"
-msgstr ""
+msgstr "Nom del fitxer"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Amplada del fitxer (columna de la regla)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Filtre"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "Filtra la llista de finalització per membres navegables"
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Estructura de carpetes plana"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Plega els comentaris per defecte"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Plega les regions per defecte"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Genera comprovacions de desbordament"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Agrupa els membres no públics a les finestres de variables"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Agrupa els membres estàtics a les finestres de variables"
 
 msgid "Header text"
-msgstr ""
+msgstr "Text de la capçalera"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Estructura de carpetes jeràrquica"
 
 msgid "High priority"
-msgstr ""
+msgstr "Prioritat alta"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Ressalta les línies modificades"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Ressalta la línia actual"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Ressalta les referències de l'identificador"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Ressalta els parèntesis coincidents"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Ressalta els enllaços mutables a l'editor (subratllats)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Ignora els advertiments:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Inclou fragments de codi a la llista de finalització"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Inclou paraules clau a la llista de finalització"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "Inclou la capçalera estàndard en fitxers creats recentment"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Sagna cada entrada"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Amplada de sagnat"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Sagna amb espais"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Sagna amb tabulacions"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Mode de sagnat"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Directori inicial"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Paquets de llenguatge instal·lats"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Temps d'execució instal·lats"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Integra amb el control de versions"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Salta al primer"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "Mantén el nom del fitxer i els missatges en línies separades"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Finals de línia"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Mostra els temps d'execució registrats pel servei de temps d'execució; el predeterminat es desa amb la clau llegada MonoDevelop.Ide.DefaultTargetRuntime."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Carrega la solució anterior"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Carrega les propietats d'usuari anteriors en obrir documents"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Prioritat baixa"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "Verbositat de MSBuild"
 
 msgid "Macros"
-msgstr ""
+msgstr "Macros"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Les macros s'expanden com a ${Tag} a les plantilles de documentació. Desades a la configuració de DocFood (Macros), el mateix XML que llegeix el generador."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Marge i plegament"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Ordre del menú"
 
 msgid "Message header"
-msgstr ""
+msgstr "Capçalera del missatge"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Ubicació del SDK de Microsoft .NET Core"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Mou avall"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Mou amunt"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Cap tabulació després de caràcters que no siguin tabulacions"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Prioritat normal"
 
 msgid "On startup"
-msgstr ""
+msgstr "En iniciar"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Obre la carpeta"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Panell de sortida"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Restauració de paquets"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Actualitzacions de paquets"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Fonts de paquets"
 
 msgid "Pad"
-msgstr ""
+msgstr "Panell"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Paraules prefixes per a la reordenació"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Demana desar"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "Llegeix/escriu NuGet.Config mitjançant NuGet.Configuration Settings (el mateix backend que la interfície GTK)."
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Reformat el document en desar"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Informa d'errors i d'informació d'ús per ajudar MonoDevelop a millorar la meva experiència."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "Requereix entrades al ChangeLog per a tots els fitxers en confirmar"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Restableix els valors predeterminats"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Nomenclatura de recursos"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "Reinicia MonoDevelop"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Executa fins i tot si hi ha advertiments"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Desa tots els fitxers"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr " Els esquemes es troben a XmlSchemas dins de la carpeta de dades de MonoDevelop; les extensions es desen com a propietats Association* sota XmlEditor.AddIn.Options (igual que la interfície GTK)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Mostra la regla de columna"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Mostra el panell d'errors després de compilar"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Mostra el marge de plegament"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Mostra les signatures de tipus de funció a l'editor"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Mostra caràcters invisibles"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Mostra elements d'espais de noms no importats"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Mostra els números de línia"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Mostra els separadors de línia de procediment"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Mostra anotacions d'esquema"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Mostra la finestra d'inici"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Col·locació intel·ligent del punt i coma"
 
 msgid "Solution name:"
 msgstr "Nom de la solució:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "URL d'origen"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -36215,163 +36073,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "Desat com a ColorScheme (clar) / ColorScheme-Dark (fosc) a MonoDevelopProperties.xml, les mateixes claus que la interfície GTK. Els temes d'usuari es troben a la carpeta ColorThemes."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "Desat com a DotNetCoreRuntimeFileName (la mateixa clau que la interfície GTK); canviar-lo torna a avaluar els projectes .NET Core oberts."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Desat com a FontProperties (imbricat) a MonoDevelopProperties.xml, les mateixes claus que la interfície GTK."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "Desat com a propietats imbricades sota PackageManagementSettings a MonoDevelopProperties.xml, igual que la interfície GTK."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Desat com a propietats imbricades sota XmlEditor.AddIn.Options, igual que la interfície GTK."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Desat com a entrada ChangeLogPolicy del conjunt de polítiques global, igual que la interfície GTK."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Desat com a entrada DotNetNamingPolicy del conjunt de polítiques global (Policies/UserDefault.mdpolicy.xml), igual que la interfície GTK."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Desat com a entrada StandardHeader del conjunt de polítiques global (Policies/UserDefault.mdpolicy.xml), igual que la interfície GTK."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Desat com a entrada TextStylePolicy del conjunt de polítiques global (les mateixes claus que la interfície GTK). L'arbre de selecció de polítiques per MimeType necessita el motor de complements."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Desat com a entrada VersionControlPolicy del conjunt de polítiques global, igual que la interfície GTK."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "Desat a VersionControl.config (el mateix fitxer que llegeix la interfície GTK; els dipòsits es conserven)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Desat amb la clau llegada CompletionOptionsHideAdvancedMembers."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Desat amb les claus llegades MonoDevelop.Debugger.DebuggingService.* a MonoDevelopProperties.xml."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Desat amb la clau llegada PerformanceDiagnosticsAddIn.OutputPath."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Desat amb les claus llegades MonoDevelop.AnalysisCore.AnalysisEnabled_V2 i Testing.EnableUnitTestEditorIntegration. «Solució sencera» depèn d'una clau d'opció de Roslyn per llenguatge i roman desactivada fins que es connecti la referència de Roslyn."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Desat amb les claus llegades MonoDevelop.VersionControl.Git.* a MonoDevelopProperties.xml."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Desat amb les mateixes claus Roslyn per llenguatge que la interfície GTK calcula mitjançant OptionKey.GetPropertyName()."
 
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "El sistema segueix la configuració clara/fosca del sistema operatiu. El diàleg GTK llegat mostrava els temes GTK instal·lats; la nova interfície els assigna a les variants Fluent."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "La tecla Tab torna a sagnar la selecció"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Amplada de tabulació"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tabulacions"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Formatació de fitxers de text"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "El depurador entrarà al codi i trobarà excepcions en dependències que no es consideren part del vostre projecte, com paquets i referències."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "Les regles de documentació es defineixen amb XML. Feu clic a Ajuda per a una explicació completa."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Aquestes preferències tindran efecte la propera vegada que iniciïs MonoDevelop"
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Aquest panell d'opcions el proporciona un complement i encara no s'ha connectat a la nova interfície."
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "Marca registrada"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Tracta els advertiments com a errors"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Fes servir vinyetes per a cada entrada"
 
 msgid "Use git for version control"
 msgstr "Fes servir git per al control de versions"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Fes servir el mode de suggeriment (no confirmar en escriure)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Fes servir el compilador F# predeterminat"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Fes servir l'espai de noms predeterminat com a arrel de tots els espais de noms"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "Fes servir el fitxer ChangeLog més proper"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Fes servir la nova vista d'arbre de variables"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Idioma de la interfície d'usuari"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Tema de la interfície d'usuari"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Esquemes XML de l'usuari"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "Els paquets d'usuari es troben a la carpeta LanguageBundles; els paquets integrats els proporciona l'IDE."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Mostra els conflictes"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Estil de Visual Studio (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Nivell d'advertiment:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Advertiments"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Mode de salt de paraula"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Ajust de línia"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Paraules que es poden reordenar amb el prefix «of the» (p. ex. «a list of the items») i les paraules prefixes que activen la reordenació."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Paraules que never porten el prefix «the» als resums generats (p. ex. «the index» esdevé «the index» només si «index» no és en aquesta llista)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Ajusta les línies a 60 caràcters"
 
 msgid "_Scope:"
 msgstr ""
@@ -36380,7 +36238,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -36468,3 +36326,15 @@ msgstr "Crea una pàgina de vista Razor."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Crea una pàgina d’inici de vista Razor."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Edita directament el fitxer global de regles (el mateix fitxer que edita la pestanya de regles de codi GTK). Línies de regla: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "Dissenyador d’IU"
+
+
+msgid "Rules"
+msgstr "Regles"

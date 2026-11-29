@@ -28184,25 +28184,25 @@ msgstr "…"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(無)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "About MonoDevelop"
 msgstr ""
 
 msgid "Acronyms"
-msgstr ""
+msgstr "縮寫字"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "為格式化變更新增復原步驟"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "每個變更的檔案新增一行"
 
 msgid "Add to open solution"
 msgstr "加入已開啟的方案"
@@ -28214,85 +28214,85 @@ msgid "Add-in Manager"
 msgstr ""
 
 msgid "Add…"
-msgstr ""
+msgstr "新增…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "傳送一行至 F# Interactive 時前往下一行"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "對齊訊息文字"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "所有僅由子音組成的字 (例如 sql) 及／或全大寫字母的字 (例如 HTML) 都會視為縮寫字。不過，定義縮寫字可以改善縮寫字的辨識能力。"
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "套用至開啟的編輯器"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "將命名空間與目錄名稱建立關聯"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "自動下載原始檔"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "自動檢查更新"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "自動完成項目"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "自動插入大括號"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "自動插入結尾片段"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "開啟方案時自動還原套件"
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "自動設定搜尋模式的區分大小寫"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "可用的色彩佈景主題"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "編譯之前"
 
 msgid "Browse…"
-msgstr ""
+msgstr "瀏覽…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "執行前先建置"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "執行測試前先建置"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "平行建置多個專案"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "C# 程式碼動作 (重構)。取消勾選某個動作即可停用它 (與 GTK UI 寫入相同的 CodeActions.C#.* 索引鍵；預設為啟用)。"
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "C# 程式碼樣式選項 (以與 GTK UI 相同的 Roslyn 索引鍵儲存；即時預覽會顯示所選取的樣式)。"
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "ChangeLog 更新模式"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "開啟方案時檢查套件更新"
 
 msgid "Code snippets"
-msgstr ""
+msgstr "程式碼片段"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "使用者定義工作的顏色，格式為 #RRGGBB。"
 
 msgid "Company"
-msgstr ""
+msgstr "公司"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "編譯器路徑"
 
 msgid "Count"
 msgstr ""
@@ -28304,352 +28304,352 @@ msgid "Create a directory for the solution"
 msgstr "為方案建立目錄"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "儲存前建立檔案備份"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "預設專案目錄"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "定義符號："
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "不產生 ChangeLog 項目"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "不執行任何動作"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "顯示縮排標記"
 
 msgid "Editor"
-msgstr ""
+msgstr "編輯器"
 
 msgid "Email"
-msgstr ""
+msgstr "電子郵件"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "空白環境"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "在文字編輯器中啟用動畫"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "啟用自動化測試"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "啟用自動程式碼完成"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "啟用檢測"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "啟用最佳化"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "啟用選取範圍環繞按鍵"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "啟用部分診斷記錄"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "評估"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "評估逾時 (毫秒)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "擴充"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "擴充會將縮寫對應到完整字詞 (例如 'arg' → 'argument')，讓產生器讀取 'arguments' 而非 'arg'。"
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "F# 編譯器"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "與 XML 結構描述建立關聯的檔案副檔名"
 
 msgid "File format default"
-msgstr ""
+msgstr "檔案格式預設值"
 
 msgid "File name"
-msgstr ""
+msgstr "檔案名稱"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "檔案寬度 (尺規欄)"
 
 msgid "Filter"
-msgstr ""
+msgstr "篩選"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "依可瀏覽成員篩選完成清單"
 
 msgid "Find"
 msgstr ""
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "扁平資料夾結構"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "預設摺疊註解"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "預設摺疊區域"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "產生溢位檢查"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "在變數視窗中群組非公用成員"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "在變數視窗中群組靜態成員"
 
 msgid "Header text"
-msgstr ""
+msgstr "標頭文字"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "階層式資料夾結構"
 
 msgid "High priority"
-msgstr ""
+msgstr "高優先順序"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "反白變更的行"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "反白目前的行"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "反白識別碼參考"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "反白對稱的括號"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "在編輯器中反白可變動的繫結 (加底線)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "忽略警告："
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "在完成清單中包含程式碼片段"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "在完成清單中包含關鍵字"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "在新建立的檔案中加入標準標頭"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "縮排每個項目"
 
 msgid "Indent width"
-msgstr ""
+msgstr "縮排寬度"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "使用空白縮排"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "使用 Tab 縮排"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "縮排模式"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "初始目錄"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "已安裝的語言套件"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "已安裝的執行階段"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "與版本控制整合"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "跳至第一個"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "將檔案名稱與訊息保留在不同行"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "行尾"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "列出執行階段服務所登錄的執行階段；預設值以舊版 MonoDevelop.Ide.DefaultTargetRuntime 索引鍵儲存。"
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "載入上一個方案"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "開啟文件時載入先前的使用者屬性"
 
 msgid "Low priority"
-msgstr ""
+msgstr "低優先順序"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "MSBuild 詳細程度"
 
 msgid "Macros"
-msgstr ""
+msgstr "巨集"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "巨集在文件範本中會展開為 ${Tag}。儲存在 DocFood 設定 (Macros) 中，也就是產生器讀取的同一份 XML。"
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "邊界與摺疊"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "功能表命令"
 
 msgid "Message bubbles"
-msgstr ""
+msgstr "訊息氣泡"
 
 msgid "Message header"
-msgstr ""
+msgstr "訊息標頭"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Microsoft .NET Core SDK 位置"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "向下移動"
 
 msgid "Move Up"
-msgstr ""
+msgstr "向上移動"
 
 msgid "New Solution"
 msgstr "新增方案"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "非 Tab 字元之後不使用 Tab"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "一般優先順序"
 
 msgid "On startup"
-msgstr ""
+msgstr "启动時"
 
 msgid "Open folder"
-msgstr ""
+msgstr "開啟資料夾"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "輸出窗格"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "套件還原"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "套件更新"
 
 msgid "Package sources"
-msgstr ""
+msgstr "套件來源"
 
 msgid "Pad"
-msgstr ""
+msgstr "窗格"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "用於重新排序的前置字詞"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "詢問是否儲存"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "透過 NuGet.Configuration Settings 讀取／寫入 NuGet.Config (與 GTK UI 相同的後端)。"
 
 msgid "Ready"
 msgstr ""
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "儲存時重新格式化文件"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "回報錯誤與使用資訊，以協助 MonoDevelop 改善使用體驗。"
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "認可時要求所有檔案都有 ChangeLog 項目"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "重設為預設值"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "資源命名"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "重新啟動 MonoDevelop"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "即使有警告仍執行"
 
 msgid "Save all files"
-msgstr ""
+msgstr "儲存所有檔案"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "結構描述位於 MonoDevelop 資料資料夾的 XmlSchemas 中；副檔名則儲存在 XmlEditor.AddIn.Options 下的 Association* 屬性 (與 GTK UI 相同)。"
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "顯示欄尺規"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "建置後顯示錯誤窗格"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "顯示摺疊邊界"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "在編輯器中顯示函式類型簽章"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "顯示隱藏字元"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "顯示尚未匯入命名空間的項目"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "顯示行號"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "顯示程序行分隔符號"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "顯示結構描述註解"
 
 msgid "Show start window"
-msgstr ""
+msgstr "顯示啟動視窗"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "智慧型分號位置"
 
 msgid "Solution name:"
 msgstr "方案名稱:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "原始檔 URL"
 
 msgid "Spaces"
-msgstr ""
+msgstr "空白"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -28667,163 +28667,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "以 ColorScheme (淺色) / ColorScheme-Dark (深色) 儲存在 MonoDevelopProperties.xml 中，索引鍵與 GTK UI 相同。使用者佈景主題位於 ColorThemes 資料夾。"
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "以 DotNetCoreRuntimeFileName 儲存 (與 GTK UI 相同的索引鍵)；變更後會重新評估已開啟的 .NET Core 專案。"
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "以 FontProperties (巢狀) 儲存在 MonoDevelopProperties.xml 中，索引鍵與 GTK UI 相同。"
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "以 MonoDevelopProperties.xml 中 PackageManagementSettings 下的巢狀屬性儲存，與 GTK UI 相同。"
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "以 XmlEditor.AddIn.Options 下的巢狀屬性儲存，與 GTK UI 相同。"
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "儲存為全域原則集中的 ChangeLogPolicy 項目，與 GTK UI 相同。"
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "儲存為全域原則集中的 DotNetNamingPolicy 項目 (Policies/UserDefault.mdpolicy.xml)，與 GTK UI 相同。"
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "儲存為全域原則集中的 StandardHeader 項目 (Policies/UserDefault.mdpolicy.xml)，與 GTK UI 相同。"
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "儲存為全域原則集中的 TextStylePolicy 項目 (索引鍵與 GTK UI 相同)。各 MIME 類型的原則集選擇樹狀結構需要增益集引擎。"
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "儲存為全域原則集中的 VersionControlPolicy 項目，與 GTK UI 相同。"
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "儲存在 VersionControl.config 中 (與 GTK UI 讀取相同的檔案；會保留存放庫)。"
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "以舊版 CompletionOptionsHideAdvancedMembers 索引鍵儲存。"
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "以 MonoDevelopProperties.xml 中舊版 MonoDevelop.Debugger.DebuggingService.* 索引鍵儲存。"
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "以舊版 PerformanceDiagnosticsAddIn.OutputPath 索引鍵儲存。"
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "以舊版索引鍵 MonoDevelop.AnalysisCore.AnalysisEnabled_V2 與 Testing.EnableUnitTestEditorIntegration 儲存。'Whole solution' 取決於 Roslyn 各語言選項索引鍵，在 Roslyn 參考連接前會保持停用。"
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "以 MonoDevelopProperties.xml 中舊版 MonoDevelop.VersionControl.Git.* 索引鍵儲存。"
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "以 GTK UI 透過 OptionKey.GetPropertyName 計算出的相同 Roslyn 各語言索引鍵儲存。"
 
 msgid "System"
-msgstr ""
+msgstr "系統"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "系統會遵循作業系統的淺色／深色設定。舊版 GTK 對話方塊會列出已安裝的 GTK 佈景主題；新 UI 則將其對應至 Fluent 變體。"
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Tab 鍵重新縮排選取範圍"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Tab 寬度"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tab"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "文字檔案格式化"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "偵錯工具會逐步執行程式碼，並在不屬於專案的相依性 (例如套件與參考) 中引發例外狀況。"
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "文件規則使用 XML 定義。按一下 [說明] 可取得完整說明。"
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "這些喜好設定將在下次啟動 MonoDevelop 時生效。"
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "此選項面板由增益集提供，尚未連接至新 UI。"
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "商標"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "將警告視為錯誤"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "為每個項目使用項目符號"
 
 msgid "Use git for version control"
 msgstr "使用 git 進行版本控制"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "使用建議模式 (輸入時不認可)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "使用預設的 F# 編譯器"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "使用預設命名空間作為所有命名空間的根"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "使用最近的 ChangeLog 檔案"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "使用新的變數樹狀檢視"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "使用者介面語言"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "使用者介面佈景主題"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "使用者 XML 結構描述"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "使用者套件位於 LanguageBundles 資料夾；內建套件由 IDE 提供。"
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "檢視衝突"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Visual Studio 樣式 (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "警告層級："
 
 msgid "Warnings"
-msgstr ""
+msgstr "警告"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "斷字模式"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "自動換行"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "可搭配前導 'of the' 重新排序的字詞 (例如 'a list of the items')，以及觸發重新排序的前置字詞。"
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "在產生的摘要中一律不加 'the' 前綴的字詞 (例如 'the index' 只有在 'index' 不在這份清單中時才會變成 'the index')。"
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "在 60 個字元處換行"
 
 msgid "_Scope:"
 msgstr ""
@@ -28832,7 +28832,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -28923,3 +28923,15 @@ msgstr "建立 Razor 檢視頁面"
 
 msgid "Creates a Razor View Start Page."
 msgstr "建立 Razor 檢視啟動頁面"
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "直接編輯全域規則集檔案 (與 GTK [程式碼規則] 索引標籤所編輯的檔案相同)。規則列：<Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>。"
+
+
+msgid "UI Designer"
+msgstr "UI 設計工具"
+
+
+msgid "Rules"
+msgstr "規則"

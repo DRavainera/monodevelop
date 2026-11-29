@@ -28730,25 +28730,25 @@ msgstr "…"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(없음)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "About MonoDevelop"
 msgstr ""
 
 msgid "Acronyms"
-msgstr ""
+msgstr "머리글자어"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "서식 변경에 실행 취소 단계 추가"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "변경된 파일마다 한 줄 추가"
 
 msgid "Add to open solution"
 msgstr "열린 솔루션에 추가"
@@ -28760,85 +28760,85 @@ msgid "Add-in Manager"
 msgstr ""
 
 msgid "Add…"
-msgstr ""
+msgstr "추가…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "F# Interactive로 한 줄을 보낼 때 다음 줄로 이동"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "메시지 텍스트 정렬"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "자음만으로 이루어진 단어(예: sql)나 대문자만으로 이루어진 단어(예: HTML)는 모두 머리글자어로 처리됩니다. 그러나 머리글자어를 정의하면 머리글자어 인식 정확도를 높일 수 있습니다."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "열린 편집기에 적용"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "네임스페이스를 디렉터리 이름과 연결"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "자동 소스 다운로드"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "업데이트 자동 확인"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "요소 자동 완성"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "중괄호 자동 삽입"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "닫는 조각 자동 삽입"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "솔루션을 열 때 패키지 자동 복원"
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "검색 패턴 대/소문자 구분 자동 설정"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "사용 가능한 색상 테마"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "컴파일하기 전에"
 
 msgid "Browse…"
-msgstr ""
+msgstr "찾아보기…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "실행하기 전에 빌드"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "테스트를 실행하기 전에 빌드"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "여러 프로젝트를 병렬로 빌드"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "C# 코드 동작(리팩터링). 동작의 선택을 해제하면 비활성화됩니다(GTK UI가 기록하는 것과 동일한 CodeActions.C#.* 키; 기본값은 사용 설정)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "C# 코드 스타일 옵션(GTK UI가 기록하는 것과 동일한 Roslyn 키로 저장됩니다. 미리 보기에는 선택한 스타일이 표시됩니다)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "ChangeLog 업데이트 모드"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "솔루션을 열 때 패키지 업데이트 확인"
 
 msgid "Code snippets"
-msgstr ""
+msgstr "코드 조각"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "사용자 정의 작업 색상(#RRGGBB 형식)."
 
 msgid "Company"
-msgstr ""
+msgstr "회사"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "컴파일러 경로"
 
 msgid "Count"
 msgstr ""
@@ -28850,352 +28850,352 @@ msgid "Create a directory for the solution"
 msgstr "솔루션용 디렉터리 만들기"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "저장하기 전에 파일 백업 복사본 만들기"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "기본 프로젝트 디렉터리"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "기호 정의:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "ChangeLog 항목 생성 안 함"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "아무 작업도 하지 않음"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "들여쓰기 마커 표시"
 
 msgid "Editor"
-msgstr ""
+msgstr "편집기"
 
 msgid "Email"
-msgstr ""
+msgstr "전자 메일"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "빈 환경"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "텍스트 편집기에서 애니메이션 사용"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "자동화된 테스트 사용"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "자동 코드 완성 사용"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "계측 사용"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "최적화 사용"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "선택 영역 둘러싸기 키 사용"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "일부 진단 로깅 사용"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "평가"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "평가 제한 시간(ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "확장"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "확장은 약어를 전체 단어에 매핑합니다(예: 'arg' → 'argument'). 따라서 생성기는 'arg' 대신 'arguments'를 읽습니다."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "F# 컴파일러"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "XML 스키마에 연결된 파일 확장자"
 
 msgid "File format default"
-msgstr ""
+msgstr "파일 형식 기본값"
 
 msgid "File name"
-msgstr ""
+msgstr "파일 이름"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "파일 너비(자 표시 열)"
 
 msgid "Filter"
-msgstr ""
+msgstr "필터"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "검색 가능한 멤버로 완성 목록 필터링"
 
 msgid "Find"
 msgstr ""
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "평면 폴더 구조"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "기본적으로 주석 접기"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "기본적으로 영역 접기"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "오버플로 검사 생성"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "변수 창에서 비공개 멤버 그룹화"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "변수 창에서 정적 멤버 그룹화"
 
 msgid "Header text"
-msgstr ""
+msgstr "머리글 텍스트"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "계층적 폴더 구조"
 
 msgid "High priority"
-msgstr ""
+msgstr "높은 우선 순위"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "변경된 줄 강조 표시"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "현재 줄 강조 표시"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "식별자 참조 강조 표시"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "일치하는 괄호 강조 표시"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "편집기에서 변경 가능한 바인딩 강조 표시(밑줄)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "경고 무시:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "완성 목록에 코드 조각 포함"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "완성 목록에 키워드 포함"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "새로 만든 파일에 표준 머리글 포함"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "각 항목 들여쓰기"
 
 msgid "Indent width"
-msgstr ""
+msgstr "들여쓰기 너비"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "공백으로 들여쓰기"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "탭으로 들여쓰기"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "들여쓰기 모드"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "초기 디렉터리"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "설치된 언어 번들"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "설치된 런타임"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "버전 제어와 통합"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "첫 항목으로 이동"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "파일 이름과 메시지를 별도의 줄에 유지"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "줄 끝"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "런타임 서비스에 등록된 런타임을 나열합니다. 기본값은 레거시 MonoDevelop.Ide.DefaultTargetRuntime 키로 저장됩니다."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "이전 솔루션 로드"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "문서를 열 때 이전 사용자 속성 로드"
 
 msgid "Low priority"
-msgstr ""
+msgstr "낮은 우선 순위"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "MSBuild 자세한 정도"
 
 msgid "Macros"
-msgstr ""
+msgstr "매크로"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "매크로는 문서 템플릿에서 ${Tag}로 확장됩니다. DocFood 구성(Macros)에 저장되며 생성기가 읽는 것과 동일한 XML입니다."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "여백 및 접기"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "메뉴 명령"
 
 msgid "Message bubbles"
-msgstr ""
+msgstr "메시지 풍선"
 
 msgid "Message header"
-msgstr ""
+msgstr "메시지 머리글"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Microsoft .NET Core SDK 위치"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "아래로 이동"
 
 msgid "Move Up"
-msgstr ""
+msgstr "위로 이동"
 
 msgid "New Solution"
 msgstr "새 솔루션"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "탭이 아닌 문자 뒤에는 탭을 사용하지 않음"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "보통 우선 순위"
 
 msgid "On startup"
-msgstr ""
+msgstr "시작할 때"
 
 msgid "Open folder"
-msgstr ""
+msgstr "폴더 열기"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "출력 패드"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "패키지 복원"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "패키지 업데이트"
 
 msgid "Package sources"
-msgstr ""
+msgstr "패키지 소스"
 
 msgid "Pad"
-msgstr ""
+msgstr "패드"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "재정렬을 위한 접두어"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "저장 여부 묻기"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "NuGet.Configuration Settings를 통해 NuGet.Config를 읽고 씁니다(GTK UI와 동일한 백엔드)."
 
 msgid "Ready"
 msgstr ""
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "저장할 때 문서 다시 서식 지정"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "오류 및 사용 정보를 보고하여 MonoDevelop 사용 환경을 개선하는 데 도움을 줍니다."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "커밋할 때 모든 파일에 ChangeLog 항목 요구"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "기본값으로 재설정"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "리소스 이름 지정"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "MonoDevelop 다시 시작"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "경고가 있어도 실행"
 
 msgid "Save all files"
-msgstr ""
+msgstr "모든 파일 저장"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "스키마는 MonoDevelop 데이터 폴더의 XmlSchemas에 있습니다. 확장자는 XmlEditor.AddIn.Options 아래의 Association* 속성으로 저장됩니다(GTK UI와 동일)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "열 눈금자 표시"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "빌드 후 오류 패드 표시"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "접기 여백 표시"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "편집기에서 함수 형식 시그니처 표시"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "보이지 않는 문자 표시"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "가져오지 않은 네임스페이스의 항목 표시"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "줄 번호 표시"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "프로시저 줄 구분선 표시"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "스키마 주석 표시"
 
 msgid "Show start window"
-msgstr ""
+msgstr "시작 창 표시"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "스마트 세미콜론 배치"
 
 msgid "Solution name:"
 msgstr "솔루션 이름:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "소스 URL"
 
 msgid "Spaces"
-msgstr ""
+msgstr "공백"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -29213,163 +29213,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "MonoDevelopProperties.xml에 ColorScheme(밝음) / ColorScheme-Dark(어두움)로 저장되며 GTK UI와 동일한 키를 사용합니다. 사용자 테마는 ColorThemes 폴더에 있습니다."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "DotNetCoreRuntimeFileName으로 저장됩니다(GTK UI와 동일한 키). 변경하면 열려 있는 .NET Core 프로젝트를 다시 평가합니다."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "MonoDevelopProperties.xml에 FontProperties(중첩)로 저장되며 GTK UI와 동일한 키를 사용합니다."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "MonoDevelopProperties.xml의 PackageManagementSettings 아래에 중첩 속성으로 저장되며 GTK UI와 동일합니다."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "XmlEditor.AddIn.Options 아래에 중첩 속성으로 저장되며 GTK UI와 동일합니다."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "전역 정책 집합의 ChangeLogPolicy 항목으로 저장되며 GTK UI와 동일합니다."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "전역 정책 집합의 DotNetNamingPolicy 항목(Policies/UserDefault.mdpolicy.xml)으로 저장되며 GTK UI와 동일합니다."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "전역 정책 집합의 StandardHeader 항목(Policies/UserDefault.mdpolicy.xml)으로 저장되며 GTK UI와 동일합니다."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "전역 정책 집합의 TextStylePolicy 항목으로 저장됩니다(GTK UI와 동일한 키). MIME 유형별 정책 집합 선택 트리는 추가 기능 엔진이 필요합니다."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "전역 정책 집합의 VersionControlPolicy 항목으로 저장되며 GTK UI와 동일합니다."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "VersionControl.config에 저장됩니다(GTK UI가 읽는 것과 동일한 파일이며 저장소는 유지됩니다)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "레거시 CompletionOptionsHideAdvancedMembers 키로 저장됩니다."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "MonoDevelopProperties.xml의 레거시 MonoDevelop.Debugger.DebuggingService.* 키로 저장됩니다."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "레거시 PerformanceDiagnosticsAddIn.OutputPath 키로 저장됩니다."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "레거시 키 MonoDevelop.AnalysisCore.AnalysisEnabled_V2 및 Testing.EnableUnitTestEditorIntegration으로 저장됩니다. 'Whole solution'은 Roslyn 언어별 옵션 키에 따라 달라지며 Roslyn 참조가 연결될 때까지 비활성 상태로 유지됩니다."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "MonoDevelopProperties.xml의 레거시 MonoDevelop.VersionControl.Git.* 키로 저장됩니다."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "GTK UI가 OptionKey.GetPropertyName으로 계산하는 것과 동일한 Roslyn 언어별 키로 저장됩니다."
 
 msgid "System"
-msgstr ""
+msgstr "시스템"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "시스템 설정은 운영 체제의 밝음/어두움 설정을 따릅니다. 이전 GTK 대화상자는 설치된 GTK 테마를 나열했지만 새 UI에서는 이를 Fluent 변형에 매핑합니다."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Tab 키로 선택 영역의 들여쓰기 다시 지정"
 
 msgid "Tab width"
-msgstr ""
+msgstr "탭 너비"
 
 msgid "Tabs"
-msgstr ""
+msgstr "탭"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "텍스트 파일 서식"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "디버거는 패키지와 참조처럼 프로젝트의 일부로 간주되지 않는 종속성의 코드를 한 단계씩 실행하고 예외를 발생시킵니다."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "문서 규칙은 XML로 정의됩니다. 전체 설명은 도움말을 클릭하세요."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "이 기본 설정은 MonoDevelop을 다음에 시작할 때 적용됩니다."
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "이 옵션 패널은 추가 기능에서 제공하며 아직 새 UI에 연결되지 않았습니다."
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "상표"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "경고를 오류로 처리"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "각 항목에 글머리 기호 사용"
 
 msgid "Use git for version control"
 msgstr "버전 관리에 Git 사용"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "제안 모드 사용(입력 시 확정하지 않음)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "기본 F# 컴파일러 사용"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "기본 네임스페이스를 모든 네임스페이스의 루트로 사용"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "가장 가까운 ChangeLog 파일 사용"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "새 변수 트리 보기 사용"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "사용자 인터페이스 언어"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "사용자 인터페이스 테마"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "사용자 XML 스키마"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "사용자 번들은 LanguageBundles 폴더에 있으며 기본 번들은 IDE에서 제공합니다."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "충돌 보기"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Visual Studio 스타일(MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "경고 수준:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "경고"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "단어 분리 모드"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "자동 줄 바꿈"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "'of the'가 앞에 붙어 재정렬될 수 있는 단어(예: 'a list of the items')와 재정렬을 유발하는 접두어입니다."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "생성된 요약에서 'the' 접두어를 붙이지 않는 단어(예: 'the index'는 'index'가 이 목록에 없을 때만 'the index'가 됩니다)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "60자에서 줄 바꿈"
 
 msgid "_Scope:"
 msgstr ""
@@ -29378,7 +29378,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -29469,3 +29469,15 @@ msgstr "Razor 보기 페이지를 만듭니다."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Razor 보기 시작 페이지를 만듭니다."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "전역 규칙 집합 파일을 직접 편집합니다(GTK 코드 규칙 탭에서 편집하는 것과 동일한 파일). 규칙 줄 형식: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "UI 디자이너"
+
+
+msgid "Rules"
+msgstr "규칙"

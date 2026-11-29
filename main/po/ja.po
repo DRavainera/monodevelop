@@ -28918,25 +28918,25 @@ msgstr "…"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(なし)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "About MonoDevelop"
 msgstr ""
 
 msgid "Acronyms"
-msgstr ""
+msgstr "頭文字語"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "書式変更を元に戻す手順として追加する"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "変更されたファイルごとに 1 行を追加する"
 
 msgid "Add to open solution"
 msgstr "開いているソリューションに追加"
@@ -28948,85 +28948,85 @@ msgid "Add-in Manager"
 msgstr ""
 
 msgid "Add…"
-msgstr ""
+msgstr "追加…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "F# インタラクティブに行を送信した後、次の行に進む"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "メッセージのテキストを揃える"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "子音のみで構成される単語 (sql など) や大文字のみの単語 (HTML など) はすべて頭文字語として扱われます。ただし、頭文字語を定義することで認識を改善できます。"
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "開いているエディターに適用する"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "名前空間をディレクトリ名に関連付ける"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "ソースの自動ダウンロード"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "更新を自動的に確認する"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "要素を自動的に補完する"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "中かっこを自動的に挿入する"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "閉じるフラグメントを自動的に挿入する"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "ソリューションを開いたときにパッケージを自動的に復元する。"
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "検索パターンの大文字と小文字の区別を自動的に設定する"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "利用可能なカラー テーマ"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "コンパイル前"
 
 msgid "Browse…"
-msgstr ""
+msgstr "参照…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "実行前にビルドする"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "テストの実行前にビルドする"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "複数のプロジェクトを並列でビルドする"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "C# のコード操作 (リファクタリング)。操作のチェックを解除すると無効になります (GTK UI が書き込む CodeActions.C#.* キーと同じです。既定では有効)。"
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "C# のコード スタイル設定 (GTK UI が書き込むものと同じ Roslyn キーで保存されます。ライブ プレビューに選択したスタイルが表示されます)。"
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "ChangeLog の更新モード"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "ソリューションを開いたときにパッケージの更新を確認する。"
 
 msgid "Code snippets"
-msgstr ""
+msgstr "コード スニペット"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "ユーザー定義タスクの色 (#RRGGBB 形式)。"
 
 msgid "Company"
-msgstr ""
+msgstr "会社"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "コンパイラーのパス"
 
 msgid "Count"
 msgstr ""
@@ -29038,352 +29038,352 @@ msgid "Create a directory for the solution"
 msgstr "ソリューション用のディレクトリを作成"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "保存前にファイルのバックアップ コピーを作成する"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "既定のプロジェクト ディレクトリ"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "シンボルの定義:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "ChangeLog エントリを生成しない"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "何もしない"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "インデント マーカーを表示する"
 
 msgid "Editor"
-msgstr ""
+msgstr "エディター"
 
 msgid "Email"
-msgstr ""
+msgstr "メール アドレス"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "空の環境"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "テキスト エディターでアニメーションを有効にする"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "自動テストを有効にする"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "自動コード補完を有効にする"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "インストルメンテーションを有効にする"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "最適化を有効にする"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "選択範囲を囲むキーを有効にする"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "一部の診断ログを有効にする"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "評価"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "評価のタイムアウト (ミリ秒)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "展開"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "展開は省略形を完全な単語に対応付けます (例: 'arg' → 'argument')。これによりジェネレーターは 'arg' ではなく 'arguments' を読み取ります。"
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "F# コンパイラー"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "XML スキーマに関連付けられたファイル拡張子"
 
 msgid "File format default"
-msgstr ""
+msgstr "ファイル形式の既定値"
 
 msgid "File name"
-msgstr ""
+msgstr "ファイル名"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "ファイルの幅 (ルーラーの列)"
 
 msgid "Filter"
-msgstr ""
+msgstr "フィルター"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "参照可能なメンバーで補完リストを絞り込む"
 
 msgid "Find"
 msgstr ""
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "フラットなフォルダー構造"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "既定でコメントを折りたたむ"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "既定で領域を折りたたむ"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "オーバーフロー チェックを生成する"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "変数ウィンドウで非公開メンバーをグループ化する"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "変数ウィンドウで静的メンバーをグループ化する"
 
 msgid "Header text"
-msgstr ""
+msgstr "ヘッダーのテキスト"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "階層的なフォルダー構造"
 
 msgid "High priority"
-msgstr ""
+msgstr "高優先度"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "変更された行を強調表示する"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "現在の行を強調表示する"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "識別子の参照を強調表示する"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "対応するかっこを強調表示する"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "エディターで変更可能なバインドを強調表示する (下線付き)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "警告を無視する:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "補完リストにコード スニペットを含める"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "補完リストにキーワードを含める"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "新しく作成するファイルに標準のヘッダーを含める"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "各エントリをインデントする"
 
 msgid "Indent width"
-msgstr ""
+msgstr "インデントの幅"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "スペースでインデントする"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "タブでインデントする"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "インデント モード"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "初期ディレクトリ"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "インストール済みの言語バンドル"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "インストール済みのランタイム"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "バージョン コントロールと統合する"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "最初に移動"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "ファイル名とメッセージを別々の行に保持する"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "行末"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "ランタイム サービスに登録されているランタイムを一覧表示します。既定値は従来の MonoDevelop.Ide.DefaultTargetRuntime キーで保存されます。"
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "前回のソリューションを読み込む"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "ドキュメントを開くときに前回のユーザー プロパティを読み込む"
 
 msgid "Low priority"
-msgstr ""
+msgstr "低優先度"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "MSBuild の詳細度"
 
 msgid "Macros"
-msgstr ""
+msgstr "マクロ"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "マクロはドキュメント テンプレート内で ${Tag} として展開されます。DocFood 構成 (Macros) に保存され、ジェネレーターが読み取る XML と同じです。"
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "余白と折りたたみ"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "メニュー コマンド"
 
 msgid "Message bubbles"
-msgstr ""
+msgstr "メッセージ バブル"
 
 msgid "Message header"
-msgstr ""
+msgstr "メッセージ ヘッダー"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Microsoft .NET Core SDK の場所"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "下へ移動"
 
 msgid "Move Up"
-msgstr ""
+msgstr "上へ移動"
 
 msgid "New Solution"
 msgstr "新しいソリューション"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "タブ以外の文字の後にタブを挿入しない"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "通常の優先度"
 
 msgid "On startup"
-msgstr ""
+msgstr "起動時"
 
 msgid "Open folder"
-msgstr ""
+msgstr "フォルダーを開く"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "出力パッド"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "パッケージの復元"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "パッケージの更新"
 
 msgid "Package sources"
-msgstr ""
+msgstr "パッケージ ソース"
 
 msgid "Pad"
-msgstr ""
+msgstr "パッド"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "並べ替えのための前置詞"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "保存するか確認する"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "NuGet.Config を NuGet.Configuration Settings 経由で読み書きします (GTK UI と同じバックエンド)。"
 
 msgid "Ready"
 msgstr ""
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "保存時にドキュメントを再フォーマットする"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "エラーと使用状況情報を送信して MonoDevelop の改善に役立てる。"
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "コミット時にすべてのファイルについて ChangeLog エントリを要求する"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "既定値にリセット"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "リソースの名前付け"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "MonoDevelop を再起動"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "警告があっても実行する"
 
 msgid "Save all files"
-msgstr ""
+msgstr "すべてのファイルを保存"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "スキーマは MonoDevelop データ フォルダーの XmlSchemas にあります。拡張子は XmlEditor.AddIn.Options の Association* プロパティとして保存されます (GTK UI と同じ)。"
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "列ルーラーを表示する"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "ビルド後にエラー パッドを表示する"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "折りたたみ余白を表示する"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "エディターで関数型のシグネチャを表示する"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "不可視文字を表示する"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "インポートされていない名前空間の項目を表示する"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "行番号を表示する"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "プロシージャ行の区切り記号を表示する"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "スキーマの注釈を表示する"
 
 msgid "Show start window"
-msgstr ""
+msgstr "スタート ウィンドウを表示する"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "スマート セミコロン配置"
 
 msgid "Solution name:"
 msgstr "ソリューション名:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "ソース URL"
 
 msgid "Spaces"
-msgstr ""
+msgstr "スペース"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -29401,163 +29401,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "MonoDevelopProperties.xml では ColorScheme (ライト) / ColorScheme-Dark (ダーク) として保存されます。GTK UI と同じキーです。ユーザー テーマは ColorThemes フォルダーにあります。"
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "DotNetCoreRuntimeFileName として保存されます (GTK UI と同じキー)。変更すると開いている .NET Core プロジェクトが再評価されます。"
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "MonoDevelopProperties.xml に FontProperties (入れ子) として保存されます。GTK UI と同じキーです。"
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "MonoDevelopProperties.xml の PackageManagementSettings 下に入れ子のプロパティとして保存されます。GTK UI と同じです。"
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "XmlEditor.AddIn.Options 下に入れ子のプロパティとして保存されます。GTK UI と同じです。"
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "グローバル ポリシー セットの ChangeLogPolicy エントリとして保存されます。GTK UI と同じです。"
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "グローバル ポリシー セット (Policies/UserDefault.mdpolicy.xml) の DotNetNamingPolicy エントリとして保存されます。GTK UI と同じです。"
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "グローバル ポリシー セット (Policies/UserDefault.mdpolicy.xml) の StandardHeader エントリとして保存されます。GTK UI と同じです。"
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "グローバル ポリシー セットの TextStylePolicy エントリとして保存されます (GTK UI と同じキー)。MimeType ごとのポリシー セット選択ツリーにはアドイン エンジンが必要です。"
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "グローバル ポリシー セットの VersionControlPolicy エントリとして保存されます。GTK UI と同じです。"
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "VersionControl.config に保存されます (GTK UI が読み取るのと同じファイルです。リポジトリは保持されます)。"
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "従来の CompletionOptionsHideAdvancedMembers キーで保存されます。"
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "MonoDevelopProperties.xml の従来の MonoDevelop.Debugger.DebuggingService.* キーで保存されます。"
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "従来の PerformanceDiagnosticsAddIn.OutputPath キーで保存されます。"
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "従来のキー MonoDevelop.AnalysisCore.AnalysisEnabled_V2 と Testing.EnableUnitTestEditorIntegration で保存されます。「ソリューション全体」は Roslyn の言語別オプション キーに依存し、Roslyn 参照が接続されるまで無効のままです。"
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "MonoDevelopProperties.xml の従来のキー MonoDevelop.VersionControl.Git.* で保存されます。"
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "GTK UI が OptionKey.GetPropertyName() で計算するのと同じ Roslyn の言語別キーで保存されます。"
 
 msgid "System"
-msgstr ""
+msgstr "システム"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "システムはオペレーティング システムのライト/ダーク設定に従います。従来の GTK ダイアログではインストール済みの GTK テーマを一覧表示していましたが、新しい UI では Fluent バリアントにマップされます。"
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Tab キーで選択範囲を再インデントする"
 
 msgid "Tab width"
-msgstr ""
+msgstr "タブ幅"
 
 msgid "Tabs"
-msgstr ""
+msgstr "タブ"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "テキスト ファイルの書式設定"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "デバッガーはコード内にステップ インし、パッケージや参照などプロジェクトの一部と見なされない依存関係で例外に遭遇する可能性があります。"
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "ドキュメント規則は XML で定義されています。詳細については [ヘルプ] をクリックしてください。"
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "これらの設定は次回 MonoDevelop を起動したときに反映されます"
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "このオプション パネルはアドインによって提供されており、まだ新しい UI に接続されていません。"
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "商標"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "警告をエラーとして扱う"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "各エントリに行頭文字を使用する"
 
 msgid "Use git for version control"
 msgstr "バージョン管理に Git を使用する"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "提案モードを使用する (入力時に確定しない)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "既定の F# コンパイラーを使用する"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "既定の名前空間をすべての名前空間のルートとして使用する"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "最も近い ChangeLog ファイルを使用する"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "新しい変数ツリー ビューを使用する"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "ユーザー インターフェイスの言語"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "ユーザー インターフェイスのテーマ"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "ユーザー XML スキーマ"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "ユーザー バンドルは LanguageBundles フォルダーにあります。組み込みバンドルは IDE によって提供されます。"
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "競合を表示"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Visual Studio 形式 (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "警告レベル:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "警告"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "単語の折り返しモード"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "折り返し"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "先頭の 'of the' とともに並べ替え可能な語 (例: 'a list of the items') と、並べ替えを引き起こす前置詞。"
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "生成される概要で 'the' を接頭辞として付けない語 (例: 'the index' は 'index' がこのリストにない場合のみ 'the index' になります)。"
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "60 文字で行を折り返す"
 
 msgid "_Scope:"
 msgstr ""
@@ -29566,7 +29566,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -29657,3 +29657,15 @@ msgstr "Razor ビュー ページを作成します。"
 
 msgid "Creates a Razor View Start Page."
 msgstr "Razor ビュー スタート ページを作成します。"
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "グローバルなルールセット ファイルを直接編集します (GTK の [コード規則] タブが編集するのと同じファイルです)。規則行の形式: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>。"
+
+
+msgid "UI Designer"
+msgstr "UI デザイナー"
+
+
+msgid "Rules"
+msgstr "規則"

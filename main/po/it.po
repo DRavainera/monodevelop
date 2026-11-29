@@ -29356,25 +29356,25 @@ msgstr "…"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(nessuno)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "About MonoDevelop"
 msgstr ""
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Acronimi"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Aggiungi un passaggio di annullamento per le modifiche di formattazione"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Aggiungi una riga per ogni file modificato"
 
 msgid "Add to open solution"
 msgstr "Aggiungi alla soluzione aperta"
@@ -29386,85 +29386,85 @@ msgid "Add-in Manager"
 msgstr ""
 
 msgid "Add…"
-msgstr ""
+msgstr "Aggiungi…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Passa alla riga successiva quando invii una riga a F# Interactive"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Allinea il testo del messaggio"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Tutte le parole composte solo da consonanti (come sql) e/o da lettere maiuscole (come HTML) vengono trattate come acronimi. Tuttavia, il riconoscimento degli acronimi può essere migliorato definendoli."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Applica agli editor aperti"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Associa gli spazi dei nomi ai nomi delle directory"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Download automatico del codice sorgente"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Controlla automaticamente gli aggiornamenti"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Completa automaticamente gli elementi"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Inserisci automaticamente le parentesi graffe"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Inserisci automaticamente i frammenti di chiusura"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Ripristina automaticamente i pacchetti all’apertura di una soluzione."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Imposta automaticamente la distinzione tra maiuscole e minuscole per i criteri di ricerca"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Temi colore disponibili"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Prima della compilazione"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Sfoglia…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Compila prima dell’esecuzione"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Compila prima di eseguire i test"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Compila più progetti in parallelo"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "Azioni sul codice C# (refactoring). Deseleziona un’azione per disattivarla (stesse chiavi CodeActions.C#.* scritte dall’interfaccia GTK; attive per impostazione predefinita)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "Opzioni di stile del codice C# ( salvate con le stesse chiavi Roslyn scritte dall’interfaccia GTK; l’anteprima dal vivo mostra lo stile selezionato)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "Modalità di aggiornamento di ChangeLog"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Controlla gli aggiornamenti dei pacchetti all’apertura di una soluzione."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Frammenti di codice"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Colori per le attività definite dall’utente, nel formato #RRGGBB."
 
 msgid "Company"
-msgstr ""
+msgstr "Azienda"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Percorso del compilatore"
 
 msgid "Count"
 msgstr ""
@@ -29476,352 +29476,352 @@ msgid "Create a directory for the solution"
 msgstr "Crea una directory per la soluzione"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Crea copie di backup dei file prima del salvataggio"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Directory predefinita dei progetti"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Definisci i simboli:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "Non generare voci di ChangeLog"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Non fare nulla"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Mostra i marcatori di rientro"
 
 msgid "Editor"
-msgstr ""
+msgstr "Editor"
 
 msgid "Email"
-msgstr ""
+msgstr "Indirizzo e-mail"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Ambiente vuoto"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Abilita le animazioni nell’editor di testo"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Abilita i test automatici"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Abilita il completamento automatico del codice"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Abilita la strumentazione"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Abilita le ottimizzazioni"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Abilita i tasti per racchiudere la selezione"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Abilita una certa registrazione diagnostica"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Valutazione"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Timeout di valutazione (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Espansioni"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Le espansioni associano un’abbreviazione alla sua parola completa (ad es. 'arg' → 'argument') in modo che il generatore legga 'arguments' invece di 'arg'."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "Compilatore F#"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "Estensioni di file associate a schemi XML"
 
 msgid "File format default"
-msgstr ""
+msgstr "Valore predefinito del formato file"
 
 msgid "File name"
-msgstr ""
+msgstr "Nome file"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Larghezza del file (colonna della riga)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Filtro"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "Filtra l’elenco di completamento in base ai membri esplorabili"
 
 msgid "Find"
 msgstr ""
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Struttura di cartelle piatta"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Riduci i commenti per impostazione predefinita"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Riduci le aree per impostazione predefinita"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Genera i controlli di overflow"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Raggruppa i membri non pubblici nelle finestre delle variabili"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Raggruppa i membri statici nelle finestre delle variabili"
 
 msgid "Header text"
-msgstr ""
+msgstr "Testo dell’intestazione"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Struttura di cartelle gerarchica"
 
 msgid "High priority"
-msgstr ""
+msgstr "Priorità alta"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Evidenzia le righe modificate"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Evidenzia la riga corrente"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Evidenzia i riferimenti agli identificatori"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Evidenzia le parentesi corrispondenti"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Evidenzia le associazioni modificabili nell’editor (sottolineate)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Ignora gli avvisi:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Includi i frammenti di codice nell’elenco di completamento"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Includi le parole chiave nell’elenco di completamento"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "Includi l’intestazione standard nei file appena creati"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Rientra ogni voce"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Larghezza del rientro"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Rientra con spazi"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Rientra con tabulazioni"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Modalità di rientro"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Directory iniziale"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Pacchetti di linguaggio installati"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Runtime installati"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Integra con il controllo versione"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Vai al primo"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "Mantieni il nome del file e i messaggi su righe separate"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Terminazioni di riga"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Elenca i runtime registrati dal servizio di esecuzione; il valore predefinito viene salvato con la chiave legacy MonoDevelop.Ide.DefaultTargetRuntime."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Carica la soluzione precedente"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Carica le proprietà utente precedenti all’apertura dei documenti"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Priorità bassa"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "Verbosa di MSBuild"
 
 msgid "Macros"
-msgstr ""
+msgstr "Macro"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Le macro si espandono come ${Tag} nei modelli di documentazione. Vengono salvate nella configurazione DocFood (Macros), lo stesso XML letto dal generatore."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Margine e riduzione"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Comando di menu"
 
 msgid "Message bubbles"
-msgstr ""
+msgstr "Bolle dei messaggi"
 
 msgid "Message header"
-msgstr ""
+msgstr "Intestazione del messaggio"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Posizione dell’SDK Microsoft .NET Core"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Sposta in basso"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Sposta in alto"
 
 msgid "New Solution"
 msgstr "Nuova soluzione"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Nessuna tabulazione dopo caratteri che non sono tabulazioni"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Priorità normale"
 
 msgid "On startup"
-msgstr ""
+msgstr "All’avvio"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Apri cartella"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Riquadro di output"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Ripristino pacchetti"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Aggiornamenti pacchetti"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Origini pacchetti"
 
 msgid "Pad"
-msgstr ""
+msgstr "Riquadro"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Parole prefisse per il riordinamento"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Chiedi se salvare"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "Legge/scrive NuGet.Config tramite NuGet.Configuration Settings (lo stesso back-end dell’interfaccia GTK)."
 
 msgid "Ready"
 msgstr ""
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Riformatta il documento al salvataggio"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Segnala errori e informazioni sull’utilizzo per aiutare MonoDevelop a migliorare la mia esperienza."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "Richiedi voci di ChangeLog per tutti i file durante il commit"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Ripristina i valori predefiniti"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Denominazione delle risorse"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "Riavvia MonoDevelop"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Esegui anche in presenza di avvisi"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Salva tutti i file"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "Gli schemi si trovano in XmlSchemas nella cartella dati di MonoDevelop; le estensioni vengono salvate come proprietà Association* sotto XmlEditor.AddIn.Options (come nell’interfaccia GTK)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Mostra la riga colonna"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Mostra il riquadro degli errori dopo la compilazione"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Mostra il margine di riduzione"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Mostra le firme dei tipi di funzione nell’editor"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Mostra i caratteri invisibili"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Mostra gli elementi degli spazi dei nomi non importati"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Mostra i numeri di riga"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Mostra i separatori di riga delle routine"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Mostra le annotazioni dello schema"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Mostra la finestra di avvio"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Posizionamento intelligente dei punti e virgola"
 
 msgid "Solution name:"
 msgstr "Nome della soluzione:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "URL di origine"
 
 msgid "Spaces"
-msgstr ""
+msgstr "Spazi"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -29839,163 +29839,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "Salvato come ColorScheme (chiaro) / ColorScheme-Dark (scuro) in MonoDevelopProperties.xml, con le stesse chiavi dell’interfaccia GTK. I temi utente si trovano nella cartella ColorThemes."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "Salvato come DotNetCoreRuntimeFileName (stessa chiave dell’interfaccia GTK); modificarlo rivaluta i progetti .NET Core aperti."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Salvato come FontProperties (annidato) in MonoDevelopProperties.xml, con le stesse chiavi dell’interfaccia GTK."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "Salvato come proprietà annidate sotto PackageManagementSettings in MonoDevelopProperties.xml, come nell’interfaccia GTK."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Salvato come proprietà annidate sotto XmlEditor.AddIn.Options, come nell’interfaccia GTK."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Salvato come voce ChangeLogPolicy del set di criteri globale, come nell’interfaccia GTK."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Salvato come voce DotNetNamingPolicy del set di criteri globale (Policies/UserDefault.mdpolicy.xml), come nell’interfaccia GTK."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Salvato come voce StandardHeader del set di criteri globale (Policies/UserDefault.mdpolicy.xml), come nell’interfaccia GTK."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Salvato come voce TextStylePolicy del set di criteri globale (stesse chiavi dell’interfaccia GTK). L’albero di selezione dei set di criteri per MimeType richiede il motore dei plug-in."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Salvato come voce VersionControlPolicy del set di criteri globale, come nell’interfaccia GTK."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "Salvato in VersionControl.config (lo stesso file letto dall’interfaccia GTK; i repository vengono conservati)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Salvato con la chiave legacy CompletionOptionsHideAdvancedMembers."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Salvato con le chiavi legacy MonoDevelop.Debugger.DebuggingService.* in MonoDevelopProperties.xml."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Salvato con la chiave legacy PerformanceDiagnosticsAddIn.OutputPath."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Salvato con le chiavi legacy MonoDevelop.AnalysisCore.AnalysisEnabledV2 e Testing.EnableUnitTestEditorIntegration. «Intera soluzione» dipende da una chiave di opzione Roslyn per linguaggio e resta disattivata finché il riferimento a Roslyn non viene collegato."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Salvato con le chiavi legacy MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Salvato con le stesse chiavi Roslyn per linguaggio calcolate dall’interfaccia GTK tramite OptionKey.GetPropertyName()."
 
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "Sistema segue l’impostazione chiaro/scuro del sistema operativo. La vecchia finestra GTK elencava i temi GTK installati; la nuova interfaccia li mappa alle varianti Fluent."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Il tasto Tab riapplica il rientro alla selezione"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Larghezza della tabulazione"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tabulazioni"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Formattazione dei file di testo"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "Il debugger entrerà nel codice e intercetterà eccezioni nelle dipendenze non considerate parte del progetto, come pacchetti e riferimenti."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "Le regole di documentazione sono definite tramite XML. Fai clic su Aiuto per una spiegazione completa."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Queste preferenze avranno effetto al prossimo avvio di MonoDevelop"
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Questo pannello di opzioni è fornito da un plug-in e non è ancora collegato alla nuova interfaccia."
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "Marchio registrato"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Considera gli avvisi come errori"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Usa punti elenco per ogni voce"
 
 msgid "Use git for version control"
 msgstr "Usa git per il controllo delle versioni"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Usa la modalità suggerimento (non confermare durante la digitazione)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Usa il compilatore F# predefinito"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Usa lo spazio dei nomi predefinito come radice di tutti gli spazi dei nomi"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "Usa il file ChangeLog più vicino"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Usa la nuova visualizzazione ad albero delle variabili"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Lingua dell’interfaccia utente"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Tema dell’interfaccia utente"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Schemi XML utente"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "I pacchetti utente si trovano nella cartella LanguageBundles; quelli integrati sono forniti dall’IDE."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Visualizza i conflitti"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Stile Visual Studio (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Livello di avviso:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Avvisi"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Modalità di interruzione delle parole"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Ritorno a capo automatico"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Parole che possono essere riordinate con il prefisso 'of the' (ad es. 'a list of the items') e le parole prefisse che attivano il riordinamento."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Parole che non assumono mai il prefisso 'the' nei riepiloghi generati (ad es. 'the index' diventa 'the index' solo se 'index' non è in questo elenco)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Ritorna a capo le righe a 60 caratteri"
 
 msgid "_Scope:"
 msgstr ""
@@ -30004,7 +30004,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -30095,3 +30095,15 @@ msgstr "Crea una pagina della vista Razor."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Crea una pagina di avvio della vista Razor."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Modifica direttamente il file globale delle regole (lo stesso file modificato dalla scheda Regole codice di GTK). Righe di regola: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "Progettista UI"
+
+
+msgid "Rules"
+msgstr "Regole"

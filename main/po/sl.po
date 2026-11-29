@@ -134,17 +134,15 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1199
 msgid "'null' checking:"
-msgstr ""
+msgstr "Preverjanje \"null\":"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1196
-#, fuzzy
 msgid "'this.' preferences:"
-msgstr "Najdi reference"
+msgstr "Nastavitve \"this.\":"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1198
-#, fuzzy
 msgid "'var' preferences:"
-msgstr "Najdi reference"
+msgstr "Nastavitve \"var\":"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1447
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:829
@@ -434,9 +432,8 @@ msgstr "Ustvari novo C# spletno storitev"
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:11
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1568
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1571
-#, fuzzy
 msgid ".NET Core"
-msgstr "Dodaj sredstva"
+msgstr ".NET Core"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore/DotNetCoreDevCertsTool.cs:46
 msgid ".NET Core Certificate Manager"
@@ -502,7 +499,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:37
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:95
 msgid ".NET Naming Policies"
-msgstr ""
+msgstr ".NET pravila poimenovanja"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/PortableFrameworkSubsetNodeBuilder.cs:62
 msgid ".NET Portable Subset"
@@ -524,9 +521,8 @@ msgid ".NET Runtime"
 msgstr "Runtime okolje:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:25
-#, fuzzy
 msgid ".NET Runtimes"
-msgstr "Runtime okolje:"
+msgstr ".NET izvajalna okolja"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:272
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:283
@@ -1642,7 +1638,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:750
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:826
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Scaffolding/Scaffolders/EmptyApiControllerScaffolder.cs:34
 #, fuzzy
@@ -1658,9 +1654,8 @@ msgid "API Controller with read / write actions"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:876
-#, fuzzy
 msgid "API Documentation"
-msgstr "Dokumentacija"
+msgstr "Dokumentacija API"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Templates.addin.xml:137
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:251
@@ -1701,9 +1696,8 @@ msgstr "NUnit nastavitve"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:253
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:280
-#, fuzzy
 msgid "ASP.NET Directory"
-msgstr "Direktorij"
+msgstr "Imenik ASP.NET"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:193
 #, fuzzy
@@ -2102,9 +2096,8 @@ msgstr "Aktivna nastavitev"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:368
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:209
-#, fuzzy
 msgid "Active Runtime"
-msgstr "Aktivna nastavitev"
+msgstr "Dejavno izvajalno okolje"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:490
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/EnvironmentVariableCollectionEditor.cs:67
@@ -2232,9 +2225,8 @@ msgid "Add Package Source"
 msgstr "Upravitelj E-_Dodatkov..."
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/MonoDevelop.Deployment.addin.xml:10
-#, fuzzy
 msgid "Add Package..."
-msgstr "Upravitelj E-_Dodatkov..."
+msgstr "Dodaj paket..."
 
 #: ../src/addins/MonoDevelop.Packaging/MonoDevelop.Packaging.Gui/AddPlatformImplementationDialog.UI.cs:41
 #, fuzzy
@@ -2282,9 +2274,8 @@ msgstr "Dodaj datoteke..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:261
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:268
-#, fuzzy
 msgid "Add View..."
-msgstr "Dodaj datoteke"
+msgstr "Dodaj pogled..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:972
 #, fuzzy
@@ -2302,9 +2293,8 @@ msgid "Add _Platform Implementation..."
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/Gui/MonoDevelop.VersionControl.CommitMessageStylePanelWidget.cs:109
-#, fuzzy
 msgid "Add a blank line between messages"
-msgstr "_Vstavi prazne vrstice med polji (spremenljivkami)"
+msgstr "Vstavi prazno vrstico med sporočila"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:177
 msgid "Add a new binding for this command"
@@ -2494,9 +2484,8 @@ msgid "Add the user defined header to the top of the file"
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:179
-#, fuzzy
 msgid "Add to Ignore List"
-msgstr "Prikaži ignorirane teste"
+msgstr "Dodaj na seznam prezrtih"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.ExtractInterface/ExtractInterfaceDialog.cs:155
 #, fuzzy
@@ -2700,9 +2689,8 @@ msgid "Advanced Settings"
 msgstr "Paketi"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:138
-#, fuzzy
 msgid "Advanced options"
-msgstr "Paketi"
+msgstr "Napredne možnosti"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:74
 msgid "Adventure style game"
@@ -2833,7 +2821,7 @@ msgstr "Dovoli uporabo '_unsafe' koda"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:112
 msgid "Allow implicit property evaluation and method invocation"
-msgstr ""
+msgstr "Dovoli implicitno vrednotenje lastnosti in klicanje metod"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:146
 msgid "Alpha updates (very often, very unstable)"
@@ -2854,16 +2842,14 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:77
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:146
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:105
-#, fuzzy
 msgid "Always"
 msgstr "Vedno ustvari varnostno kopijo"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:49
 msgid "Always ask for conversion"
-msgstr ""
+msgstr "Vedno vprašaj za pretvorbo"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:51
-#, fuzzy
 msgid "Always convert line endings"
 msgstr "Pojdi v vrstico"
 
@@ -3067,7 +3053,7 @@ msgstr ""
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:146
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:211
 msgid "Any CPU"
-msgstr ""
+msgstr "Kateri koli CPU"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Policies.addin.xml:33
 msgid "Apache 2.0 License"
@@ -3092,9 +3078,8 @@ msgid "App URL:"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:151
-#, fuzzy
 msgid "Appearance"
-msgstr "<b>Napredno</b>"
+msgstr "Videz"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:77
 #, fuzzy
@@ -3215,7 +3200,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPropertiesDialog.cs:161
 #: ../external/xwt/Xwt/Xwt/Command.cs:75
 msgid "Apply"
-msgstr ""
+msgstr "Uporabi"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.ApplyPolicyDialog.cs:29
 #, fuzzy
@@ -3224,7 +3209,7 @@ msgstr "Prevajalnik:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:371
 msgid "Apply Policy..."
-msgstr ""
+msgstr "Uporabi politiko..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.StashManagerDialog.cs:55
 msgid "Apply and Remove"
@@ -3500,9 +3485,8 @@ msgstr "_Argumenti:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:369
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:100
-#, fuzzy
 msgid "Arguments"
-msgstr "_Argumenti:"
+msgstr "Argumenti:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/AssemblyRunConfigurationEditor.cs:114
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/ProcessRunConfigurationEditor.cs:77
@@ -3524,7 +3508,7 @@ msgstr ""
 #: ../src/addins/AspNet/Execution/XspOptionsPanelWidget.cs:80
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:104
 msgid "Ask"
-msgstr ""
+msgstr "Vprašaj"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:307
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/AssemblyReferencePanel.cs:154
@@ -3551,9 +3535,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/DisplayBinding.cs:47
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/AssemblyBrowserViewContent.cs:67
-#, fuzzy
 msgid "Assembly Browser"
-msgstr "Spletni brskalnik"
+msgstr "Brskalnik sklopov"
 
 #: ../src/addins/VBNetBinding/templates/AssemblyInfo.xft.xml:9
 #: ../src/addins/CSharpBinding/templates/AssemblyInfo.xft.xml:9
@@ -3649,7 +3632,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:80
 msgid "Attach to Process..."
-msgstr ""
+msgstr "Pridruži se procesu..."
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.AttachToProcessDialog.cs:44
 msgid "Attach to:"
@@ -3691,9 +3674,8 @@ msgstr "Avtor:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:11
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:42
-#, fuzzy
 msgid "Author Information"
-msgstr "Informacije o rešitvi"
+msgstr "Podatki o avtorju"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitCommitDialogExtensionWidget.cs:88
 #, fuzzy
@@ -3716,9 +3698,8 @@ msgstr "Avtor:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:171
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:150
-#, fuzzy
 msgid "Authors"
-msgstr "Avtor:"
+msgstr "Avtorji"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.cs:390
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.AuthorSectionAccessible.cs:61
@@ -3767,29 +3748,24 @@ msgid "Automatically check for updates:"
 msgstr "Samodejno _vključi najdene datoteke"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:87
-#, fuzzy
 msgid "Automatically format block on }"
-msgstr "Samodejno _vključi najdene datoteke"
+msgstr "Samodejno oblikuj blok pri znaku }"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:96
-#, fuzzy
 msgid "Automatically format on paste"
-msgstr "Samodejno _vključi najdene datoteke"
+msgstr "Samodejno oblikuj ob prilepljanju"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:92
-#, fuzzy
 msgid "Automatically format on return"
-msgstr "Samodejno _vključi najdene datoteke"
+msgstr "Samodejno oblikuj po pritisku Enterja"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:82
-#, fuzzy
 msgid "Automatically format statement on ;"
-msgstr "Samodejno _vključi najdene datoteke"
+msgstr "Samodejno oblikuj stavek pri znaku ;"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:77
-#, fuzzy
 msgid "Automatically format when typing"
-msgstr "Samodejno _vključi najdene datoteke"
+msgstr "Samodejno oblikuj med tipkanjem"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItemTitleTab.cs:325
 #, fuzzy
@@ -3817,17 +3793,16 @@ msgstr "Samodejno _vključi najdene datoteke"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:2145
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:29
 msgid "Automatically stash/unstash changes when switching branches"
-msgstr ""
+msgstr "Ob preklopu vej samodejno shrani in obnovi spremembe"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:71
-#, fuzzy
 msgid "Automatically stash/unstash local changes"
-msgstr "Samodejno _vključi najdene datoteke"
+msgstr "Samodejno shrani in obnovi lokalne spremembe"
 
 #: ../src/addins/MonoDevelop.GtkCore/Gui/MonoDevelop.GtkCore.Dialogs.GtkDesignerOptionsPanelWidget.cs:24
 msgid ""
 "Automatically switch to the \"GUI Builder\" layout when opening the designer"
-msgstr ""
+msgstr "Ob odprtju oblikovalnika samodejno preklopi na postavitev »GUI Builder«"
 
 #: ../src/addins/MonoDevelop.Autotools/MonoDevelop.Autotools.addin.xml:35
 msgid "Autotools"
@@ -3907,9 +3882,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.BehaviorPanel.cs:246
-#, fuzzy
 msgid "Backspace removes indentation"
-msgstr "<b>Generator koda</b>"
+msgstr "Backspace odstrani zamik"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/PackageSourceViewModelChecker.cs:175
 msgid "Bad request"
@@ -4498,7 +4472,7 @@ msgstr "Vse datoteke"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:115
 msgid "Call string-conversion function on objects in variables windows"
-msgstr ""
+msgstr "Za objekte v oknih spremenljivk pokliči funkci za pretvorbo v niz"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:42
 msgid "Camera tools, etc."
@@ -4587,9 +4561,8 @@ msgstr "Odpri datoteko ali rešitev"
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:192
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:133
 #: ../external/xwt/Xwt/Xwt/Command.cs:61
-#, fuzzy
 msgid "Cancel"
-msgstr "Izgradnja ni uspela-"
+msgstr "Prekliči"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/DirtyFilesDialog.cs:123
 #, fuzzy
@@ -5662,7 +5635,6 @@ msgstr "Nalagam..."
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.PreviewVisualizers/PreviewVisualizerWindow.cs:63
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:479
 #: ../external/xwt/Xwt/Xwt/Command.cs:64
-#, fuzzy
 msgid "Close"
 msgstr "Zapri"
 
@@ -5808,9 +5780,8 @@ msgid "Code"
 msgstr "Izvorna koda"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:132
-#, fuzzy
 msgid "Code Actions"
-msgstr "Akcije"
+msgstr "Dejanja kode"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:74
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:75
@@ -5821,14 +5792,12 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:40
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:104
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:108
-#, fuzzy
 msgid "Code Formatting"
-msgstr "Generator koda"
+msgstr "Oblikovanje kode"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:133
-#, fuzzy
 msgid "Code Generation"
-msgstr "Generator koda"
+msgstr "Generiranje kode"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:19
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:51
@@ -5838,24 +5807,20 @@ msgid "Code Navigation"
 msgstr "Nastavitve"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:134
-#, fuzzy
 msgid "Code Rules"
-msgstr "Ponastavi nastavitve"
+msgstr "Pravila kode"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:32
-#, fuzzy
 msgid "Code Snippets"
-msgstr "Ponastavi nastavitve"
+msgstr "Odseki kode"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:338
-#, fuzzy
 msgid "Code Style"
-msgstr "Ponastavi nastavitve"
+msgstr "Slog kode"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1201
-#, fuzzy
 msgid "Code block preferences:"
-msgstr "Izbrane reference"
+msgstr "Nastavitve bloka kode:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/ProjectOperations.cs:2622
 msgid "Code completion database generation"
@@ -5890,9 +5855,8 @@ msgid "Collection to iterate through"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:153
-#, fuzzy
 msgid "Color Theme"
-msgstr "<b>Elementi</b>"
+msgstr "Barvna tema"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:204
 msgid "Color themes (Visual Studio, Xamarin Studio, TextMate) "
@@ -5930,9 +5894,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:82
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:91
-#, fuzzy
 msgid "Command"
-msgstr "_Ukaz:"
+msgstr "Ukaz:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.ExternalTools/ExternalTool.cs:136
 msgid "Command Arguments for {0}"
@@ -6108,9 +6071,8 @@ msgid "Compiling resource {0} with {1}"
 msgstr "Iščem '{0}' v '{1}'."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1047
-#, fuzzy
 msgid "Complete Word"
-msgstr "Vgnezdena imenska okolja"
+msgstr "Dopolni besedo"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1182
 #, fuzzy
@@ -6403,9 +6365,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:93
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:190
-#, fuzzy
 msgid "Continue"
-msgstr "Omejitve"
+msgstr "Nadaljuj"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/IdeStartup.cs:657
 #, fuzzy
@@ -6437,14 +6398,12 @@ msgid "Controller name:"
 msgstr "_Pojdi do vrstice..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:256
-#, fuzzy
 msgid "Controller..."
-msgstr "_Pojdi do vrstice..."
+msgstr "Krmilnik..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:360
-#, fuzzy
 msgid "Convert Solution Format..."
-msgstr "MonoDevelop"
+msgstr "Pretvori format rešitve..."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor/SourceEditorWidget.cs:905
 #, fuzzy
@@ -6484,7 +6443,7 @@ msgstr "Pojdi v vrstico"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:978
 #: ../external/xwt/Xwt/Xwt/Command.cs:69
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:138
-#, fuzzy
+
 msgid "Copy"
 msgstr "_Kopiraj"
 
@@ -6540,12 +6499,11 @@ msgid "Copying files..."
 msgstr "Kopiram datoteke..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/AboutMonoDevelopTabPage.cs:113
-#, fuzzy
 msgid "Copyright"
 msgstr "Pravice razmnoževanja:"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:249
-#, fuzzy
+
 msgid "Copyright:"
 msgstr "Pravice razmnoževanja:"
 
@@ -6824,7 +6782,7 @@ msgstr "Paket"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/MonoDevelop.Deployment.addin.xml:7
 msgid "Create Package..."
-msgstr ""
+msgstr "Ustvari paket..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/StatusView.cs:322
 #, fuzzy
@@ -7601,9 +7559,8 @@ msgid "Current Profile:"
 msgstr "Trenutna datoteka"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring/AnalyzeCurrentProjectHandler.cs:56
-#, fuzzy
 msgid "Current Project"
-msgstr "Počisti pretekle projekte"
+msgstr "Trenutni projekt"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:410
 #, fuzzy
@@ -7652,9 +7609,8 @@ msgstr "Trenutni stolpec"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/PolicyOptionsPanel.cs:198
 #: ../src/addins/MonoDevelop.Autotools/MakefileOptionPanelWidget.cs:357
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Projects/ProjectReferenceDescriptor.cs:70
-#, fuzzy
 msgid "Custom"
-msgstr "_Izreži"
+msgstr "Po meri"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/CustomCommand.cs:115
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/CustomCommandWidget.cs:58
@@ -7722,9 +7678,8 @@ msgid "Custom command failed (exit code: {0})"
 msgstr "Ukaz prevajalniku:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:347
-#, fuzzy
 msgid "Custom command list"
-msgstr "Ukaz prevajalniku:"
+msgstr "Seznam ukazov po meri"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/CustomCommand.cs:279
 msgid "Custom command working directory does not exist"
@@ -7768,7 +7723,7 @@ msgstr "Ustvari nov razred"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:686
 #: ../external/xwt/Xwt/Xwt/Command.cs:70
-#, fuzzy
+
 msgid "Cut"
 msgstr "_Izreži"
 
@@ -7814,7 +7769,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/IDEStyleOptionsPanel.cs:204
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:150
 msgid "Dark"
-msgstr ""
+msgstr "Temno"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:95
 msgid "Data visualization software"
@@ -7852,9 +7807,8 @@ msgid "Debug"
 msgstr "Razhroščevanje"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:66
-#, fuzzy
 msgid "Debug All Tests"
-msgstr "Razhroščevanje"
+msgstr "Razhrošči vse teste"
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:36
 #, fuzzy
@@ -7887,9 +7841,8 @@ msgstr "Prazna datoteka s sredstvi"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:63
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:477
-#, fuzzy
 msgid "Debug Test"
-msgstr "Razhroščevanje"
+msgstr "Razhrošči test"
 
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:471
 #, fuzzy
@@ -7897,9 +7850,8 @@ msgid "Debug Test ({0})"
 msgstr "Prazna enumeracija"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:83
-#, fuzzy
 msgid "Debug Test at Caret"
-msgstr "Razhroščevanje"
+msgstr "Razhrošči test pri kazalcu"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:128
 #, fuzzy
@@ -7928,9 +7880,8 @@ msgstr "Počisti pretekle projekte"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:235
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:245
-#, fuzzy
 msgid "Debug information:"
-msgstr "Vključi informacije o razhroščevanju"
+msgstr "Informacije za razhroščevanje:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:61
 #, fuzzy
@@ -7940,9 +7891,8 @@ msgstr "Regularni izrazi"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:928
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:271
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:281
-#, fuzzy
 msgid "Debugger"
-msgstr "Razhroščevanje"
+msgstr "Razhroščevalnik"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:930
 #, fuzzy
@@ -8383,9 +8333,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebugCommands.cs:230
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:83
-#, fuzzy
 msgid "Detach"
-msgstr "Iskanje"
+msgstr "Odklopi"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:104
 #, fuzzy
@@ -8432,7 +8381,7 @@ msgstr "_Komentiraj vrstice"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:105
 msgid "Diagnostic"
-msgstr ""
+msgstr "Diagnostika"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:146
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:150
@@ -8584,9 +8533,8 @@ msgid "Disable Version Control for this solution"
 msgstr "Ustvari prazno javansko rešitev"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Dialogs/VersionControlGeneralOptionsPanel.cs:43
-#, fuzzy
 msgid "Disable Version Control globally"
-msgstr "Nadzor različic"
+msgstr "Globalno onemogoči nadzor različic"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/ViewCommandHandlers.cs:527
 #, fuzzy
@@ -8666,7 +8614,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1208
 msgid "Do not prefer 'this.'"
-msgstr ""
+msgstr "Ne daj prednosti \"this.\""
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CompilerOptionsPanelWidget.cs:204
 msgid "Do not reference mscorlib.dll"
@@ -8836,9 +8784,8 @@ msgstr "Dokumentacija"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:829
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:202
-#, fuzzy
 msgid "Document List"
-msgstr "Dokumentacija"
+msgstr "Seznam dokumentov"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:153
 #, fuzzy
@@ -8933,21 +8880,20 @@ msgid "Downloads"
 msgstr "Nalagam "
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:905
-#, fuzzy
 msgid "Dump Accessibility Tree"
-msgstr "Dostop zavrnjen"
+msgstr "Izpiši drevo dostopnosti"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:908
 msgid "Dump Accessibility Tree (10s)"
-msgstr ""
+msgstr "Izpiši drevo dostopnosti (10 s)"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:902
 msgid "Dump UI Tree"
-msgstr ""
+msgstr "Izpiši drevo uporabniškega vmesnika"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:15
 msgid "Dump live widgets"
-msgstr ""
+msgstr "Izpiši aktivne pripomočke"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:201
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:192
@@ -9002,13 +8948,13 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:37
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:11
-#, fuzzy
+
 msgid "Edit"
 msgstr "_Uredi"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.KeyBindingsPanel.cs:216
 msgid "Edit Binding"
-msgstr ""
+msgstr "Uredi vezavo"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPropertiesDialog.cs:160
 #, fuzzy
@@ -9032,9 +8978,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:733
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ToolsCommands.cs:102
-#, fuzzy
 msgid "Edit Custom Tools..."
-msgstr "_Izreži"
+msgstr "Uredi po merne alate..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:356
 #, fuzzy
@@ -9133,7 +9078,7 @@ msgstr "Dogodek {0}"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1234
 msgid "Elsewhere"
-msgstr ""
+msgstr "Druge"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:28
 #, fuzzy
@@ -9359,9 +9304,8 @@ msgid "Enable automated test support"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.DocFood/gtk-gui/MonoDevelop.DocFood.Options.OptionsPanelWidget.cs:33
-#, fuzzy
 msgid "Enable automatic documentation"
-msgstr "Generiraj _xml dokumentacijo"
+msgstr "Omogoči samodejno dokumentacijo"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.GeneralOptionsPanel.cs:172
 msgid "Enable code _folding"
@@ -9390,9 +9334,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:155
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:156
-#, fuzzy
 msgid "Enable or Disable All Breakpoints"
-msgstr "Počisti vse prelomne točke"
+msgstr "Omogoči ali onemogoči vse prekinitvene točke"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:149
 #, fuzzy
@@ -9414,22 +9357,19 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:66
 msgid "Enable source analysis of open files"
-msgstr ""
+msgstr "Omogoči analizo izvorne kode odprtih datotek"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:68
-#, fuzzy
 msgid "Enable source analysis of whole solution"
-msgstr "Za_pri rešitev"
+msgstr "Omogoči analizo vira za celotno rešitev"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:70
-#, fuzzy
 msgid "Enable text editor unit test integration"
-msgstr "Generiraj _xml dokumentacijo"
+msgstr "Omogoči integracijo enotnih testov z urejevalnikom besedila"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:148
-#, fuzzy
 msgid "Enable/Disable Breakpoint"
-msgstr "Počisti vse prelomne točke"
+msgstr "Omogoči/onemogoči prekinitveno točko"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:169
 #, fuzzy
@@ -9492,7 +9432,7 @@ msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:22
 msgid "Enhance Sample output file"
-msgstr ""
+msgstr "Izboljšaj izhodno datoteko vzorca"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ViewCommands.cs:236
 #, fuzzy
@@ -9978,9 +9918,8 @@ msgstr ""
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:105
 #: ../external/xwt/Xwt/Xwt/MessageDialog.cs:61
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.ErrorDialog.cs:23
-#, fuzzy
 msgid "Error"
-msgstr "{0} Napaka"
+msgstr "Napaka"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/InformationPopoverWidget.cs:127
 #, fuzzy
@@ -10044,9 +9983,8 @@ msgid "Error opening file."
 msgstr "Napaka ob nalaganju šablone iz sredstva '{0}'"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:60
-#, fuzzy
 msgid "Error or Warning"
-msgstr "Prikaži opozorila"
+msgstr "Napaka ali opozorilo"
 
 #: ../src/addins/Xml/Editor/XmlTextEditorExtension.cs:767
 #, fuzzy
@@ -10179,9 +10117,8 @@ msgid "Errors"
 msgstr "{0} Napaka"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:22
-#, fuzzy
 msgid "Errors and Warnings"
-msgstr "Ignoriraj opozorila"
+msgstr "Napake in opozorila"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CustomTools/CustomToolService.cs:212
 #, fuzzy
@@ -10523,9 +10460,8 @@ msgid "Export Policies"
 msgstr "Prazen projekt"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:374
-#, fuzzy
 msgid "Export Policy..."
-msgstr "_Tiskaj..."
+msgstr "Izvozi politiko..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.ExportSolutionDialog.cs:32
 #, fuzzy
@@ -10543,9 +10479,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.ExpressionEvaluatorDialog.cs:20
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:168
-#, fuzzy
 msgid "Expression Evaluator"
-msgstr "Regularni izrazi"
+msgstr "Vrednotnik izrazov"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:108
 #, fuzzy
@@ -10553,9 +10488,8 @@ msgid "Expression not supported."
 msgstr "Regularni izrazi"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1202
-#, fuzzy
 msgid "Expression preferences:"
-msgstr "Najdi reference"
+msgstr "Nastavitve izraza:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:659
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:755
@@ -10674,9 +10608,8 @@ msgstr "Nastavitve"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:223
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:257
-#, fuzzy
 msgid "F# Interactive"
-msgstr "Preimenuj datoteko"
+msgstr "F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:121
 #, fuzzy
@@ -10684,9 +10617,8 @@ msgid "F# Script File"
 msgstr "Izberi imenik"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:50
-#, fuzzy
 msgid "F# Settings"
-msgstr "Paketi"
+msgstr "Nastavitve F#"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:125
 #, fuzzy
@@ -10825,7 +10757,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:48
 msgid "Feedback"
-msgstr ""
+msgstr "Povratne informacije"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitConfigurationDialog.cs:307
 msgid "Fetch"
@@ -10868,9 +10800,8 @@ msgid "Field name"
 msgstr "Novo ime:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1200
-#, fuzzy
 msgid "Field preferences:"
-msgstr "Izbrane reference"
+msgstr "Nastavitve polja:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:57
 #, fuzzy
@@ -11245,9 +11176,8 @@ msgid "Find Method Overloads"
 msgstr "Najdi reference"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:953
-#, fuzzy
 msgid "Find Next Like Selection"
-msgstr "Poišči naslednjo označeno vsebino"
+msgstr "Poišči naslednje podobno izbrani vsebini"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:958
 #, fuzzy
@@ -11419,31 +11349,27 @@ msgstr "Komentarji"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:13
 msgid "Fonts"
-msgstr ""
+msgstr "Pisave"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:83
-#, fuzzy
 msgid "For Errors"
-msgstr "Prikaži napake"
+msgstr "Za napake"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:84
 msgid "For Errors and Warnings"
-msgstr ""
+msgstr "Za napake in opozorila"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1232
-#, fuzzy
 msgid "For built-in types"
-msgstr "Pred_ogled tiskanja"
+msgstr "Za vgrajene tipe"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1228
-#, fuzzy
 msgid "For locals, parameters and members"
-msgstr "Iskanje zaključeno."
+msgstr "Za lokalne spremenljivke, parametre in člane"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1229
-#, fuzzy
 msgid "For member access expressions"
-msgstr "Regularni izrazi"
+msgstr "Za izraze dostopa do članov"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/RestoreAndUninstallNuGetPackageAction.cs:135
 msgid "Forcing a NuGet package to be removed may break the build."
@@ -11529,7 +11455,7 @@ msgstr "Napaka: {0}"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:31
 msgid "Formatting"
-msgstr ""
+msgstr "Oblikovanje"
 
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore.Gui/DotNetCoreSdkLocationWidget.cs:100
 msgid "Found"
@@ -11767,9 +11693,8 @@ msgstr "Splošno"
 
 #: ../src/addins/VBNetBinding/VBNetBinding.addin.xml:33
 #: ../src/addins/AspNet/Execution/XspOptionsPanelWidget.cs:100
-#, fuzzy
 msgid "General Options"
-msgstr "<b>Osnovne nastavitve</b>"
+msgstr "Osnovne nastavitve"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:378
 #, fuzzy
@@ -11800,9 +11725,8 @@ msgid "Generate Makefiles"
 msgstr "Ustvari opozorila"
 
 #: ../src/addins/MonoDevelop.Autotools/MonoDevelop.Autotools.addin.xml:37
-#, fuzzy
 msgid "Generate Makefiles..."
-msgstr "Ustvari opozorila"
+msgstr "Ustvari Makefile-e..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Scaffolding/Scaffolders/RazorPageScaffolderBase.cs:33
 #, fuzzy
@@ -11815,9 +11739,8 @@ msgid "Generate Type"
 msgstr "Gnome# projekt"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:355
-#, fuzzy
 msgid "Generate XML documentation:"
-msgstr "Generiraj _xml dokumentacijo"
+msgstr "Generiraj dokumentacijo XML:"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:170
 #, fuzzy
@@ -12064,7 +11987,7 @@ msgstr "Izberite ciljno nastavitev za vsako rešitev:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:83
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.CredentialsDialog.cs:22
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/XwtCredentialsDialog.cs:49
@@ -12170,9 +12093,8 @@ msgid "Go to Breakpoint"
 msgstr "Preklopi prelomno točko"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:273
-#, fuzzy
 msgid "Go to Controller"
-msgstr "_Pojdi do vrstice..."
+msgstr "Pojdi na krmilnik"
 
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:72
 #, fuzzy
@@ -12216,9 +12138,8 @@ msgid "Go to Type..."
 msgstr "_Pojdi do vrstice..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:264
-#, fuzzy
 msgid "Go to View"
-msgstr "Pogled"
+msgstr "Pojdi na pogled"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Refactoring/GotoBaseDeclarationHandler.cs:50
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/RefactoringOperationsHandler.fs:505
@@ -12303,9 +12224,8 @@ msgid "Go to end of line"
 msgstr "Pojdi v vrstico"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:71
-#, fuzzy
 msgid "Go to failure"
-msgstr "Pojdi v vrstico"
+msgstr "Pojdi do napake"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1018
 #, fuzzy
@@ -12541,9 +12461,8 @@ msgstr "Urejevalnik besedila"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/CommandSearchCategory.cs:41
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:189
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:112
-#, fuzzy
 msgid "Hidden"
-msgstr "Skrij"
+msgstr "Skrito"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:575
 msgid "Hide"
@@ -12562,7 +12481,7 @@ msgstr "NUnit kategorije"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1229
 msgid "Hide Current Message"
-msgstr ""
+msgstr "Skrij trenutno sporočilo"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:83
 #, fuzzy
@@ -12586,11 +12505,11 @@ msgstr "Visoka"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:151
 msgid "High Contrast Dark"
-msgstr ""
+msgstr "Temno z visokim kontrastom"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:152
 msgid "High Contrast Light"
-msgstr ""
+msgstr "Svetlo z visokim kontrastom"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.MarkerPanel.cs:102
 #, fuzzy
@@ -13231,25 +13150,24 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:17
-#, fuzzy
 msgid "Induce Hang"
-msgstr "_Število besed..."
+msgstr "Povzroči zataknitev"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:11
 msgid "Induce Managed Crash"
-msgstr ""
+msgstr "Povzroči upravljano sesutje"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:14
 msgid "Induce Native Crash"
-msgstr ""
+msgstr "Povzroči izvorno sesutje"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:8
 msgid "Induce UI Thread Crash"
-msgstr ""
+msgstr "Povzroči sesutje niti uporabniškega vmesnika"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:97
 msgid "Info"
-msgstr ""
+msgstr "Informacije"
 
 #: ../external/xwt/Xwt/Xwt/MessageDialog.cs:136
 #, fuzzy
@@ -13333,9 +13251,8 @@ msgid "Insert Breakpoint"
 msgstr "Preklopi prelomno točko"
 
 #: ../src/addins/ChangeLogAddIn/ChangeLogAddIn.addin.xml:10
-#, fuzzy
 msgid "Insert ChangeLog Entry"
-msgstr "Vstavi nov vnos"
+msgstr "Vstavi vnos ChangeLog"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.TypeSystem/MonoDevelopWorkspace.cs:894
 #, fuzzy
@@ -13406,7 +13323,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:73
 msgid "Insert carets at all matching"
-msgstr ""
+msgstr "Vstavi kazalce pri vseh ujemanjih"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1176
 msgid "Insert line break after the caret"
@@ -13418,9 +13335,8 @@ msgid "Insert new line"
 msgstr "Vstavi glavo"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:69
-#, fuzzy
 msgid "Insert next matching caret"
-msgstr "_Poudari pripadajoč oklepaj/zaklepaj"
+msgstr "Vstavi kazalec pri naslednjem ujemanju"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:483
 #, fuzzy
@@ -13564,9 +13480,8 @@ msgstr ""
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/MonoDevelop.Deployment.addin.xml:13
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:206
-#, fuzzy
 msgid "Install..."
-msgstr "_Odstrani..."
+msgstr "Namesti..."
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInstaller.cs:16
 #, fuzzy
@@ -13614,7 +13529,7 @@ msgstr "<b>Generator koda</b>"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:737
 msgid "Instrumentation Monitor"
-msgstr ""
+msgstr "Nadzornik instrumentacije"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/Ide.cs:606
 msgid "Instrumentation service enabled"
@@ -13626,7 +13541,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:148
 msgid "IntelliSense"
-msgstr ""
+msgstr "IntelliSense"
 
 #: ../external/nrefactory/ICSharpCode.NRefactory/Analysis/AbiComparer.cs:133
 msgid "Interafce {0} has changed."
@@ -13958,7 +13873,7 @@ msgstr "Podprti formati:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:12
 msgid "Key Bindings"
-msgstr ""
+msgstr "Preskakanje tipk"
 
 #: ../src/addins/AspNet/Execution/XspOptionsPanelWidget.cs:146
 #, fuzzy
@@ -14047,9 +13962,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:33
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Editor.TextMate/TextMateBundleOptionsPanelWidget.cs:72
-#, fuzzy
 msgid "Language Bundles"
-msgstr "Jeziki"
+msgstr "Jezikovni svežnji"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Editor.TextMate.TextMateBundleOptionsPanelWidget.cs:41
 msgid ""
@@ -14162,7 +14076,6 @@ msgid "Leave empty if is set in a Razor _viewstart file"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:50
-#, fuzzy
 msgid "Leave line endings as is"
 msgstr "Podprti formati:"
 
@@ -14226,7 +14139,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:149
 #: ../external/xwt/Xwt/Xwt/ColorSelector.cs:172
 msgid "Light"
-msgstr ""
+msgstr "Svetlo"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:664
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/CommentTasksView.cs:119
@@ -14435,7 +14348,6 @@ msgid "Location:"
 msgstr "Mesto"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:163
-#, fuzzy
 msgid "Lock"
 msgstr "Zakleni"
 
@@ -14457,9 +14369,8 @@ msgstr "Nalagam..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/LogView.cs:44
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:151
-#, fuzzy
 msgid "Log"
-msgstr "Log"
+msgstr "Dnevnik"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:376
 #, fuzzy
@@ -14732,7 +14643,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:24
 msgid "Manage Branches and Remotes"
-msgstr ""
+msgstr "Upravljaj veje in oddaljene repozitorije"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:85
 #, fuzzy
@@ -14775,9 +14686,8 @@ msgid "Manage packages for the solution"
 msgstr "Izberite ciljno nastavitev za vsako rešitev:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:41
-#, fuzzy
 msgid "Manage stashes"
-msgstr "Nalagam E-Dodatke"
+msgstr "Upravljaj shrambe"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/NoSourceView.cs:71
 msgid "Manage the locations used to find source files in the {0}"
@@ -14793,9 +14703,8 @@ msgid "Manifest File"
 msgstr "Ciljno ime"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:911
-#, fuzzy
 msgid "Mark Log"
-msgstr "{0} Obvestilo"
+msgstr "Označi dnevnik"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:48
 #, fuzzy
@@ -15018,7 +14927,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:27
 msgid "Merge Branch..."
-msgstr ""
+msgstr "Združi vejo..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.ConflictResolutionDialog.cs:19
 #, fuzzy
@@ -15135,7 +15044,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:102
 msgid "Minimal"
-msgstr ""
+msgstr "Minimalno"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:582
 msgid "Minimize"
@@ -15313,9 +15222,8 @@ msgid "MonoDevelop Log Directory"
 msgstr "Zagonski imenik programa MonoDovelop"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:49
-#, fuzzy
 msgid "MonoDevelop Maintenance"
-msgstr "MonoDevelop paket"
+msgstr "Vzdrževanje MonoDevelopa"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/CustomStringTagProvider.cs:54
 msgid "MonoDevelop Startup Directory"
@@ -15394,9 +15302,8 @@ msgid "Move cursor to previous error or search match"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:81
-#, fuzzy
 msgid "Move last caret down"
-msgstr "Razveljavi zadnje dejanje"
+msgstr "Premakni zadnji kazalec navzdol"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1114
 msgid "Move the line or highlighted selection down"
@@ -15716,9 +15623,8 @@ msgid "Navigate"
 msgstr "Nastavitve"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:999
-#, fuzzy
 msgid "Navigate To..."
-msgstr "Nastavitve"
+msgstr "Krmarjenje na..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:632
 msgid "Navigate _Back"
@@ -15775,7 +15681,6 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:58
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:144
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:106
-#, fuzzy
 msgid "Never"
 msgstr "Razveljavi"
 
@@ -15807,9 +15712,8 @@ msgid "New BSD License"
 msgstr "Nove datoteke"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:119
-#, fuzzy
 msgid "New Breakpoint…"
-msgstr "Preklopi prelomno točko"
+msgstr "Nova prekinitvena točka…"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:251
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:236
@@ -15822,9 +15726,8 @@ msgid "New Dialog..."
 msgstr "Nov dialog..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:127
-#, fuzzy
 msgid "New Exception Catchpoint"
-msgstr "Nastavitve"
+msgstr "Nova točka ulova izjeme"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.NewFileDialog.cs:57
 #, fuzzy
@@ -15845,9 +15748,8 @@ msgid "New Format:"
 msgstr "Datotečna maska:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:123
-#, fuzzy
 msgid "New Function Breakpoint"
-msgstr "Preklopi prelomno točko"
+msgstr "Nova prekinitvena točka funkcije"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/GroupPicker.cs:128
 #, fuzzy
@@ -15894,14 +15796,12 @@ msgid "New Project..."
 msgstr "Novi _projekt..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:893
-#, fuzzy
 msgid "New Scaffolding..."
-msgstr "Nova datoteka..."
+msgstr "Novo ogrodje..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:69
-#, fuzzy
 msgid "New Solution..."
-msgstr "Dodaj novo rešitev..."
+msgstr "Nova rešitev..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/UserTasksView.cs:126
 msgid "New Task"
@@ -16033,9 +15933,8 @@ msgstr "Nove datoteke"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:84
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:163
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:335
-#, fuzzy
 msgid "Next"
-msgstr "_Naslednji predlog"
+msgstr "Naslednji"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:80
 #, fuzzy
@@ -16043,13 +15942,12 @@ msgid "Next Change"
 msgstr "_Naslednje okno"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:63
-#, fuzzy
 msgid "Next Error"
-msgstr "Urejevalnik besedila"
+msgstr "Naslednja napaka"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:53
 msgid "Next Issue in File"
-msgstr ""
+msgstr "Naslednja težava v datoteki"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageTipOfTheDaySection.cs:74
 #, fuzzy
@@ -16066,9 +15964,8 @@ msgstr "Dokumentacija"
 #: ../src/addins/MacPlatform/MacPlatform.cs:405
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:105
 #: ../external/xwt/Xwt/Xwt/Command.cs:63
-#, fuzzy
 msgid "No"
-msgstr "Brez"
+msgstr "Ne"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Templates/CodeTranslationFileDescriptionTemplate.cs:164
 msgid "No CodeDomProvider was found for the language '{0}'."
@@ -16464,27 +16361,24 @@ msgid "Omit XML declaration"
 msgstr "Pojdi do deklaracije"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:78
-#, fuzzy
 msgid "On Errors"
-msgstr "Prikaži napake"
+msgstr "Pri napakah"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:79
-#, fuzzy
 msgid "On Errors or Warnings"
-msgstr "Ignoriraj opozorila"
+msgstr "Pri napakah ali opozorilih"
 
 #: ../src/addins/ChangeLogAddIn/Gui/MonoDevelop.ChangeLogAddIn.ProjectOptionPanelWidget.cs:106
 msgid "One ChangeLog in each directory"
-msgstr ""
+msgstr "Ena ChangeLog v vsaki mapi"
 
 #: ../src/addins/ChangeLogAddIn/Gui/MonoDevelop.ChangeLogAddIn.ProjectOptionPanelWidget.cs:85
 msgid "One ChangeLog in the project root directory"
-msgstr ""
+msgstr "Ena ChangeLog v korenski mapi projekta"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:685
-#, fuzzy
 msgid "One Column"
-msgstr "Stolpci"
+msgstr "En stolpec"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:686
 msgid "One Editor Column"
@@ -16554,9 +16448,8 @@ msgid "Open Glade File"
 msgstr "_Ponovno naloži datoteko"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:888
-#, fuzzy
 msgid "Open Log Directory"
-msgstr "_Ciljni imenik"
+msgstr "Odpri imenik dnevnika"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/PackageSourcesLoadErrorWidget.UI.cs:76
 #, fuzzy
@@ -16573,13 +16466,12 @@ msgid "Open Resource Folder"
 msgstr "Nov imenik"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:45
-#, fuzzy
 msgid "Open Service Details"
-msgstr "Podrobnosti"
+msgstr "Odpri podrobnosti storitve"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:42
 msgid "Open Service Gallery"
-msgstr ""
+msgstr "Odpri galerijo storitev"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.HighlightingPanel.cs:106
 #, fuzzy
@@ -16654,9 +16546,8 @@ msgid "Open {0}"
 msgstr "Odpiram '{0}'"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageRecentProjectsList.cs:98
-#, fuzzy
 msgid "Open..."
-msgstr "_Odpri..."
+msgstr "Odpri..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Documents/DocumentManager.cs:296
 msgid "Opening {0}"
@@ -16865,9 +16756,8 @@ msgid "Output directory variable:"
 msgstr "<b>Izhodni imenik</b>"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/GlobalOptionsDialog.cs:26
-#, fuzzy
 msgid "Output directory:"
-msgstr "<b>Izhodni imenik</b>"
+msgstr "Izhodni imenik:"
 
 #: ../src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft/CustomSoftDebuggerEngine.cs:225
 #, fuzzy
@@ -16958,9 +16848,8 @@ msgid "P_roject version:"
 msgstr "Projektve nastavitve"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1607
-#, fuzzy
 msgid "Pack"
-msgstr "Paket"
+msgstr "Paksi"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/SelectReferenceDialog.cs:300
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/PackageReferencePanel.cs:97
@@ -17241,7 +17130,7 @@ msgstr "Geslo"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:694
 #: ../external/xwt/Xwt/Xwt/Command.cs:71
-#, fuzzy
+
 msgid "Paste"
 msgstr "_Prilepi"
 
@@ -17317,7 +17206,7 @@ msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:47
 msgid "Performance Diagnostics"
-msgstr ""
+msgstr "Diagnostika zmogljivosti"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/Project.cs:2037
 msgid "Performing main compilation…"
@@ -17444,9 +17333,8 @@ msgstr "Ciljna pot"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:224
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:256
-#, fuzzy
 msgid "Platform target:"
-msgstr "Ciljna pot"
+msgstr "Ciljna platforma:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/MultiConfigItemOptionsPanel.cs:118
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/NewConfigurationDialog.cs:108
@@ -17556,9 +17444,8 @@ msgid "Policies to set or replace:"
 msgstr ""
 
 #: ../src/addins/MacPlatform/MacPlatform.cs:570
-#, fuzzy
 msgid "Policies..."
-msgstr "Prevajalnik:"
+msgstr "Politike..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/CodeFormattingPanel.cs:302
 msgid "Policy"
@@ -17581,7 +17468,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:37
 msgid "Pop stash"
-msgstr ""
+msgstr "Obnovi shrambo"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:509
 msgid "Popping stash"
@@ -17642,7 +17529,7 @@ msgstr "Poišči _prejšnjega"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1266
 msgid "Prefer 'is null' for reference equality checks"
-msgstr ""
+msgstr "Raje uporabi \"is null\" za preverjanje enakosti referenc"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1207
 #, fuzzy
@@ -17650,49 +17537,40 @@ msgid "Prefer 'this.'"
 msgstr "Odstrani"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1219
-#, fuzzy
 msgid "Prefer 'var'"
-msgstr "Pot"
+msgstr "Raje uporabi \"var\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1286
-#, fuzzy
 msgid "Prefer Braces"
-msgstr "Reference"
+msgstr "Raje uporabi zavite oklepaje"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1238
-#, fuzzy
 msgid "Prefer auto properties"
-msgstr "Nastavitve izgradnje"
+msgstr "Raje uporabi samodejne lastnosti"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1264
-#, fuzzy
 msgid "Prefer coalesce expression"
-msgstr "Regularni izrazi"
+msgstr "Raje uporabi izraz združevanja"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1244
-#, fuzzy
 msgid "Prefer collection initializer"
-msgstr "MonoDevelop"
+msgstr "Raje uporabi inicializator zbirke"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1263
-#, fuzzy
 msgid "Prefer conditional delegate call"
-msgstr "MonoDevelop"
+msgstr "Raje uporabi pogojni klic delegata"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1259
-#, fuzzy
 msgid "Prefer deconstructed variable declaration"
-msgstr "Pojdi do deklaracije"
+msgstr "Raje uporabi dekonstruirano deklaracijo spremenljivke"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1249
-#, fuzzy
 msgid "Prefer explicit tuple name"
-msgstr "Regresije"
+msgstr "Raje uporabi izrecno ime nabora"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1220
-#, fuzzy
 msgid "Prefer explicit type"
-msgstr "Regresije"
+msgstr "Raje uporabi izrecen tip"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1214
 #, fuzzy
@@ -17700,63 +17578,56 @@ msgid "Prefer framework type"
 msgstr "Ciljno ime"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1252
-#, fuzzy
 msgid "Prefer inferred anonymous type member names"
-msgstr "Pojdi v vrstico"
+msgstr "Raje uporabi izpeljana imena članov anonimnega tipa"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1251
 msgid "Prefer inferred tuple element names"
-msgstr ""
+msgstr "Raje uporabi izpeljana imena elementov nabora"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1258
-#, fuzzy
 msgid "Prefer inlined variable declaration"
-msgstr "Pojdi do deklaracije"
+msgstr "Raje uporabi vstavljeno deklaracijo spremenljivke"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1253
 msgid "Prefer local function over anonymous function"
-msgstr ""
+msgstr "Raje uporabi lokalno funkcijo pred anonimno"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1265
 msgid "Prefer null propagation"
-msgstr ""
+msgstr "Raje uporabi razširjanje null"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1243
-#, fuzzy
 msgid "Prefer object initializer"
-msgstr "MonoDevelop"
+msgstr "Raje uporabi inicializator objekta"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1246
 msgid "Prefer pattern matching over 'as' with 'null' check"
-msgstr ""
+msgstr "Raje uporabi ujemanje vzorca pred \"as\" s preverjanjem \"null\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1245
 msgid "Prefer pattern matching over 'is' with 'cast' check"
-msgstr ""
+msgstr "Raje uporabi ujemanje vzorca pred \"is\" s preverjanjem pretvorbe"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1213
-#, fuzzy
 msgid "Prefer predefined type"
-msgstr "Reference"
+msgstr "Raje uporabi vnaprej določen tip"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1269
-#, fuzzy
 msgid "Prefer readonly"
-msgstr "Pripravljen"
+msgstr "Raje uporabi readonly"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1250
 msgid "Prefer simple 'default' expression"
-msgstr ""
+msgstr "Raje uporabi preprost izraz \"default\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1262
-#, fuzzy
 msgid "Prefer throw-expression"
-msgstr "NUnit nastavitve"
+msgstr "Raje uporabi izraz throw"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/Workbench.cs:680
-#, fuzzy
 msgid "Preferences"
-msgstr "Reference"
+msgstr "Nastavitve"
 
 #: ../src/addins/MacPlatform/MacPlatform.cs:569
 #, fuzzy
@@ -17849,9 +17720,8 @@ msgid "Preview:"
 msgstr "Pred_ogled tiskanja"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/GtkNewProjectDialogBackend.UI.cs:307
-#, fuzzy
 msgid "Previous"
-msgstr "Poišči _prejšnjega"
+msgstr "Prejšnji"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:79
 #, fuzzy
@@ -17859,13 +17729,12 @@ msgid "Previous Change"
 msgstr "ChangeLog"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:68
-#, fuzzy
 msgid "Previous Error"
-msgstr "Prejšnji zaznamek"
+msgstr "Prejšnja napaka"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:58
 msgid "Previous Issue in File"
-msgstr ""
+msgstr "Prejšnja težava v datoteki"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:184
 #, fuzzy
@@ -17950,9 +17819,8 @@ msgid "Process T4 Templates"
 msgstr "Šablona"
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:41
-#, fuzzy
 msgid "Process T4 Templates..."
-msgstr "Šablona"
+msgstr "Obdelaj predloge T4..."
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:42
 #, fuzzy
@@ -17967,7 +17835,7 @@ msgstr "Gostitelj"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:9
 msgid "Profile for 5 seconds"
-msgstr ""
+msgstr "Profiliraj 5 sekund"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core/BrandingService.cs:119
 #, fuzzy
@@ -18359,9 +18227,8 @@ msgstr "Objavi..."
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:235
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:132
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:890
-#, fuzzy
 msgid "Publish"
-msgstr "Objavi..."
+msgstr "Objavi"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/PublishCommand.cs:131
 #, fuzzy
@@ -18375,9 +18242,8 @@ msgid "Publish to Folder"
 msgstr "Dodaj k rešitvi"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:886
-#, fuzzy
 msgid "Publish to Folder..."
-msgstr "Izberi imenik"
+msgstr "Objavi v mapo..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Commands/PublishToFolderProfilesCommandHandler.cs:28
 msgid "Publish to {0} - {1}"
@@ -18407,9 +18273,8 @@ msgid "Push Changes"
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:14
-#, fuzzy
 msgid "Push Changes..."
-msgstr "ChangeLog"
+msgstr "Potisni spremembe..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.EditRemoteDialog.cs:110
 #, fuzzy
@@ -18475,19 +18340,19 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1226
 msgid "Qualify event access with 'this'"
-msgstr ""
+msgstr "Kvalificiraj dostop do dogodka z \"this\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1223
 msgid "Qualify field access with 'this'"
-msgstr ""
+msgstr "Kvalificiraj dostop do polja z \"this\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1225
 msgid "Qualify method access with 'this'"
-msgstr ""
+msgstr "Kvalificiraj dostop do metode z \"this\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1224
 msgid "Qualify property access with 'this'"
-msgstr ""
+msgstr "Kvalificiraj dostop do lastnosti z \"this\""
 
 #: ../src/addins/MonoDevelop.RegexToolkit/RegexElements.xml:93
 msgid "Quantifiers"
@@ -18540,10 +18405,10 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:101
 msgid "Quiet"
-msgstr ""
+msgstr "Tih"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs:251
-#, fuzzy
+
 msgid "Quit"
 msgstr "I_zhod"
 
@@ -18758,7 +18623,7 @@ msgstr "Odstrani"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:30
 msgid "Rebase to Branch..."
-msgstr ""
+msgstr "Prebazi na vejo..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:1373
 msgid "Rebasing"
@@ -18977,9 +18842,8 @@ msgstr "Knjižnica (dll)"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:61
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:70
-#, fuzzy
 msgid "Regex Toolkit"
-msgstr "Regularni izrazi"
+msgstr "Orodjarna za regularne izraze"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:470
 #, fuzzy
@@ -19033,7 +18897,7 @@ msgstr "Izberite izhodno pot"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:167
 msgid "Release Lock"
-msgstr ""
+msgstr "Sprosti zaklep"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:425
 msgid "Release Notes:"
@@ -19107,9 +18971,8 @@ msgid "Remove"
 msgstr "Odstrani"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:162
-#, fuzzy
 msgid "Remove All Breakpoints"
-msgstr "Preklopi prelomno točko"
+msgstr "Odstrani vse prekinitvene točke"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPad.cs:338
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:136
@@ -19138,9 +19001,8 @@ msgstr "Komentarji"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:48
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:57
-#, fuzzy
 msgid "Remove Service…"
-msgstr "Odstrani"
+msgstr "Odstrani storitev…"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:56
 #, fuzzy
@@ -19163,9 +19025,8 @@ msgid "Remove an item from the project"
 msgstr "_Odstrani iz projekta"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:182
-#, fuzzy
 msgid "Remove from Ignore List"
-msgstr "_Odstrani iz projekta"
+msgstr "Odstrani s seznama prezrtih"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:241
 #, fuzzy
@@ -19177,9 +19038,8 @@ msgid "Remove integer checks:"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:77
-#, fuzzy
 msgid "Remove last caret"
-msgstr "_Zahtevaj argumente"
+msgstr "Odstrani zadnji kazalec"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/AddRemoveMoveCommand.cs:144
 #, fuzzy
@@ -19239,9 +19099,8 @@ msgid "Remove this scope expression"
 msgstr "Preklopi prelomno točko"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:128
-#, fuzzy
 msgid "Remove trailing whitespace"
-msgstr "_Pretvori tabulatorje v presledke"
+msgstr "Odstrani končne presledke"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/ConnectedServices.cs:177
 #, fuzzy
@@ -19499,9 +19358,8 @@ msgid "Replacing {0}: existing file is older."
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:745
-#, fuzzy
 msgid "Replay Session..."
-msgstr "_Nadomesti..."
+msgstr "Predvajaj sejo..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:303
 #, fuzzy
@@ -19577,9 +19435,8 @@ msgid "Rerun Tests"
 msgstr "Izvedi teste"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:74
-#, fuzzy
 msgid "Rerun test"
-msgstr "Izvedi teste"
+msgstr "Zaženi test znova"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpInteractivePad.fs:433
 msgid "Reset"
@@ -19995,11 +19852,11 @@ msgstr "_Ciljni imenik"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:85
 msgid "Rotate primary caret down"
-msgstr ""
+msgstr "Zavrti glavni kazalec navzdol"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:89
 msgid "Rotate primary caret up"
-msgstr ""
+msgstr "Zavrti glavni kazalec navzgor"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.Execution/IExecutionModeSet.cs:57
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.addin.xml:178
@@ -20014,14 +19871,12 @@ msgstr "Zaženi"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:380
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:593
-#, fuzzy
 msgid "Run Code Analysis on Project"
-msgstr "ILAsm konzolni projekt"
+msgstr "Zaženi analizo kode za projekt"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:377
-#, fuzzy
 msgid "Run Code Analysis on Solution"
-msgstr "Za_pri rešitev"
+msgstr "Zaženi analizo kode za rešitev"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:589
 msgid "Run Code Analysis on {0}"
@@ -20069,9 +19924,8 @@ msgid "Run Test With"
 msgstr "Odpri z..."
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:82
-#, fuzzy
 msgid "Run Test at Caret"
-msgstr "Odpri z..."
+msgstr "Zaženi test pri kazalcu"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:185
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:186
@@ -20079,16 +19933,14 @@ msgid "Run To Cursor"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:53
-#, fuzzy
 msgid "Run Unit Tests"
-msgstr "Testi enot"
+msgstr "Zaženi enotske teste"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:48
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:240
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:59
-#, fuzzy
 msgid "Run With"
-msgstr "Odpri z..."
+msgstr "Zaženi z"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:308
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:309
@@ -20330,9 +20182,8 @@ msgid "SDK"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:27
-#, fuzzy
 msgid "SDK Locations"
-msgstr "Lokacija"
+msgstr "Lokacije SDK"
 
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore/DotNetCoreSystemInformation.cs:141
 #, fuzzy
@@ -20414,7 +20265,6 @@ msgstr "Nastavitve"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/AddPackageSourceDialog.UI.cs:135
 #: ../external/xwt/Xwt/Xwt/Command.cs:72
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:123
-#, fuzzy
 msgid "Save"
 msgstr "Shrani"
 
@@ -20610,16 +20460,15 @@ msgstr "Iskanje zaključeno."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.KeyBindingsPanel.cs:70
 msgid "Scheme:"
-msgstr ""
+msgstr "Shema:"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:89
 msgid "Scientific software"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:77
-#, fuzzy
 msgid "Scope"
-msgstr "Ustavi"
+msgstr "Obseg"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/BasicOptionPanelWidget.cs:43
 msgid "Script name not provided"
@@ -21029,9 +20878,8 @@ msgid "Select Scaffolder"
 msgstr "Izberi imenik"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:84
-#, fuzzy
 msgid "Select Test at Caret"
-msgstr "Izberi teste v drevesu"
+msgstr "Izberi test pri kazalcu"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.SelectEncodingsDialog.cs:53
 #, fuzzy
@@ -21633,9 +21481,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:197
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:145
-#, fuzzy
 msgid "Selection"
-msgstr "Ozn_ači vse"
+msgstr "Izbira"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:564
 msgid "Selects  the  Garbage Collector engine for Mono to use."
@@ -21652,20 +21499,19 @@ msgstr ""
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:265
 msgid "Send current file to F# Interactive"
-msgstr ""
+msgstr "Pošlji trenutno datoteko v F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:279
 msgid "Send line to F# Interactive"
-msgstr ""
+msgstr "Pošlji vrstico v F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:286
 msgid "Send references to F# Interactive"
-msgstr ""
+msgstr "Pošlji reference v F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:272
-#, fuzzy
 msgid "Send selection to F# Interactive"
-msgstr "Pojdi v vrstico"
+msgstr "Pošlji izbor v F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:266
 msgid "Send the current file to F# Interactive"
@@ -21715,7 +21561,7 @@ msgstr "Strežnik"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:15
 msgid "Service Capabilities"
-msgstr ""
+msgstr "Zmožnosti storitve"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:167
 #, fuzzy
@@ -21893,7 +21739,7 @@ msgstr "Generator koda"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:172
 msgid "Show Current Execution Line"
-msgstr ""
+msgstr "Pokaži trenutno vrstico izvajanja"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:79
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:88
@@ -21905,7 +21751,7 @@ msgstr "Podrobnosti"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:165
 msgid "Show Disassembly"
-msgstr ""
+msgstr "Pokaži razstavljanje"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:186
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:187
@@ -21974,9 +21820,8 @@ msgid "Show More"
 msgstr "Prikaži napake"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:620
-#, fuzzy
 msgid "Show Next"
-msgstr "Prikaži okence rezultatov"
+msgstr "Pokaži naslednje"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:164
 #, fuzzy
@@ -21997,9 +21842,8 @@ msgid "Show Output"
 msgstr "Prikaži izhod"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1118
-#, fuzzy
 msgid "Show Parameter List"
-msgstr "Parametri"
+msgstr "Pokaži seznam parametrov"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/StackTracePad.cs:395
 #, fuzzy
@@ -22017,9 +21861,8 @@ msgid "Show Parameter Value"
 msgstr "Parametri"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:626
-#, fuzzy
 msgid "Show Previous"
-msgstr "Poišči _prejšnjega"
+msgstr "Pokaži prejšnje"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:180
 #, fuzzy
@@ -22124,13 +21967,12 @@ msgid "Show categories"
 msgstr "NUnit kategorije"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:101
-#, fuzzy
 msgid "Show completion item filters"
-msgstr "Prikaži ignorirane teste"
+msgstr "Pokaži filtre elementov dopolnjevanja"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:105
 msgid "Show completion list after a character is deleted"
-msgstr ""
+msgstr "Prikaži seznam dopolnjevanja po izbrisu znaka"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:73
 #, fuzzy
@@ -22169,7 +22011,7 @@ msgstr "Prikaži čas testiranja"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:118
 msgid "Show inherited class members in a base class group"
-msgstr ""
+msgstr "Prikaži podedovane člane razredov v skupini osnovnih razredov"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:84
 #, fuzzy
@@ -22306,7 +22148,7 @@ msgstr "Prikaži spodletele teste"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:61
 msgid "Show visible glyphs for word wrap"
-msgstr ""
+msgstr "Prikaži vidne oznake za lomljenje besed"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageOptionPanel.cs:45
 msgid "Show welcome page on startup"
@@ -22419,7 +22261,7 @@ msgstr "pot do elementa"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:118
 msgid "Skip building unmodified projects"
-msgstr ""
+msgstr "Preskoči gradnjo nespremenjenih projektov"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1329
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:749
@@ -22694,7 +22536,7 @@ msgstr "Izvorna koda"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:130
 msgid "Source Analysis"
-msgstr ""
+msgstr "Analiza izvorne kode"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/DefaultPolicyPanels.addin.xml:16
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:36
@@ -22730,9 +22572,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:150
-#, fuzzy
 msgid "Sources"
-msgstr "Izvorna koda"
+msgstr "Viri"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects.Text/TextEncoding.cs:188
 msgid "South European"
@@ -22933,7 +22774,7 @@ msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:12
 msgid "SpinDump for 5 seconds"
-msgstr ""
+msgstr "SpinDump za 5 sekund"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Shell/GtkShellDocumentViewContainer.cs:90
 msgid "Split"
@@ -22967,9 +22808,8 @@ msgstr "Standard"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:41
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:105
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:109
-#, fuzzy
 msgid "Standard Header"
-msgstr "Standard"
+msgstr "Standardna glava"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:162
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.StandardHeader/StandardHeaderPolicyPanel.cs:46
@@ -23017,7 +22857,7 @@ msgstr "Zaženi v _zunanji konzoli"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:741
 msgid "Start Session Recorder"
-msgstr ""
+msgstr "Zaženi snemalnik seje"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageCommands.cs:52
 #, fuzzy
@@ -23027,7 +22867,7 @@ msgstr "Gtk# okno"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:304
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:279
 msgid "Start Without Debugging"
-msgstr ""
+msgstr "Zaženi brez razhroščevanja"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:63
 #, fuzzy
@@ -23058,7 +22898,7 @@ msgstr ""
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Commands.cs:29
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:6
 msgid "Start monitoring UIThread hangs"
-msgstr ""
+msgstr "Začni spremljati zatakanje niti uporabniškega vmesnika"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:303
 msgid "Start program without debugging"
@@ -23154,7 +22994,7 @@ msgstr "Operacija se je uspešno izvedla."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:33
 msgid "Stash..."
-msgstr ""
+msgstr "Shrani..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/MergeDialog.cs:74
 msgid "Stash/unstash local changes before/after rebasing"
@@ -23216,13 +23056,12 @@ msgid "Step Over"
 msgstr "Prestopi"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:80
-#, fuzzy
 msgid "Step into external code"
-msgstr "Zaženi v _zunanji konzoli"
+msgstr "Vstopi v zunanjo kodo"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:78
 msgid "Step over properties and operators"
-msgstr ""
+msgstr "Preskoči lastnosti in operatorje"
 
 #: ../src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.NodeBuilders/StockIconsNodeBuilder.cs:59
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/StockIconSelectorItem.cs:13
@@ -23244,14 +23083,12 @@ msgid "Stop Debugger"
 msgstr "Razhroščevanje"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:132
-#, fuzzy
 msgid "Stop Debugging"
-msgstr "Razhroščevanje"
+msgstr "Ustavi razhroščevanje"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:182
-#, fuzzy
 msgid "Stop Evaluation"
-msgstr "Shranjujem..."
+msgstr "Ustavi ovrednotenje"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:338
 msgid "Stop current build or application execution"
@@ -23448,7 +23285,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:108
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:257
 msgid "Surround With..."
-msgstr ""
+msgstr "Obdaj z..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1059
 msgid "Surrounds selection with a snippet when something is selected"
@@ -23461,7 +23298,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1052
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1053
 msgid "Switch Completion/Suggestion Mode"
-msgstr ""
+msgstr "Preklopi med načinom dopolnjevanja in predlogov"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:591
 #, fuzzy
@@ -23493,9 +23330,8 @@ msgstr "Urejevalnik besedila"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:19
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:48
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:63
-#, fuzzy
 msgid "Switch to Branch"
-msgstr "Urejevalnik besedila"
+msgstr "Preklopi na vejo"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/TextEditorCommands.cs:121
 #, fuzzy
@@ -23731,7 +23567,7 @@ msgid "Target framework for the Package."
 msgstr "Ciljno ime"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.BinariesZipEditorWidget.cs:140
-#, fuzzy
+
 msgid "Target platform:"
 msgstr "Ciljna pot"
 
@@ -23747,9 +23583,8 @@ msgstr "Seznam opravil"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:15
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Pads.addin.xml:34
-#, fuzzy
 msgid "Tasks"
-msgstr "Seznam opravil"
+msgstr "Opravila"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:60
 msgid "Telephony tools, to dial a number, manage PBX, ..."
@@ -24378,7 +24213,7 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.KeyBindingsPanel.cs:157
 msgid "The current scheme has conflicting key bindings"
-msgstr ""
+msgstr "Trenutna shema ima nasprotujoče si tipkovne vezave"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:130
 #, fuzzy
@@ -25930,9 +25765,8 @@ msgid "Toggle Breakpoint"
 msgstr "Preklopi prelomno točko"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1240
-#, fuzzy
 msgid "Toggle Issues"
-msgstr "Akcija"
+msgstr "Preklopi prikaz težav"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:176
 #, fuzzy
@@ -25965,9 +25799,8 @@ msgid "Toggle for toolbox to use full layout"
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:19
-#, fuzzy
 msgid "Toggle profiling"
-msgstr "Preklopi prelomno točko"
+msgstr "Preklopi profiliranje"
 
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/MacToolbox.cs:357
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/Toolbox.cs:181
@@ -26209,9 +26042,8 @@ msgid "Turns on the unsupported security manager (off by default)."
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:678
-#, fuzzy
 msgid "Two Columns"
-msgstr "Stolpci"
+msgstr "Dva stolpca"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:679
 msgid "Two Editor Columns"
@@ -26602,7 +26434,7 @@ msgstr "Datoteke '{0}' ni bilo možno naložiti."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/BehaviorPanel.cs:46
 msgid "Unix"
-msgstr ""
+msgstr "Unix"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/TextStylePolicyPanel.cs:73
 msgid "Unix / Mac"
@@ -26726,7 +26558,6 @@ msgstr "Različica"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.NodeBuilders/PackageReferenceNode.cs:205
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore.NodeBuilders/PackageDependencyNode.cs:210
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:220
-#, fuzzy
 msgid "Update"
 msgstr "Posodobi"
 
@@ -26846,9 +26677,8 @@ msgstr[3] "Uredi reference..."
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:125
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:373
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:223
-#, fuzzy
 msgid "Updates"
-msgstr "Posodobi"
+msgstr "Posodobitve"
 
 #: ../src/addins/MonoDevelop.Gettext/MonoDevelop.Gettext.addin.xml:32
 #, fuzzy
@@ -26964,9 +26794,8 @@ msgid "Use Default"
 msgstr "Izberi kot privzetega"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1033
-#, fuzzy
 msgid "Use Selection for Find"
-msgstr "Označeno v _velike črke"
+msgstr "Uporabi izbor za iskanje"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1037
 #, fuzzy
@@ -27015,33 +26844,28 @@ msgid "Use existing Makefiles"
 msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1367
-#, fuzzy
 msgid "Use expression body for accessors"
-msgstr "Preklopi prelomno točko"
+msgstr "Uporabi izrazno telo za dostopnike"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1339
 msgid "Use expression body for constructors"
-msgstr ""
+msgstr "Uporabi izrazno telo za konstruktorje"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1360
-#, fuzzy
 msgid "Use expression body for indexers"
-msgstr "Preklopi prelomno točko"
+msgstr "Uporabi izrazno telo za indekserje"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1332
-#, fuzzy
 msgid "Use expression body for methods"
-msgstr "Preklopi prelomno točko"
+msgstr "Uporabi izrazno telo za metode"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1346
-#, fuzzy
 msgid "Use expression body for operators"
-msgstr "Preklopi prelomno točko"
+msgstr "Uporabi izrazno telo za operatorje"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1353
-#, fuzzy
 msgid "Use expression body for properties"
-msgstr "Preklopi prelomno točko"
+msgstr "Uporabi izrazno telo za lastnosti"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.GtkProjectConfigurationWidget.cs:245
 #, fuzzy
@@ -27063,9 +26887,8 @@ msgid "Use the MonoDevelop configuration:"
 msgstr "Izbriši nastavitve"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:59
-#, fuzzy
 msgid "Use the Rebase option for merging"
-msgstr "Označeno v _velike črke"
+msgstr "Za združevanje uporabi možnost Rebase"
 
 #: ../src/addins/MonoDevelop.Autotools/Gui/MonoDevelop.Autotools.MakefileSwitchEditorWidget.cs:57
 msgid ""
@@ -27261,9 +27084,8 @@ msgid "Variable name"
 msgstr "Preimenuj datoteko"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1203
-#, fuzzy
 msgid "Variable preferences:"
-msgstr "Najdi reference"
+msgstr "Nastavitve spremenljivk:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.CodeRefactorings/ConvertToEnum/ConvertToEnumDialog.cs:60
 #, fuzzy
@@ -27450,9 +27272,8 @@ msgid "View (Pads)"
 msgstr "Pogled"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:131
-#, fuzzy
 msgid "View Breakpoints"
-msgstr "Preklopi prelomno točko"
+msgstr "Prikaži prekinitvene točke"
 
 #: ../src/addins/ChangeLogAddIn/CommitDialogExtensionWidget.cs:62
 #, fuzzy
@@ -27484,9 +27305,8 @@ msgid "View disassembly in the {0}"
 msgstr ""
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:260
-#, fuzzy
 msgid "View..."
-msgstr "Pogled"
+msgstr "Prikaz..."
 
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/AssemblyBrowserWidget.cs:264
 msgid "Visibility"
@@ -27813,9 +27633,8 @@ msgid "When hit count is less than or equal to"
 msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1279
-#, fuzzy
 msgid "When on multiple lines"
-msgstr "_Prični s kodo programa v isti vrstici"
+msgstr "Pri več vrsticah"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1325
 #, fuzzy
@@ -27863,7 +27682,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1233
 msgid "When variable type is apparent"
-msgstr ""
+msgstr "Ko je tip spremenljivke očiten"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.DeployDialog.cs:403
 #, fuzzy
@@ -27948,9 +27767,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.GtkCore/libsteticui/PaletteBackend.cs:30
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/BehaviorPanel.cs:47
-#, fuzzy
 msgid "Windows"
-msgstr "_Okno"
+msgstr "Windows"
 
 #: ../src/addins/MonoDevelop.WebReferences/Gui/MonoDevelop.WebReferences.Dialogs.WebReferenceDialog.cs:166
 msgid "Windows Communication Foundation (WCF)"
@@ -28088,7 +27906,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/templates/EmptyXMLFile.xft.xml:7
 #: ../src/addins/Xml/Properties/MonoDevelop.XmlEditor.addin.xml:89
 msgid "XML"
-msgstr ""
+msgstr "XML"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Project/CodeGenerationPanel.cs:70
 #, fuzzy
@@ -28109,7 +27927,7 @@ msgstr "Datotečna maska:"
 
 #: ../src/addins/Xml/Properties/MonoDevelop.XmlEditor.addin.xml:92
 msgid "XML Schemas"
-msgstr ""
+msgstr "Sheme XML"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:19
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/MimeTypeCatalog.cs:40
@@ -28173,7 +27991,7 @@ msgstr "_Uredi"
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:104
 #: ../external/xwt/Xwt/Xwt/Command.cs:62
 msgid "Yes"
-msgstr ""
+msgstr "Da"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/FileConflictResolver.cs:37
 #, fuzzy
@@ -30038,9 +29856,8 @@ msgid "copy {0}"
 msgstr "Odpiram '{0}'"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.GenerateType/GenerateTypeDialog.cs:284
-#, fuzzy
 msgid "default"
-msgstr "(privzeto)"
+msgstr "privzeto"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:176
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:287
@@ -30273,9 +30090,8 @@ msgid "pkg-config folder"
 msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1197
-#, fuzzy
 msgid "predefined type preferences:"
-msgstr "Najdi reference"
+msgstr "nastavitve vnaprej določenega tipa:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:210
 #, fuzzy
@@ -34068,9 +33884,9 @@ msgstr "Najdi"
 #~ msgid "Match at offset {0}"
 #~ msgstr "Zadetek na odmiku {0}"
 
-#, fuzzy
-#~ msgid "Message bubbles"
-#~ msgstr "{0} Obvestilo"
+
+msgid "Message bubbles"
+msgstr "Sporočilni mehurčki"
 
 #, fuzzy
 #~ msgid "Message bubbles error count"
@@ -35692,9 +35508,9 @@ msgstr "Pripravljen"
 #~ msgid "Source:"
 #~ msgstr "Izvorna koda"
 
-#, fuzzy
-#~ msgid "Spaces"
-#~ msgstr "_Nadomesti"
+
+msgid "Spaces"
+msgstr "Presledki"
 
 #, fuzzy
 #~ msgid "Spacious"
@@ -36940,22 +36756,22 @@ msgstr "Pripravljen"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(Brez)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Okrajšave"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Dodaj korak razveljavitve za spremembe oblikovanja"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Dodaj eno vrstico za vsako spremenjeno datoteko"
 
 msgid "Add to open solution"
 msgstr "Dodaj v odprto rešitev"
@@ -36964,85 +36780,85 @@ msgid "Add to project:"
 msgstr "Dodaj v projekt:"
 
 msgid "Add…"
-msgstr ""
+msgstr "Dodaj…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Ko pošljete vrstico v F# Interactive, preidite na naslednjo vrstico"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Poravnaj besedilo sporočila"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Vse besede, sestavljene samo iz soglasnikov (npr. sql) in/ali velikih črk (npr. HTML), se štejejo za okrajšave. Prepoznavanje okrajšav je mogoče izboljšati z njihovo opredelitvijo."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Uporabi za odprte urejevalnike"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Poveži imenske prostore z imeni map"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Samodejno prenašanje izvorne kode"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Samodejno preverjaj posodobitve"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Samodejno dopolnjuj elemente"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Samodejno vstavi zavihane oklepaje"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Samodejno vstavi zaključne odlomke"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Samodejno obnovi pakete ob odprtju rešitve."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Samodejno nastavi občutljivost iskalnega vzorca na velike črke"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Razpoložljive barvne teme"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Pred prevajanjem"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Razišči…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Zgradi pred izvajanjem"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Zgradi pred zagonom testov"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Gradi več projektov vzporedno"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "C# dejanske kode (preoblikovanja). Odkljuknite dejstvo, da ga onemogočite (iste ključe CodeActions.C#.* kot vmesnik GTK; privzeto omogočeno)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "Možnosti sloga kode C# (shranjene z istimi ključi Roslyn kot v vmesniku GTK; živi predogled prikazuje izbrani slog)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "Način posodabljanja ChangeLoga"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Ob odprtju rešitve preveri posodobitve paketov."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Odlomki kode"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Barve uporabniško določenih opravil v obliki #RRGGBB."
 
 msgid "Company"
-msgstr ""
+msgstr "Podjetje"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Pot do prevajalnika"
 
 msgid "Count"
 msgstr ""
@@ -37054,337 +36870,337 @@ msgid "Create a directory for the solution"
 msgstr "Ustvari imenik za rešitev"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Ustvari varnostne kopije datotek pred shranjevanjem"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Privzeta mapa projektov"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Definiraj simbole:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "Ne ustvarjaj vnosov ChangeLoga"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Ne naredi ničesar"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Prikaži oznake zamika"
 
 msgid "Editor"
-msgstr ""
+msgstr "Urejevalnik"
 
 msgid "Email"
-msgstr ""
+msgstr "E-pošta"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Prazen okolje"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Omogoči animacije v urejevalniku besedila"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Omogoči samodejno testiranje"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Omogoči samodejno dopolnjevanje kode"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Omogoči instrumentacijo"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Omogoči optimizacije"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Omogoči tipke za obkrožitev izbire"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Omogoči diagnostično beleženje"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Vrednotenje"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Časovna omejitev vrednotenja (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Razširitve"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Razširitve preslikajo okrajšavo v celo besedo (npr. 'arg' → 'argument'), da generator bere 'arguments' namesto 'arg'."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "Prevajalnik F#"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "Pripone datotek, vezane na sheme XML"
 
 msgid "File format default"
-msgstr ""
+msgstr "Privzeta oblika datoteke"
 
 msgid "File name"
-msgstr ""
+msgstr "Polno ime:"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Fájl szélessége (vonalzó oszlopa)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Datoteka"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "Filtriraj seznam dopolnjevanja po dostopnih članih"
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Ravna struktura map"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Datoteka s sredstci '{0}' ne obstaja."
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Privzeto zgrni območja"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Generiraj preverjanja prelivanja"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Združi nejavne člane v oknih spremenljivk"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Združi statične člane v oknih spremenljivk"
 
 msgid "Header text"
-msgstr ""
+msgstr "Vstavi glavo"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Hierarhična struktura map"
 
 msgid "High priority"
-msgstr ""
+msgstr "Visoka prioriteta"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Poudarkni spremenjene vrstice"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Poudarkni trenutno vrstico"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Poudarkni sklice na identifikatorje"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Poudarkni ujemajoče se oklepaje"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Poudarkni spremenljive vezi v urejevalniku (podčrtano)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Prezri opozorila:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Vključi odlomke kode v seznam dopolnjevanja"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Vključi ključne besede v seznam dopolnjevanja"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "Vstavi standardno glavo v na novo ustvarjene datoteke"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Zamikni vsak vnos"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Širina zamika"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Zamikaj s presledki"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Zamikaj s tabulatorji"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Način zamikanja"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Začetna mapa"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Nameščeni jezikovni svežnji"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Nameščene izvedbene okolice"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Poveži z nadzorom različic"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Skoči na prvo"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "Ohrani ime datoteke in sporočila v ločenih vrsticah"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Konci vrstic"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Prikaže izvedbene okolice, registrirane pri storitvi runtime; privzeta je shranjena s starim ključem MonoDevelop.Ide.DefaultTargetRuntime."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Naloži prejšnjo rešitev"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Ob odpiranju dokumentov naloži prejšnje uporabniške lastnosti"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Nizka prioriteta"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "Natančnost MSBuilda"
 
 msgid "Macros"
-msgstr ""
+msgstr "Makri"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Makri se razširijo kot ${Tag} v predlogah dokumentacije. Shranjene so v konfiguraciji DocFood (Macros), v istem XML-ju, ki ga bere generator."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Rob in zgribanje"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Ukazo niza"
 
 msgid "Message header"
-msgstr ""
+msgstr "Glava sporočila"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Lokacija kompleta Microsoft .NET Core SDK"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Premakni navzdol"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Premakni navzgor"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Brez tabulatorjev za znaki, ki niso tabulatorji"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Normalna prioriteta"
 
 msgid "On startup"
-msgstr ""
+msgstr "Ob zagonu"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Odpri mapo"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Izhodni pladenj"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Obnovitev paketov"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Posodobitve paketov"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Viri paketov"
 
 msgid "Pad"
-msgstr ""
+msgstr "Pladenj"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Predponske besede za preureditev:"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Pozovi k shranjevanju"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "Bere in zapisuje NuGet.Config prek nastavitev NuGet.Configuration (isto ozadje kot vmesnik GTK)."
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Ob shranjevanju preoblikuj dokument"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Pošiljaj napake in podatke o uporabi za izboljšanje MonoDevelopa."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "Ob potrditvi zahtevaj vnose ChangeLog za vse datoteke"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Ponastavi na privzete"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Poimenovanje virov"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "Znova zaženi MonoDevelop"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Izvajaj tudi pri opozorilih"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Shrani vse datoteke"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "Sheme so v mapi XmlSchemas v podatkovni mapi MonoDevelopa; pripone so shranjene kot lastnosti Association* v XmlEditor.AddIn.Options (enako kot v vmesniku GTK)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Prikaži ravnilo stolpcev"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Po gradnji prikaži pladenj napak"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Prikaži rob za zgribanje"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "V urejevalniku prikaži podpise tipov funkcij"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "? Samo en znak"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Prikaži elemente iz neuvoženih imenskih prostorov"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Prikaži številke vrstic"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Prikaži ločila vrstic procedur"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Prikaži opombe sheme"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Prikaži zagonsko okno"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Pametna namestitev podpičja"
 
 msgid "Solution name:"
 msgstr "Ime rešitve:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "URL naslova vira"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -37402,160 +37218,160 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "Shranjeno kot ColorScheme (svetlo) / ColorScheme-Dark (temno) v MonoDevelopProperties.xml, z istimi ključi kot v vmesniku GTK. Uporabniške teme so v mapi ColorThemes."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "Shranjeno kot DotNetCoreRuntimeFileName (isti ključ kot v vmesniku GTK); sprememba znova ovrednoti odprte projekte .NET Core."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Shranjeno kot gnezdeno FontProperties v MonoDevelopProperties.xml, z istimi ključi kot v vmesniku GTK."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "Shranjeno kot gnezdenе lastnosti pod PackageManagementSettings v MonoDevelopProperties.xml, enako kot v vmesniku GTK."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Shranjeno kot gnezdenе lastnosti pod XmlEditor.AddIn.Options, enako kot v vmesniku GTK."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Shranjeno kot vnos ChangeLogPolicy globalnega niza pravil, enako kot v vmesniku GTK."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Shranjeno kot vnos DotNetNamingPolicy globalnega niza pravil (Policies/UserDefault.mdpolicy.xml), enako kot v vmesniku GTK."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Shranjeno kot vnos StandardHeader globalnega niza pravil (Policies/UserDefault.mdpolicy.xml), enako kot v vmesniku GTK."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Shranjeno kot vnos TextStylePolicy globalnega niza pravil (isti ključi kot v vmesniku GTK). Drevo izbire niza pravil za posamezne vrste MIME potrebuje mehanizem razširitev."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Shranjeno kot vnos VersionControlPolicy globalnega niza pravil, enako kot v vmesniku GTK."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "Shranjeno v VersionControl.config (isto datoteko bere vmesnik GTK; skladišča so ohranjena)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Shranjeno s starim ključem CompletionOptionsHideAdvancedMembers."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Shranjeno s starimi ključi MonoDevelop.Debugger.DebuggingService.* v MonoDevelopProperties.xml."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Shranjeno s starim ključem PerformanceDiagnosticsAddIn.OutputPath."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Shranjeno s starima ključema MonoDevelop.AnalysisCore.AnalysisEnabled_V2 in Testing.EnableUnitTestEditorIntegration. „Celotna rešitev” je odvisna od ključa možnosti Roslyn za posamezni jezik in ostane onemogočena, dokler sklic na Roslyn ni povezan."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Shranjeno s starimi ključi MonoDevelop.VersionControl.Git.* v MonoDevelopProperties.xml."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Shranjeno z istimi ključi Roslyn za posamezni jezik, ki jih vmesnik GTK izračuna prek OptionKey.GetPropertyName()."
 
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "Sistem sledi nastavitvi svetlo/temno operacijskega sistema. Stari dialog GTK je navajal nameščene teme GTK; novi vmesnik jih preslikuje v različice Fluent."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Tipka Tab znova zamakne izbiro"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Širina tabulatorja"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tabulatorji"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Oblikovanje besedilnih datotek"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "Razhrovalnik bo vstopil v kodo in naletel na izjeme v odvisnostih, ki ne veljajo za del vašega projekta, kot so paketi in sklici."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "Pravila dokumentacije so določena z XML. Za celotno razlago kliknite Pomoč."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Te nastavitve bodo začele veljati ob naslednjem zagonu MonoDevelopa."
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "To pladenj možnosti zagotavlja razširitev in še ni povezan z novim vmesnikom."
 
 msgid "Trademark"
-msgstr ""
+msgstr "Blagovna znamka"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Obravnavaj opozorila kot napake"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Uporabi oznake za vsak vnos"
 
 msgid "Use git for version control"
 msgstr "Uporabi git za nadzor različic"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Uporabi način predlogov (ne potrdi med tipkanjem)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Uporabi privzeti prevajalnik F#"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Uporabi privzeti imenski prostor kot koren vseh imenskih prostorov"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "Uporabi najbližjo datoteko ChangeLog"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Uporabi novi drevesni pogled spremenljivk"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Jezik uporabniškega vmesnika"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Tema uporabniškega vmesnika"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Uporabniške sheme XML"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "Uporabniški svežnji so v mapi LanguageBundles; vgrajene svežnje zagotavlja IDE."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Prikaži spore"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Slog Visual Studio (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Stopnja opozoril:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Opozorila"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Način lomljenja besed"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Lomljenje vrstic"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Besede, ki jih je mogoče preurediti z uvodnim „of the“ (npr. „a list of the items“), in predponske besede, ki sprožijo preureditev."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Besede, ki v ustvarjenih povzetkih nikoli ne dobijo predpone „the“ (npr. „the index“ ostane „the index“ le, če „index“ ni na tem seznamu)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Lomi vrstice pri 60 znakih"
 
 msgid "_Scope:"
 msgstr ""
@@ -37564,7 +37380,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -37652,3 +37468,15 @@ msgstr "Ustvari stran Razor pogleda."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Ustvari stran zagona Razor pogleda."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Neposredno ureja datoteko globalnega niza pravil (isto datoteko, ki jo ureja zavihek pravil kode v GTK). Vrstice pravil: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "Oblikovalnik vmesnika"
+
+
+msgid "Rules"
+msgstr "Pravila"

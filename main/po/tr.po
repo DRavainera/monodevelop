@@ -28831,25 +28831,25 @@ msgstr "..."
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(Hiçbiri)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "About MonoDevelop"
 msgstr ""
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Kısaltmalar"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Biçimlendirme değişiklikleri için geri alma adımı ekle"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Değiştirilen her dosya için bir satır ekle"
 
 msgid "Add to open solution"
 msgstr "Açık çözüme ekle"
@@ -28861,85 +28861,85 @@ msgid "Add-in Manager"
 msgstr ""
 
 msgid "Add…"
-msgstr ""
+msgstr "Ekle…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "F# Interactive'e bir satır gönderildiğinde sonraki satıra geç"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "İleti metnini hizala"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Yalnızca ünsüzlerden (ör. sql) ve/veya büyük harflerden (ör. HTML) oluşan sözcükler kısaltma sayılır. Kısaltma tanımlayarak algılamayı geliştirebilirsiniz."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Açık düzenleyicilere uygula"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Ad alanlarını dizin adlarıyla ilişkilendir"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Kaynakların otomatik indirilmesi"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Güncelleştirmeleri otomatik olarak denetle"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Öğeleri otomatik olarak tamamla"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Küsuratlı parantezleri otomatik ekle"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Kapanış parçalarını otomatik olarak ekle"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Bir çözüm açılırken paketleri otomatik olarak geri yükle."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Arama deseninin büyük/küçük harf duyarlılığını otomatik ayarla"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Kullanılabilir renk temaları"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Derlemeden önce"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Gözat…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Yürütmeden önce derle"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Testleri çalıştırmadan önce derle"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Birden fazla projeyi paralel olarak derle"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "C# kod eylemleri (yeniden düzenlemeler). Bir eylemi devre dışı bırakmak için işaretini kaldırın (GTK arayüzünün yazdığı CodeActions.C#.* anahtarları; varsayılan olarak etkin)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "C# kod stili seçenekleri (GTK arayüzünün yazdığı Roslyn anahtarlarıyla saklanır; canlı önizleme seçili stili gösterir)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "ChangeLog güncelleme modu"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Bir çözüm açılırken paket güncellemelerini denetle."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Kod parçacıkları"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Kullanıcı tanımlı görevlerin renkleri, #RRGGBB biçiminde."
 
 msgid "Company"
-msgstr ""
+msgstr "Şirket"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Derleyici yolu"
 
 msgid "Count"
 msgstr ""
@@ -28951,352 +28951,352 @@ msgid "Create a directory for the solution"
 msgstr "Çözüm için bir dizin oluştur"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Kaydetmeden önce dosyaların yedek kopyalarını oluştur"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Varsayılan proje dizini"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Sembolleri tanımla:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "ChangeLog girdileri oluşturma"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Hiçbir şey yapma"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Girinti işaretçilerini çiz"
 
 msgid "Editor"
-msgstr ""
+msgstr "Düzenleyici"
 
 msgid "Email"
-msgstr ""
+msgstr "E-posta"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Boş ortam"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Metin düzenleyicisinde animasyonları etkinleştir"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Otomatikleştirilmiş testleri etkinleştir"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Otomatik kod tamamlamayı etkinleştir"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "İzlemeyi etkinleştir"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "İyileştirmeleri etkinleştir"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Seçimi çevreleme tuşlarını etkinleştir"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Bazı tanılama günlüğü kaydını etkinleştir"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Değerlendirme"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Değerlendirme zaman aşımı (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Genişletmeler"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Genişletmeler bir kısaltmayı tam sözcüğe eşler (ör. 'arg' → 'argument'), böylece oluşturucu 'arg' yerine 'arguments' okur."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "F# derleyicisi"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "XML şemalarına bağlı dosya uzantıları"
 
 msgid "File format default"
-msgstr ""
+msgstr "Varsayılan dosya biçimi"
 
 msgid "File name"
-msgstr ""
+msgstr "Dosya Adı"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Dosya genişliği (cetvel sütunu)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Filtre:"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "Tamamlama listesini gözatılabilir üyelere göre filtrele"
 
 msgid "Find"
 msgstr ""
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Düz klasör yapısı"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Açıklamaları varsayılan olarak katlamak için işaretleyin"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Bölgeleri varsayılan olarak katla"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Taşma denetimleri oluştur"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Değişken pencerelerinde genel olmayan üyeleri grupla"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Değişken pencerelerinde statik üyeleri grupla"
 
 msgid "Header text"
-msgstr ""
+msgstr "Üst Bilgi Metni"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Hiyerarşik klasör yapısı"
 
 msgid "High priority"
-msgstr ""
+msgstr "Yüksek öncelik"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Değiştirilen satırları vurgula"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Geçerli satırı vurgula"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Tanımlayıcı başvurularını vurgula"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Eşleşen parantezleri vurgula"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Düzenleyicide değiştirilebilir bağlamaları vurgula (altı çizili)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Uyarıları yoksay:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Kod parçacıklarını tamamlama listesine dahil et"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Anahtar sözcükleri tamamlama listesine dahil et"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "Yeni oluşturulan dosyalara standart üst bilgiyi ekle"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Her girişi girintile"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Girintileme genişliği"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Boşluklarla girintile"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Sekmelerle girintile"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Girinti modu"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Başlangıç dizini"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Yüklü dil paketleri"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Yüklü çalışma zamanları"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Sürüm denetimiyle tümleştir"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "İlkine atla"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "Dosya adı ile iletileri ayrı satırlarda tut"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Satır sonları"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Çalışma zamanı hizmeti tarafından kaydedilen çalışma zamanlarını listeler; varsayılan, eski MonoDevelop.Ide.DefaultTargetRuntime anahtarıyla saklanır."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Önceki çözümü yükle"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Belgeler açılırken önceki kullanıcı özelliklerini yükle"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Düşük öncelik"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "MSBuild ayrıntı düzeyi"
 
 msgid "Macros"
-msgstr ""
+msgstr "Makrolar"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Makrolar belge şablonlarında ${Tag} olarak genişler. DocFood yapılandırmasında (Macros), oluşturucunun okuduğu aynı XML'de saklanır."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Kenarlık ve katlama"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Menü komutu"
 
 msgid "Message bubbles"
-msgstr ""
+msgstr "İleti balonları"
 
 msgid "Message header"
-msgstr ""
+msgstr "İleti üst bilgisi"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Microsoft .NET Core SDK konumu"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Aşağı taşı"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Yukarı taşı"
 
 msgid "New Solution"
 msgstr "Yeni çözüm"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Sekme olmayan karakterlerden sonra sekme yok"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Normal öncelik"
 
 msgid "On startup"
-msgstr ""
+msgstr "Başlangıçta"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Klasörü aç"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Çıkış paneli"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Paket geri yükleme"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Paket güncellemeleri"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Paket kaynakları"
 
 msgid "Pad"
-msgstr ""
+msgstr "Panel"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Yeniden sıralama için önek sözcükler:"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Kaydetmeyi sor"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "NuGet.Config dosyasını NuGet.Configuration Ayarları üzerinden okur/yazar (GTK arayüzüyle aynı altyapı)."
 
 msgid "Ready"
 msgstr ""
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Kaydederken belgeyi yeniden biçimlendir"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "MonoDevelop'u geliştirmeme yardımcı olmak için hata ve kullanım bilgilerini gönder."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "İşlerken tüm dosyalar için ChangeLog girdisi iste"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Varsayılanlara sıfırla"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Kaynak adlandırma"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "MonoDevelop'u yeniden başlat"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Uyarılara rağmen çalıştır"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Tüm dosyaları kaydet"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "Şemalar MonoDevelop veri klasöründeki XmlSchemas klasöründedir; uzantılar XmlEditor.AddIn.Options altında Association* özellikleri olarak saklanır (GTK arayüzüyle aynı)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Sütun cetvelini göster"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Derlemeden sonra hata panelini göster"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Katlama kenarlığını göster"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Düzenleyicide işlev türü imzalarını göster"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Görünmeyen karakterleri göster:"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "İçe aktarılmamış ad alanlarındaki öğeleri göster"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Satır numaralarını göster"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Yordam satır ayırıcılarını göster"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Şema ek açıklamalarını göster"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Başlangıç penceresini göster"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Akıllı noktalı virgül yerleştirme"
 
 msgid "Solution name:"
 msgstr "Çözüm adı:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "Kaynak URL'si"
 
 msgid "Spaces"
-msgstr ""
+msgstr "Boşluklar"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -29314,163 +29314,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "MonoDevelopProperties.xml dosyasında ColorScheme (açık) / ColorScheme-Dark (koyu) olarak saklanır; GTK arayüzüyle aynı anahtarlar. Kullanıcı temaları ColorThemes klasöründedir."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "DotNetCoreRuntimeFileName olarak saklanır (GTK arayüzüyle aynı anahtar); değiştirildiğinde açık .NET Core projeleri yeniden değerlendirilir."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "MonoDevelopProperties.xml içinde iç içe FontProperties olarak saklanır; GTK arayüzüyle aynı anahtarlar."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "MonoDevelopProperties.xml içinde PackageManagementSettings altında iç içe özellikler olarak saklanır; GTK arayüzüyle aynı."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "XmlEditor.AddIn.Options altında iç içe özellikler olarak saklanır; GTK arayüzüyle aynı."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Genel ilke kümesinin ChangeLogPolicy girdisi olarak saklanır; GTK arayüzüyle aynı."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Genel ilke kümesinin DotNetNamingPolicy girdisi olarak saklanır (Policies/UserDefault.mdpolicy.xml); GTK arayüzüyle aynı."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Genel ilke kümesinin StandardHeader girdisi olarak saklanır (Policies/UserDefault.mdpolicy.xml); GTK arayüzüyle aynı."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Genel ilke kümesinin TextStylePolicy girdisi olarak saklanır (GTK arayüzüyle aynı anahtarlar). MIME türü başına ilke kümesi seçim ağacı eklenti motorunu gerektirir."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Genel ilke kümesinin VersionControlPolicy girdisi olarak saklanır; GTK arayüzüyle aynı."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "VersionControl.config dosyasında saklanır (GTK arayüzünün okuduğu aynı dosya; depolar korunur)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Eski CompletionOptionsHideAdvancedMembers anahtarıyla saklanır."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "MonoDevelopProperties.xml içinde eski MonoDevelop.Debugger.DebuggingService.* anahtarlarıyla saklanır."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Eski PerformanceDiagnosticsAddIn.OutputPath anahtarıyla saklanır."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Eski MonoDevelop.AnalysisCore.AnalysisEnabled_V2 ve Testing.EnableUnitTestEditorIntegration anahtarlarıyla saklanır. \"Tüm çözüm\", dile özel Roslyn seçeneğine bağlıdır ve Roslyn başvurusu bağlanana kadar devre dışı kalır."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "MonoDevelopProperties.xml içinde eski MonoDevelop.VersionControl.Git.* anahtarlarıyla saklanır."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "GTK arayüzünün OptionKey.GetPropertyName() ile hesapladığı dile özel Roslyn anahtarlarıyla saklanır."
 
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "Sistem, işletim sisteminin açık/koyu ayarını izler. Eski GTK iletişim kutusu yüklü GTK temalarını listelerdi; yeni arayüz bunları Fluent değişkenlerine eşler."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Sekme tuşu seçimi yeniden girintiler"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Sekme genişliği"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Sekmeler"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Metin dosyası biçimlendirme"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "Hata ayıklayıcı koda girecek ve paketler ile başvurular gibi projenizin parçası sayılmayan bağımlılıklarda özel durumlarla karşılaşacak."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "Belge kuralları XML ile tanımlanır. Ayrıntılı açıklama için Yardım'a tıklayın."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Bu tercihler MonoDevelop'u bir sonraki açışınızda geçerli olacak."
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Bu seçenekler paneli bir eklenti tarafından sağlanır ve henüz yeni arayüze bağlanmadı."
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "Ticari Marka"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Uyarıları hata olarak değerlendir"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Her giriş için madde işareti kullan"
 
 msgid "Use git for version control"
 msgstr "Sürüm kontrolü için git kullan"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Öneri modunu kullan (yazarken işleme koyma)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Varsayılan F# derleyicisini kullan"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Varsayılan ad alanını tüm ad alanlarının kökü olarak kullan"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "En yakın ChangeLog dosyasını kullan"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Yeni değişken ağaç görünümünü kullan"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Kullanıcı Arabirimi Dili"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Kullanıcı Arabirimi Teması"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Kullanıcı XML şemaları"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "Kullanıcı paketleri LanguageBundles klasöründedir; yerleşik paketler IDE tarafından sağlanır."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Çakışmaları görüntüle"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Visual Studio stili (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Uyarı düzeyi:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Uyarılar"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Sözcük kesme modu"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Sözcük kaydırma"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Öndeki \"of the\" ile yeniden sıralanabilen sözcükler (ör. \"a list of the items\") ve yeniden sıralamayı tetikleyen önek sözcükler."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Oluşturulan özetlerde önüne hiç \"the\" gelmeyen sözcükler (ör. \"the index\", yalnızca \"index\" bu listede değilse \"the index\" olarak kalır)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Satırları 60 karakterde kaydır"
 
 msgid "_Scope:"
 msgstr ""
@@ -29479,7 +29479,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -29570,3 +29570,15 @@ msgstr "Bir Razor görünüm sayfası oluşturur."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Bir Razor görünüm başlangıç sayfası oluşturur."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Genel kural kümesi dosyasını doğrudan düzenler (GTK Kod Kuralları sekmesinin düzenlediği aynı dosya). Kural satırları: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "UI Tasarımcısı"
+
+
+msgid "Rules"
+msgstr "Kurallar"

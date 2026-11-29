@@ -134,19 +134,16 @@ msgstr ""
 "встановлена. Це потрібно виправити."
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1199
-#, fuzzy
 msgid "'null' checking:"
-msgstr "Додати перевірку на null"
+msgstr "Перевірка \"null\":"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1196
-#, fuzzy
 msgid "'this.' preferences:"
-msgstr "_Оновити посилання:"
+msgstr "Налаштування \"this.\":"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1198
-#, fuzzy
 msgid "'var' preferences:"
-msgstr "_Оновити посилання:"
+msgstr "Налаштування \"var\":"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1447
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:829
@@ -422,9 +419,8 @@ msgstr "Веб-сервіси .NET 2.0"
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:11
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1568
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1571
-#, fuzzy
 msgid ".NET Core"
-msgstr "Портативна підмножина .NET"
+msgstr ".NET Core"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore/DotNetCoreDevCertsTool.cs:46
 #, fuzzy
@@ -1612,7 +1608,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:750
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:826
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Scaffolding/Scaffolders/EmptyApiControllerScaffolder.cs:34
 #, fuzzy
@@ -2399,9 +2395,8 @@ msgid "Add the user defined header to the top of the file"
 msgstr "Додати на початку файлу заданий користувачем заголовок"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:179
-#, fuzzy
 msgid "Add to Ignore List"
-msgstr "Додати до списку знехтуваних"
+msgstr "Додати до списку ігнорування"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.ExtractInterface/ExtractInterfaceDialog.cs:155
 #, fuzzy
@@ -3534,9 +3529,8 @@ msgstr "Автор"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:171
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:150
-#, fuzzy
 msgid "Authors"
-msgstr "Автор"
+msgstr "Автори"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.cs:390
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.AuthorSectionAccessible.cs:61
@@ -3583,29 +3577,24 @@ msgid "Automatically check for updates:"
 msgstr "Автоматично перевіряти наявність оновлень:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:87
-#, fuzzy
 msgid "Automatically format block on }"
-msgstr "Автоматично вставляти закривні теги"
+msgstr "Автоматично форматувати блок при введенні }"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:96
-#, fuzzy
 msgid "Automatically format on paste"
-msgstr "Автоматично перевіряти наявність оновлень:"
+msgstr "Автоматично форматувати під час вставки"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:92
-#, fuzzy
 msgid "Automatically format on return"
-msgstr "Автоматично вставляти закривні теги"
+msgstr "Автоматично форматувати при натисканні Enter"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:82
-#, fuzzy
 msgid "Automatically format statement on ;"
-msgstr "Автоматично надсилати інформацію про використання"
+msgstr "Автоматично форматувати оператор при введенні ;"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:77
-#, fuzzy
 msgid "Automatically format when typing"
-msgstr "Автоматично вставляти закривні теги"
+msgstr "Автоматично форматувати під час введення"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItemTitleTab.cs:325
 #, fuzzy
@@ -3718,9 +3707,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.BehaviorPanel.cs:246
-#, fuzzy
 msgid "Backspace removes indentation"
-msgstr "Відступи міток"
+msgstr "Backspace видаляє відступ"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/PackageSourceViewModelChecker.cs:175
 msgid "Bad request"
@@ -4264,7 +4252,7 @@ msgstr "Стек викликів"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:115
 msgid "Call string-conversion function on objects in variables windows"
-msgstr ""
+msgstr "Викликати функцію перетворення на рядок для об'єктів у вікнах змінних"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:42
 msgid "Camera tools, etc."
@@ -5566,7 +5554,6 @@ msgid "Code Formatting"
 msgstr "Форматування коду"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:133
-#, fuzzy
 msgid "Code Generation"
 msgstr "Генерування коду"
 
@@ -5581,19 +5568,16 @@ msgid "Code Rules"
 msgstr "Правила коду"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:32
-#, fuzzy
 msgid "Code Snippets"
-msgstr "Текстові сніппети"
+msgstr "Фрагменти коду"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:338
-#, fuzzy
 msgid "Code Style"
-msgstr "Стиль тексту"
+msgstr "Стиль коду"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1201
-#, fuzzy
 msgid "Code block preferences:"
-msgstr "Вибрані посилання:"
+msgstr "Налаштування блока коду:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/ProjectOperations.cs:2622
 msgid "Code completion database generation"
@@ -5625,9 +5609,8 @@ msgid "Collection to iterate through"
 msgstr "Колекція для виконання перебору"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:153
-#, fuzzy
 msgid "Color Theme"
-msgstr "Колірні схеми"
+msgstr "Колірна тема"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:204
 msgid "Color themes (Visual Studio, Xamarin Studio, TextMate) "
@@ -5824,9 +5807,8 @@ msgid "Compiling resource {0} with {1}"
 msgstr "Компілюється ресурс {0} з {1}"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1047
-#, fuzzy
 msgid "Complete Word"
-msgstr "Закінчується пропуском"
+msgstr "Завершення слова"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1182
 #, fuzzy
@@ -6141,9 +6123,8 @@ msgid "Controller..."
 msgstr "Контролер..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:360
-#, fuzzy
 msgid "Convert Solution Format..."
-msgstr "Конвертувати вибране рішення в інший формат"
+msgstr "Перетворити формат розв'язання..."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor/SourceEditorWidget.cs:905
 #, fuzzy
@@ -6236,7 +6217,7 @@ msgid "Copyright"
 msgstr "Авторське право"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:249
-#, fuzzy
+
 msgid "Copyright:"
 msgstr "Авторське право:"
 
@@ -7217,9 +7198,8 @@ msgid "Current Profile:"
 msgstr "Поточний проект"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring/AnalyzeCurrentProjectHandler.cs:56
-#, fuzzy
 msgid "Current Project"
-msgstr "Поточний проект"
+msgstr "Поточний проєкт"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:410
 #, fuzzy
@@ -7419,7 +7399,7 @@ msgstr "_Скасувати"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/IDEStyleOptionsPanel.cs:204
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:150
 msgid "Dark"
-msgstr ""
+msgstr "Темна"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:95
 msgid "Data visualization software"
@@ -7455,9 +7435,8 @@ msgid "Debug"
 msgstr "Зневадження"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:66
-#, fuzzy
 msgid "Debug All Tests"
-msgstr "Зневадити тест"
+msgstr "Зневадження всіх тестів"
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:36
 msgid "Debug Application"
@@ -7495,9 +7474,8 @@ msgid "Debug Test ({0})"
 msgstr "Зневадити тест ({0})"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:83
-#, fuzzy
 msgid "Debug Test at Caret"
-msgstr "Зневадити тест"
+msgstr "Зневадження тесту біля курсора"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:128
 msgid "Debug Type:"
@@ -8216,9 +8194,8 @@ msgid "Do not copy"
 msgstr "Не копіювати"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1208
-#, fuzzy
 msgid "Do not prefer 'this.'"
-msgstr "Не посилатися на mscorlib.dll"
+msgstr "Не надавати перевагу \"this.\""
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CompilerOptionsPanelWidget.cs:204
 msgid "Do not reference mscorlib.dll"
@@ -8459,22 +8436,20 @@ msgid "Downloads"
 msgstr "Обсяг звантаження"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:905
-#, fuzzy
 msgid "Dump Accessibility Tree"
-msgstr "Доступність"
+msgstr "Виведення дерева доступності"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:908
-#, fuzzy
 msgid "Dump Accessibility Tree (10s)"
-msgstr "Доступність"
+msgstr "Виведення дерева доступності (10 с)"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:902
 msgid "Dump UI Tree"
-msgstr ""
+msgstr "Виведення дерева інтерфейсу"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:15
 msgid "Dump live widgets"
-msgstr ""
+msgstr "Виведення активних елементів"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:201
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:192
@@ -8560,9 +8535,8 @@ msgstr "Редагувати власні режими..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:733
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ToolsCommands.cs:102
-#, fuzzy
 msgid "Edit Custom Tools..."
-msgstr "Редагувати власні режими..."
+msgstr "Редагувати власні інструменти..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:356
 msgid "Edit File"
@@ -8655,7 +8629,7 @@ msgstr "Елементи"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1234
 msgid "Elsewhere"
-msgstr ""
+msgstr "Інде"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:28
 msgid "Email application"
@@ -8924,9 +8898,8 @@ msgid "Enable source analysis of open files"
 msgstr "Увімкнути аналіз коду відкритих файлів"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:68
-#, fuzzy
 msgid "Enable source analysis of whole solution"
-msgstr "Увімкнути аналіз коду відкритих файлів"
+msgstr "Увімкнути аналіз джерел для всього розв'язання"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:70
 msgid "Enable text editor unit test integration"
@@ -8997,7 +8970,7 @@ msgstr "Проектування (наприклад, програми CAD)"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:22
 msgid "Enhance Sample output file"
-msgstr ""
+msgstr "Розширити вихідний файл зразка"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ViewCommands.cs:236
 msgid "Enter Full Screen"
@@ -10024,9 +9997,8 @@ msgid "Expression not supported."
 msgstr "Вираз не підтримується."
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1202
-#, fuzzy
 msgid "Expression preferences:"
-msgstr "_Оновити посилання:"
+msgstr "Налаштування виразу:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:659
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:755
@@ -10139,9 +10111,8 @@ msgstr "Інтеграція Unix"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:223
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:257
-#, fuzzy
 msgid "F# Interactive"
-msgstr "Інтерфейс"
+msgstr "F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:121
 #, fuzzy
@@ -10149,9 +10120,8 @@ msgid "F# Script File"
 msgstr "Вибрати файл"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:50
-#, fuzzy
 msgid "F# Settings"
-msgstr "Параметри"
+msgstr "Налаштування F#"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:125
 #, fuzzy
@@ -10281,9 +10251,8 @@ msgid "Falling blocks game"
 msgstr "Гра, подібна до тетрісу"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:48
-#, fuzzy
 msgid "Feedback"
-msgstr "Повідомити про помилку"
+msgstr "Відгук"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitConfigurationDialog.cs:307
 msgid "Fetch"
@@ -10322,9 +10291,8 @@ msgid "Field name"
 msgstr "Назва поля"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1200
-#, fuzzy
 msgid "Field preferences:"
-msgstr "Вибрані посилання:"
+msgstr "Налаштування поля:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:57
 #, fuzzy
@@ -10675,9 +10643,8 @@ msgid "Find Method Overloads"
 msgstr "Знайти перевантаження методу"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:953
-#, fuzzy
 msgid "Find Next Like Selection"
-msgstr "Знайти вибраний текст далі"
+msgstr "Знайти наступний подібний до виділеного фрагмент"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:958
 #, fuzzy
@@ -10851,19 +10818,16 @@ msgid "For Errors and Warnings"
 msgstr "Для помилок та попереджень"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1232
-#, fuzzy
 msgid "For built-in types"
-msgstr "Показати вбудований профіль"
+msgstr "Для вбудованих типів"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1228
-#, fuzzy
 msgid "For locals, parameters and members"
-msgstr "Параметр приховує члена"
+msgstr "Для локальних змінних, параметрів і членів"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1229
-#, fuzzy
 msgid "For member access expressions"
-msgstr "Трасувати вираз"
+msgstr "Для виразів доступу до членів"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/RestoreAndUninstallNuGetPackageAction.cs:135
 msgid "Forcing a NuGet package to be removed may break the build."
@@ -11537,7 +11501,6 @@ msgid "Go to Breakpoint"
 msgstr "Показати контрольні точки"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:273
-#, fuzzy
 msgid "Go to Controller"
 msgstr "Перейти до контролера"
 
@@ -11581,7 +11544,6 @@ msgid "Go to Type..."
 msgstr "Перейти до опису типу..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:264
-#, fuzzy
 msgid "Go to View"
 msgstr "Перейти до представлення"
 
@@ -11888,9 +11850,8 @@ msgid "Hide Categories"
 msgstr "Категорії:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1229
-#, fuzzy
 msgid "Hide Current Message"
-msgstr "Оновити поточну сторінку"
+msgstr "Приховати поточне повідомлення"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:83
 msgid "Hide Details"
@@ -11911,11 +11872,11 @@ msgstr "Високий"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:151
 msgid "High Contrast Dark"
-msgstr ""
+msgstr "Темна з високою контрастністю"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:152
 msgid "High Contrast Light"
-msgstr ""
+msgstr "Світла з високою контрастністю"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.MarkerPanel.cs:102
 msgid "Highlight _current line"
@@ -12528,21 +12489,20 @@ msgstr ""
 "програмної обробки на веб-сервері."
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:17
-#, fuzzy
 msgid "Induce Hang"
-msgstr "Створити константу"
+msgstr "Спричинити зависання"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:11
 msgid "Induce Managed Crash"
-msgstr ""
+msgstr "Спричинити керований збій"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:14
 msgid "Induce Native Crash"
-msgstr ""
+msgstr "Спричинити нативний збій"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:8
 msgid "Induce UI Thread Crash"
-msgstr ""
+msgstr "Спричинити збій потоку інтерфейсу"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:97
 msgid "Info"
@@ -12697,7 +12657,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:73
 msgid "Insert carets at all matching"
-msgstr ""
+msgstr "Вставити курсори в усіх збігах"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1176
 msgid "Insert line break after the caret"
@@ -12708,9 +12668,8 @@ msgid "Insert new line"
 msgstr "Вставити новий рядок"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:69
-#, fuzzy
 msgid "Insert next matching caret"
-msgstr "Вставляти парні _дужки"
+msgstr "Вставити курсор у наступному збігу"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:483
 msgid "Insert space after casts"
@@ -12900,7 +12859,7 @@ msgstr "Інтегрувати з засобом керування _версі�
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:148
 msgid "IntelliSense"
-msgstr ""
+msgstr "IntelliSense"
 
 #: ../external/nrefactory/ICSharpCode.NRefactory/Analysis/AbiComparer.cs:133
 msgid "Interafce {0} has changed."
@@ -13298,9 +13257,8 @@ msgstr "Мову '{0}' успішно додано."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:33
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Editor.TextMate/TextMateBundleOptionsPanelWidget.cs:72
-#, fuzzy
 msgid "Language Bundles"
-msgstr "Мовні параметри"
+msgstr "Мовні пакети"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Editor.TextMate.TextMateBundleOptionsPanelWidget.cs:41
 msgid ""
@@ -13465,7 +13423,7 @@ msgstr "Ліцензії не прийнято."
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:149
 #: ../external/xwt/Xwt/Xwt/ColorSelector.cs:172
 msgid "Light"
-msgstr ""
+msgstr "Світла"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:664
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/CommentTasksView.cs:119
@@ -13946,7 +13904,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:24
 msgid "Manage Branches and Remotes"
-msgstr ""
+msgstr "Керування гілками та віддаленими репозиторіями"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:85
 #, fuzzy
@@ -14005,7 +13963,7 @@ msgstr "Цільовий файл"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:911
 msgid "Mark Log"
-msgstr ""
+msgstr "Позначити журнал"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:48
 #, fuzzy
@@ -14580,9 +14538,8 @@ msgid "Move cursor to previous error or search match"
 msgstr "Перемістити курсор до попередньої помилки або шуканого зразка"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:81
-#, fuzzy
 msgid "Move last caret down"
-msgstr "Скасувати останню дію"
+msgstr "Перемістити останній курсор вниз"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1114
 msgid "Move the line or highlighted selection down"
@@ -14976,9 +14933,8 @@ msgid "New BSD License"
 msgstr "Нова ліцензія BSD"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:119
-#, fuzzy
 msgid "New Breakpoint…"
-msgstr "Нова контрольна точка"
+msgstr "Нова точка зупину…"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:251
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:236
@@ -15053,14 +15009,12 @@ msgid "New Project..."
 msgstr "Новий проект"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:893
-#, fuzzy
 msgid "New Scaffolding..."
-msgstr "Нова локалізація..."
+msgstr "Новий каркас..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:69
-#, fuzzy
 msgid "New Solution..."
-msgstr "_Рішення..."
+msgstr "Нове розв'язання..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/UserTasksView.cs:126
 msgid "New Task"
@@ -15611,9 +15565,8 @@ msgid "One ChangeLog in the project root directory"
 msgstr "Один журнал змін у кореневій теці проекту"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:685
-#, fuzzy
 msgid "One Column"
-msgstr "1 колонка"
+msgstr "Один стовпець"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:686
 msgid "One Editor Column"
@@ -15700,13 +15653,12 @@ msgid "Open Resource Folder"
 msgstr "Відкрити теку"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:45
-#, fuzzy
 msgid "Open Service Details"
-msgstr "Приховати подробиці"
+msgstr "Відкрити відомості про службу"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:42
 msgid "Open Service Gallery"
-msgstr ""
+msgstr "Відкрити галерею служб"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.HighlightingPanel.cs:106
 #, fuzzy
@@ -15970,9 +15922,8 @@ msgid "Output directory variable:"
 msgstr "Змінна кінцевої теки:"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/GlobalOptionsDialog.cs:26
-#, fuzzy
 msgid "Output directory:"
-msgstr "Змінна кінцевої теки:"
+msgstr "Каталог виводу:"
 
 #: ../src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft/CustomSoftDebuggerEngine.cs:225
 #, fuzzy
@@ -16064,9 +16015,8 @@ msgid "P_roject version:"
 msgstr "Версія п_роекту:"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1607
-#, fuzzy
 msgid "Pack"
-msgstr "Пакет"
+msgstr "Пакувати"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/SelectReferenceDialog.cs:300
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/PackageReferencePanel.cs:97
@@ -16397,9 +16347,8 @@ msgid "Pause the program"
 msgstr "Призупинити програму"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:47
-#, fuzzy
 msgid "Performance Diagnostics"
-msgstr "Діагностичний"
+msgstr "Діагностика продуктивності"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/Project.cs:2037
 msgid "Performing main compilation…"
@@ -16702,9 +16651,8 @@ msgid "Pre_vious"
 msgstr "Попереднє"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1266
-#, fuzzy
 msgid "Prefer 'is null' for reference equality checks"
-msgstr "Перевірити натомість рівність посилань"
+msgstr "Надавати перевагу \"is null\" для перевірки рівності посилань"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1207
 #, fuzzy
@@ -16712,49 +16660,40 @@ msgid "Prefer 'this.'"
 msgstr "Вилучити 'this.'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1219
-#, fuzzy
 msgid "Prefer 'var'"
-msgstr "Використати 'var'"
+msgstr "Надавати перевагу \"var\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1286
-#, fuzzy
 msgid "Prefer Braces"
-msgstr "Уподобання"
+msgstr "Надавати перевагу фігурним дужкам"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1238
-#, fuzzy
 msgid "Prefer auto properties"
-msgstr "Властивості лише для читання"
+msgstr "Надавати перевагу автоматичним властивостям"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1264
-#, fuzzy
 msgid "Prefer coalesce expression"
-msgstr "Трасувати вираз"
+msgstr "Надавати перевагу виразу злиття"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1244
-#, fuzzy
 msgid "Prefer collection initializer"
-msgstr "Зайва кома при ініціалізації колекції"
+msgstr "Надавати перевагу ініціалізатору колекції"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1263
-#, fuzzy
 msgid "Prefer conditional delegate call"
-msgstr "Інвертувати умовний оператор"
+msgstr "Надавати перевагу умовному виклику делегата"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1259
-#, fuzzy
 msgid "Prefer deconstructed variable declaration"
-msgstr "Оголошення конструктора"
+msgstr "Надавати перевагу деконструйованій декларації змінної"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1249
-#, fuzzy
 msgid "Prefer explicit tuple name"
-msgstr "Використати явний тип"
+msgstr "Надавати перевагу явній назві кортежу"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1220
-#, fuzzy
 msgid "Prefer explicit type"
-msgstr "Використати явний тип"
+msgstr "Надавати перевагу явному типу"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1214
 #, fuzzy
@@ -16762,58 +16701,52 @@ msgid "Prefer framework type"
 msgstr "Цільовий _фреймворк:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1252
-#, fuzzy
 msgid "Prefer inferred anonymous type member names"
-msgstr "Помістити члени в анонімних типах у новому рядку"
+msgstr "Надавати перевагу виведеним іменам членів анонімного типу"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1251
 msgid "Prefer inferred tuple element names"
-msgstr ""
+msgstr "Надавати перевагу виведеним іменам елементів кортежу"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1258
-#, fuzzy
 msgid "Prefer inlined variable declaration"
-msgstr "Назви параметрів відрізняються від основного оголошення"
+msgstr "Надавати перевагу вбудованій декларації змінної"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1253
 msgid "Prefer local function over anonymous function"
-msgstr ""
+msgstr "Надавати перевагу локальній функції замість анонімної"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1265
 msgid "Prefer null propagation"
-msgstr ""
+msgstr "Надавати перевагу поширенню null"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1243
-#, fuzzy
 msgid "Prefer object initializer"
-msgstr "Вилучити ініціалізатор"
+msgstr "Надавати перевагу ініціалізатору об'єкта"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1246
 msgid "Prefer pattern matching over 'as' with 'null' check"
-msgstr ""
+msgstr "Надавати перевагу зіставленню шаблону замість \"as\" з перевіркою \"null\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1245
 msgid "Prefer pattern matching over 'is' with 'cast' check"
-msgstr ""
+msgstr "Надавати перевагу зіставленню шаблону замість \"is\" з перевіркою приведення"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1213
-#, fuzzy
 msgid "Prefer predefined type"
-msgstr "Тип посилання"
+msgstr "Надавати перевагу попередньо визначеному типу"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1269
-#, fuzzy
 msgid "Prefer readonly"
-msgstr "На лише для читання"
+msgstr "Надавати перевагу readonly"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1250
 msgid "Prefer simple 'default' expression"
-msgstr ""
+msgstr "Надавати перевагу простому виразу \"default\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1262
-#, fuzzy
 msgid "Prefer throw-expression"
-msgstr "Трасувати вираз"
+msgstr "Надавати перевагу виразу throw"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/Workbench.cs:680
 msgid "Preferences"
@@ -17014,7 +16947,7 @@ msgstr "Профілювальник"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:9
 msgid "Profile for 5 seconds"
-msgstr ""
+msgstr "Профілювання протягом 5 секунд"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core/BrandingService.cs:119
 msgid "ProfileDirectoryName"
@@ -17379,9 +17312,8 @@ msgstr "Загальнодоступний"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:235
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:132
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:890
-#, fuzzy
 msgid "Publish"
-msgstr "Опу_блікувати..."
+msgstr "Опублікувати"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/PublishCommand.cs:131
 msgid "Publish operation completed."
@@ -17394,9 +17326,8 @@ msgid "Publish to Folder"
 msgstr "Додати файл або теку"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:886
-#, fuzzy
 msgid "Publish to Folder..."
-msgstr "Вибрати теку..."
+msgstr "Опублікувати до папки..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Commands/PublishToFolderProfilesCommandHandler.cs:28
 msgid "Publish to {0} - {1}"
@@ -17488,19 +17419,19 @@ msgstr "Питання і відповіді"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1226
 msgid "Qualify event access with 'this'"
-msgstr ""
+msgstr "Кваліфікувати доступ до події через \"this\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1223
 msgid "Qualify field access with 'this'"
-msgstr ""
+msgstr "Кваліфікувати доступ до поля через \"this\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1225
 msgid "Qualify method access with 'this'"
-msgstr ""
+msgstr "Кваліфікувати доступ до методу через \"this\""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1224
 msgid "Qualify property access with 'this'"
-msgstr ""
+msgstr "Кваліфікувати доступ до властивості через \"this\""
 
 #: ../src/addins/MonoDevelop.RegexToolkit/RegexElements.xml:93
 msgid "Quantifiers"
@@ -17555,7 +17486,7 @@ msgid "Quiet"
 msgstr "Тихий"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs:251
-#, fuzzy
+
 msgid "Quit"
 msgstr "Ви_хід"
 
@@ -18080,9 +18011,8 @@ msgid "Remove"
 msgstr "Вилучити"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:162
-#, fuzzy
 msgid "Remove All Breakpoints"
-msgstr "Вилучити контрольну точку"
+msgstr "Вилучити всі точки зупину"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPad.cs:338
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:136
@@ -18109,9 +18039,8 @@ msgstr "Видалити коментар"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:48
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:57
-#, fuzzy
 msgid "Remove Service…"
-msgstr "Видалити дужки"
+msgstr "Видалити службу…"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:56
 #, fuzzy
@@ -18133,9 +18062,8 @@ msgid "Remove an item from the project"
 msgstr "Вилучити елемент з проекту"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:182
-#, fuzzy
 msgid "Remove from Ignore List"
-msgstr "Вилучити зі списку знехтуваних"
+msgstr "Вилучити зі списку ігнорування"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:241
 msgid "Remove from ignore list"
@@ -18146,9 +18074,8 @@ msgid "Remove integer checks:"
 msgstr "Вилучити перевірки цілісності:"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:77
-#, fuzzy
 msgid "Remove last caret"
-msgstr "Вилучити цей аргумент"
+msgstr "Видалити останній курсор"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/AddRemoveMoveCommand.cs:144
 msgid "Remove operation completed."
@@ -18203,9 +18130,8 @@ msgid "Remove this scope expression"
 msgstr "Вилучити вираз"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:128
-#, fuzzy
 msgid "Remove trailing whitespace"
-msgstr "_Прибрати кінцеві пропуски"
+msgstr "Прибрати кінцеві пропуски"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/ConnectedServices.cs:177
 #, fuzzy
@@ -18893,11 +18819,11 @@ msgstr "Коренева тека:"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:85
 msgid "Rotate primary caret down"
-msgstr ""
+msgstr "Перемістити основний курсор вниз"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:89
 msgid "Rotate primary caret up"
-msgstr ""
+msgstr "Перемістити основний курсор вгору"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.Execution/IExecutionModeSet.cs:57
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.addin.xml:178
@@ -18964,9 +18890,8 @@ msgid "Run Test With"
 msgstr "Запустити тест у"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:82
-#, fuzzy
 msgid "Run Test at Caret"
-msgstr "Запустити тест у"
+msgstr "Запустити тест біля курсора"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:185
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:186
@@ -19473,9 +19398,8 @@ msgid "Scientific software"
 msgstr "Наука"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:77
-#, fuzzy
 msgid "Scope"
-msgstr "Додати джерело"
+msgstr "Область"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/BasicOptionPanelWidget.cs:43
 msgid "Script name not provided"
@@ -19844,9 +19768,8 @@ msgid "Select Scaffolder"
 msgstr "Виберіть теку"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:84
-#, fuzzy
 msgid "Select Test at Caret"
-msgstr "Вибрати тест з дерева"
+msgstr "Вибрати тест біля курсора"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.SelectEncodingsDialog.cs:53
 #, fuzzy
@@ -20471,20 +20394,19 @@ msgstr ""
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:265
 msgid "Send current file to F# Interactive"
-msgstr ""
+msgstr "Надіслати поточний файл до F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:279
 msgid "Send line to F# Interactive"
-msgstr ""
+msgstr "Надіслати рядок до F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:286
 msgid "Send references to F# Interactive"
-msgstr ""
+msgstr "Надіслати посилання до F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:272
-#, fuzzy
 msgid "Send selection to F# Interactive"
-msgstr "Розширити вибір на наступний рядок"
+msgstr "Надіслати виділення до F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:266
 #, fuzzy
@@ -20532,9 +20454,8 @@ msgid "Server:"
 msgstr "Сервер:"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:15
-#, fuzzy
 msgid "Service Capabilities"
-msgstr "PowerInsufficientAccessCapabilities"
+msgstr "Можливості служби"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:167
 #, fuzzy
@@ -20916,14 +20837,12 @@ msgid "Show categories"
 msgstr "Показати категорії"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:101
-#, fuzzy
 msgid "Show completion item filters"
-msgstr "_Показати список завершення після того, як введено стільки символів"
+msgstr "Показувати фільтри елементів завершення"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:105
-#, fuzzy
 msgid "Show completion list after a character is deleted"
-msgstr "_Показати список завершення після того, як введено стільки символів"
+msgstr "Показувати список доповнення після видалення символа"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:73
 msgid "Show error pad:"
@@ -20959,7 +20878,7 @@ msgstr "Показувати в меню"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:118
 msgid "Show inherited class members in a base class group"
-msgstr ""
+msgstr "Показувати успадковані члени класів у групі базових класів"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:84
 msgid "Show message bubbles:"
@@ -21086,7 +21005,7 @@ msgstr "Показати правильні переклади"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:61
 msgid "Show visible glyphs for word wrap"
-msgstr ""
+msgstr "Показувати видимі гліфи при перенесенні по словах"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageOptionPanel.cs:45
 msgid "Show welcome page on startup"
@@ -21193,7 +21112,7 @@ msgstr "Пропустити латку"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:118
 msgid "Skip building unmodified projects"
-msgstr ""
+msgstr "Пропускати збирання проєктів без змін"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1329
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:749
@@ -21724,7 +21643,7 @@ msgstr "Вказує на відсутність повторів, якщо мо
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:12
 msgid "SpinDump for 5 seconds"
-msgstr ""
+msgstr "SpinDump протягом 5 секунд"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Shell/GtkShellDocumentViewContainer.cs:90
 #, fuzzy
@@ -21848,7 +21767,7 @@ msgstr "Призупинити програму"
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Commands.cs:29
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:6
 msgid "Start monitoring UIThread hangs"
-msgstr ""
+msgstr "Почати моніторинг зависань потоку інтерфейсу"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:303
 msgid "Start program without debugging"
@@ -22003,13 +21922,12 @@ msgid "Step Over"
 msgstr "Крок через"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:80
-#, fuzzy
 msgid "Step into external code"
-msgstr "Запустити у зовнішній консолі"
+msgstr "Перейти до зовнішнього коду"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:78
 msgid "Step over properties and operators"
-msgstr ""
+msgstr "Переходити повз властивості та оператори"
 
 #: ../src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.NodeBuilders/StockIconsNodeBuilder.cs:59
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/StockIconSelectorItem.cs:13
@@ -22030,9 +21948,8 @@ msgid "Stop Debugger"
 msgstr "Зупинити зневаджувач"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:132
-#, fuzzy
 msgid "Stop Debugging"
-msgstr "Розпочати _зневадження"
+msgstr "Зупинити зневадження"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:182
 msgid "Stop Evaluation"
@@ -22225,7 +22142,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:108
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:257
 msgid "Surround With..."
-msgstr ""
+msgstr "Оточити..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1059
 msgid "Surrounds selection with a snippet when something is selected"
@@ -22237,9 +22154,8 @@ msgstr "Поміняти місцями символи поруч з курсо�
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1052
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1053
-#, fuzzy
 msgid "Switch Completion/Suggestion Mode"
-msgstr "Перемкнути пропонування завершень"
+msgstr "Перемикання режиму завершення/пропозицій"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:591
 msgid "Switch active layout"
@@ -24633,9 +24549,8 @@ msgid "Toggle for toolbox to use full layout"
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:19
-#, fuzzy
 msgid "Toggle profiling"
-msgstr "Перемкнути контрольну точку"
+msgstr "Перемикання профілювання"
 
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/MacToolbox.cs:357
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/Toolbox.cs:181
@@ -24865,9 +24780,8 @@ msgid "Turns on the unsupported security manager (off by default)."
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:678
-#, fuzzy
 msgid "Two Columns"
-msgstr "2 колонки"
+msgstr "Два стовпці"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:679
 #, fuzzy
@@ -25622,34 +25536,28 @@ msgid "Use existing Makefiles"
 msgstr "Використовувати наявні файли Makefile"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1367
-#, fuzzy
 msgid "Use expression body for accessors"
-msgstr "До тіла виразу"
+msgstr "Використовувати тіло виразу для аксесорів"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1339
-#, fuzzy
 msgid "Use expression body for constructors"
-msgstr "Шаблон для конструктора"
+msgstr "Використовувати тіло виразу для конструкторів"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1360
-#, fuzzy
 msgid "Use expression body for indexers"
-msgstr "До тіла виразу"
+msgstr "Використовувати тіло виразу для індексаторів"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1332
-#, fuzzy
 msgid "Use expression body for methods"
-msgstr "До тіла виразу"
+msgstr "Використовувати тіло виразу для методів"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1346
-#, fuzzy
 msgid "Use expression body for operators"
-msgstr "Задати відступи для операторів"
+msgstr "Використовувати тіло виразу для операторів"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1353
-#, fuzzy
 msgid "Use expression body for properties"
-msgstr "До тіла виразу"
+msgstr "Використовувати тіло виразу для властивостей"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.GtkProjectConfigurationWidget.cs:245
 msgid "Use git for version control."
@@ -25853,9 +25761,8 @@ msgid "Variable name"
 msgstr "Назва змінної"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1203
-#, fuzzy
 msgid "Variable preferences:"
-msgstr "_Оновити посилання:"
+msgstr "Налаштування змінних:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.CodeRefactorings/ConvertToEnum/ConvertToEnumDialog.cs:60
 msgid "Variables to include"
@@ -26103,9 +26010,8 @@ msgid "Visual Studio Code"
 msgstr "Visual Studio"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:10
-#, fuzzy
 msgid "Visual Style"
-msgstr "Visual Studio"
+msgstr "Візуальний стиль"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.ProgressMonitoring/MessageDialogProgressMonitor.cs:118
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.ProgressMonitoring/MultiTaskDialogProgressMonitor.cs:134
@@ -26374,9 +26280,8 @@ msgid "When hit count is less than or equal to"
 msgstr "Якщо лічильник менший або дорівнює"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1279
-#, fuzzy
 msgid "When on multiple lines"
-msgstr "Залишити блок в одному рядку"
+msgstr "Коли на кількох рядках"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1325
 #, fuzzy
@@ -26428,7 +26333,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1233
 msgid "When variable type is apparent"
-msgstr ""
+msgstr "Коли тип змінної очевидний"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.DeployDialog.cs:403
 msgid "Where do you want to save this configuration?"
@@ -26732,7 +26637,7 @@ msgstr "Редактор Xml"
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:104
 #: ../external/xwt/Xwt/Xwt/Command.cs:62
 msgid "Yes"
-msgstr ""
+msgstr "Так"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/FileConflictResolver.cs:37
 #, fuzzy
@@ -28442,9 +28347,8 @@ msgid "copy {0}"
 msgstr "копія {0}"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.GenerateType/GenerateTypeDialog.cs:284
-#, fuzzy
 msgid "default"
-msgstr "Стандарт"
+msgstr "типово"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:176
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:287
@@ -28657,9 +28561,8 @@ msgid "pkg-config folder"
 msgstr "тека конфігурації пакета"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1197
-#, fuzzy
 msgid "predefined type preferences:"
-msgstr "_Оновити посилання:"
+msgstr "налаштування попередньо визначеного типу:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:210
 msgid "property ({0})"
@@ -35869,25 +35772,25 @@ msgstr "Нове рішення"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(немає)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "About MonoDevelop"
 msgstr ""
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Акроніми"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Додавати крок скасування для змін форматування"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Додавати по рядку для кожного зміненого файлу"
 
 msgid "Add to open solution"
 msgstr "Додати до відкритого рішення"
@@ -35896,85 +35799,85 @@ msgid "Add to project:"
 msgstr "Додати до проєкту:"
 
 msgid "Add…"
-msgstr ""
+msgstr "Додати…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Переходити до наступного рядка після надсилання рядка до F# Interactive"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Вирівнювати текст повідомлення"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Усі слова, що складаються лише з приголосних (наприклад, sql) та/або великих літер (наприклад, HTML), вважаються акронімами. Втім, розпізнавання акронімів можна покращити, визначивши їх."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Застосувати до відкритих редакторів"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Пов'язати простори назв з назвами тек"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Автоматичне завантаження джерельного коду"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Автоматично перевіряти оновлення"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Автоматично доповнювати елементи"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Автоматично вставляти фігурні дужки"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Автоматично вставляти закривальні фрагменти"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Автоматично відновлювати пакунки при відкриванні рішення."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Автоматично встановлювати чутливість до регістру для шаблону пошуку"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Доступні кольорові теми"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Перед компіляцією"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Огляд…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Збирати перед виконанням"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Збирати перед запуском тестів"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Збирати кілька проєктів паралельно"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "Дії коду C# (рефакторинги). Зніміть прапорець із дії, щоб вимкнути її (ті самі ключі CodeActions.C#.*, які записує GTK UI; увімкнено за замовчуванням)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "Параметри стилю коду C# (зберігаються з тими самими ключами Roslyn, які записує GTK UI; у попередньому перегляді показано обраний стиль)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "Режим оновлення ChangeLog"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Перевіряти оновлення пакунків при відкриванні рішення."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Текстові сніппети"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Кольори користувацьких завдань у форматі #RRGGBB."
 
 msgid "Company"
-msgstr ""
+msgstr "Компанія"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Шлях до компілятора"
 
 msgid "Count"
 msgstr ""
@@ -35986,340 +35889,340 @@ msgid "Create a directory for the solution"
 msgstr "Створити каталог для рішення"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Створювати резервні копії файлів перед збереженням"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Тека проєктів за замовчуванням"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Визначити символи:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "Не створювати записи ChangeLog"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Нічого не робити"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Показувати позначки відступу"
 
 msgid "Editor"
-msgstr ""
+msgstr "Редактор"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Порожнє середовище"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Увімкнути анімацію в текстовому редакторі"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Увімкнути автоматичне тестування"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Увімкнути автоматичне доповнення коду"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Увімкнути інструментування"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Увімкнути оптимізацію"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Увімкнути клавіші оточення виділеного фрагмента"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Увімкнути журналювання діагностики"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Обчислення"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Час очікування обчислення (мс)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Розширення"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Розширення зіставляють скорочення з повним словом (наприклад, 'arg' → 'argument'), щоб генератор зчитував 'arguments', а не 'arg'."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "Компілятор F#"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "Розширення файлів, пов'язані зі схемами XML"
 
 msgid "File format default"
-msgstr ""
+msgstr "Формат файлу за замовчуванням"
 
 msgid "File name"
-msgstr ""
+msgstr "Назва файлу"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Ширина файлу (стовпець лінійки)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Фільтр"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "Фільтрувати список доповнення за доступними для перегляду членами"
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Плоска структура тек"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Типово згортати коментарі"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Типово згортати ділянки"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Генерувати перевірки на переповнення"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Групувати непублічні члени у вікнах змінних"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Групувати статичні члени у вікнах змінних"
 
 msgid "Header text"
-msgstr ""
+msgstr "Текст заголовка"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Ієрархічна структура тек"
 
 msgid "High priority"
-msgstr ""
+msgstr "Високий пріоритет"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Підсвічувати змінені рядки"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Підсвічувати поточний рядок"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Підсвічувати використання ідентифікатора"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Підсвічувати відповідні дужки"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Підсвічувати змінні прив'язки в редакторі (підкресленням)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Ігнорувати попередження:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Включати сніппети коду до списку доповнення"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Включати ключові слова до списку доповнення"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "Включати стандартний заголовок до нових файлів"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Відступати кожен запис"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Ширина відступу"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Використовувати пропуски для відступу"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Використовувати табуляцію для відступу"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Режим відступу"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Початкова тека"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Встановлені мовні пакети"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Встановлені середовища виконання"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Інтегрувати з системою керування версіями"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Перейти до першого"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "Зберігати назву файлу та повідомлення в окремих рядках"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Кінці рядків"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Перелічує середовища виконання, зареєстровані службою середовищ виконання; типове значення зберігається зі старим ключем MonoDevelop.Ide.DefaultTargetRuntime."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Завантажити попереднє рішення"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Завантажувати попередні властивості користувача при відкриванні документів"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Низький пріоритет"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "Детальність MSBuild"
 
 msgid "Macros"
-msgstr ""
+msgstr "Макроси"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Макроси розгортаються як ${Tag} у шаблонах документації. Зберігаються в конфігурації DocFood (Macros) — тому самому XML, який зчитує генератор."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Поля та згортання"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Команда меню"
 
 msgid "Message header"
-msgstr ""
+msgstr "Заголовок повідомлення"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Розташування Microsoft .NET Core SDK"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Перемістити вниз"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Перемістити вгору"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Не використовувати табуляцію після символів, що не є табуляцією"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Звичайний пріоритет"
 
 msgid "On startup"
-msgstr ""
+msgstr "При запуску"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Відкрити теку"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Панель виводу"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Відновлення пакунків"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Оновлення пакунків"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Джерела пакунків"
 
 msgid "Pad"
-msgstr ""
+msgstr "Панель"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Слова-префікси для перестановки"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Запитувати про збереження"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "Читає/записує NuGet.Config через NuGet.Configuration Settings (той самий серверний код, що й GTK UI)."
 
 msgid "Ready"
 msgstr ""
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Переформатувати документ при збереженні"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Надсилати помилки та інформацію про використання, щоб допомогти покращити MonoDevelop."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "Вимагати записи ChangeLog для всіх файлів при подаванні"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Скинути до типових значень"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Іменування ресурсів"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "Перезапустити MonoDevelop"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Запускати навіть за наявності попереджень"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Зберегти всі файли"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "Схеми містяться в XmlSchemas у теці даних MonoDevelop; розширення зберігаються як властивості Association* у XmlEditor.AddIn.Options (так само, як у GTK UI)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Показувати край колонки"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Показувати панель помилок після збирання"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Показувати поле згортання"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Показувати підписи типів функцій у редакторі"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Показувати невидимі символи"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Показувати елементи з неімпортованих просторів назв"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Показувати номери рядків"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Показувати розділювачі рядків процедур"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Показувати примітки схеми"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Показувати початкове вікно"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Розумне розставляння крапок з комою"
 
 msgid "Solution name:"
 msgstr "Назва рішення:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "URL джерела"
 
 msgid "Spaces"
-msgstr ""
+msgstr "Пропуски"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -36337,163 +36240,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "Зберігається як ColorScheme (світла) / ColorScheme-Dark (темна) у MonoDevelopProperties.xml, з тими самими ключами, що й GTK UI. Користувацькі теми містяться в теці ColorThemes."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "Зберігається як DotNetCoreRuntimeFileName (той самий ключ, що й GTK UI); після зміни відкриті проєкти .NET Core переоцінюються."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Зберігається як FontProperties (вкладені) у MonoDevelopProperties.xml, з тими самими ключами, що й GTK UI."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "Зберігається як вкладені властивості в PackageManagementSettings у MonoDevelopProperties.xml, так само, як у GTK UI."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Зберігається як вкладені властивості в XmlEditor.AddIn.Options, так само, як у GTK UI."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Зберігається як запис ChangeLogPolicy глобального набору політик, так само, як у GTK UI."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Зберігається як запис DotNetNamingPolicy глобального набору політик (Policies/UserDefault.mdpolicy.xml), так само, як у GTK UI."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Зберігається як запис StandardHeader глобального набору політик (Policies/UserDefault.mdpolicy.xml), так само, як у GTK UI."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Зберігається як запис TextStylePolicy глобального набору політик (ті самі ключі, що й GTK UI). Дерево вибору набору політик для кожного MimeType потребує механізму додатків."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Зберігається як запис VersionControlPolicy глобального набору політик, так само, як у GTK UI."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "Зберігається у VersionControl.config (той самий файл, який читає GTK UI; репозиторії зберігаються)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Зберігається зі старим ключем CompletionOptionsHideAdvancedMembers."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Зберігається зі старими ключами MonoDevelop.Debugger.DebuggingService.* у MonoDevelopProperties.xml."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Зберігається зі старим ключем PerformanceDiagnosticsAddIn.OutputPath."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Зберігається зі старими ключами MonoDevelop.AnalysisCore.AnalysisEnabled_V2 та Testing.EnableUnitTestEditorIntegration. «Усе рішення» залежить від ключа параметра Roslyn для кожної мови й залишається вимкненим, доки не підключено посилання Roslyn."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Зберігається зі старими ключами MonoDevelop.VersionControl.Git.* у MonoDevelopProperties.xml."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Зберігається з тими самими ключами Roslyn для кожної мови, які GTK UI обчислює через OptionKey.GetPropertyName()."
 
 msgid "System"
-msgstr ""
+msgstr "Системна"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "Система дотримується налаштування операційної системи (світла/темна). Старий діалог GTK перелічував встановлені теми GTK; новий інтерфейс зіставляє їх із варіантами Fluent."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Клавіша Tab перевідступає виділений фрагмент"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Ширина табуляції"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Табуляція"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Форматування текстових файлів"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "Зневадник входитиме до коду та може виявляти винятки в залежностях, які не вважаються частиною проєкту, таких як пакунки та посилання."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "Правила документації визначаються за допомогою XML. Натисніть «Довідка», щоб побачити повне пояснення."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Ці налаштування набудуть чинності під час наступного запуску MonoDevelop"
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Ця панель налаштувань надається додатком і ще не підключена до нового інтерфейсу."
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "Торгова марка"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Трактувати попередження як помилки"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Використовувати маркери для кожного запису"
 
 msgid "Use git for version control"
 msgstr "Використовувати git для контролю версій"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Використовувати режим пропозицій (не фіксувати під час введення)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Використовувати компілятор F# за замовчуванням"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Використовувати простір назв за замовчуванням як корінь усіх просторів назв"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "Використовувати найближчий файл ChangeLog"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Використовувати нове дерево змінних"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Мова користувацького інтерфейсу"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Тема користувацького інтерфейсу"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Користувацькі схеми XML"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "Користувацькі пакети містяться в теці LanguageBundles; вбудовані пакети надаються IDE."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Показати конфлікти"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Стиль Visual Studio (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Рівень попереджень:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Попередження"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Режим перенесення по словах"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Переносити по словах"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Слова, які можна переставити з початковим 'of the' (наприклад, 'a list of the items'), та слова-префікси, що викликають перестановку."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Слова, які ніколи не отримують префікс 'the' у згенерованих підсумках (наприклад, 'the index' залишається 'the index' лише тоді, коли 'index' відсутній у цьому списку)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Переносити рядки на 60 символах"
 
 msgid "_Scope:"
 msgstr ""
@@ -36502,7 +36405,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -36590,3 +36493,15 @@ msgstr "Створює сторінку подання Razor."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Створює сторінку запуску подання Razor."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Безпосередньо редагує глобальний файл набору правил (той самий файл, що редагує вкладка «Правила коду» GTK). Рядки правил: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "Конструктор інтерфейсу"
+
+
+msgid "Rules"
+msgstr "Правила"

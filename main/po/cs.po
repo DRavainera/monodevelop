@@ -28790,25 +28790,25 @@ msgstr "…"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(Žádný)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "About MonoDevelop"
 msgstr ""
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Zkratky"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Přidat krok zpět pro změny formátování"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Přidat jeden řádek pro každý změněný soubor"
 
 msgid "Add to open solution"
 msgstr "Přidat do otevřeného řešení"
@@ -28820,85 +28820,85 @@ msgid "Add-in Manager"
 msgstr ""
 
 msgid "Add…"
-msgstr ""
+msgstr "Přidat…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Při odeslání řádku do F# Interactive přejít na další řádek"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Zarovnat text zprávy"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Všechna slova složená jen ze souhlásek (např. sql) a/nebo velkých písmen (např. HTML) se považují za zkratky. Rozpoznávání zkratek lze vylepšit jejich definováním."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Použít na otevřené editory"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Přidružit obory názvů k názvům adresářů"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Automatické stahování zdrojů"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Automaticky kontrolovat aktualizace"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Automaticky doplňovat prvky"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Automaticky vkládat složené závorky"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Automaticky vkládat uzavírací fragmenty"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Automaticky obnovovat balíčky při otevírání řešení."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Automaticky nastavovat rozlišování velikosti písmen vyhledávacího vzoru"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Dostupná barevná témata"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Před kompilací"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Procházet…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Sestavit před spuštěním"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Sestavit před spuštěním testů"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Sestavit více projektů paralelně"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "Akce kódu C# (refaktorings). Zrušením zaškrtnutí akci zakážete (stejné klíče CodeActions.C#.* jako v GTK; ve výchozím nastavení povolené)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "Možnosti stylu kódu C# (uloženy se stejnými klíči Roslyn jako v GTK; živý náhled zobrazuje vybraný styl)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "Režim aktualizace ChangeLogu"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Při otevření řešení zkontrolovat aktualizace balíčků."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Fragmenty kódu"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Barvy uživatelsky definovaných úloh ve formátu #RRGGBB."
 
 msgid "Company"
-msgstr ""
+msgstr "Společnost"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Cesta ke kompilátoru"
 
 msgid "Count"
 msgstr ""
@@ -28910,352 +28910,352 @@ msgid "Create a directory for the solution"
 msgstr "Vytvořit adresář pro řešení"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Vytvořit záložní kopie souborů před uložením"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Výchozí adresář projektů"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Definovat symboly:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "Negenerovat záznamy ChangeLogu"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Nedělat nic"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Zobrazit značky odsazení"
 
 msgid "Editor"
-msgstr ""
+msgstr "Editor"
 
 msgid "Email"
-msgstr ""
+msgstr "E-mail"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Prázdné prostředí"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Povolit animace v textovém editoru"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Povolit automatizované testování"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Povolit automatické doplňování kódu"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Povolit instrumentaci"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Povolit optimalizace"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Povolit klávesy pro ohraničení výběru"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Povolit určité protokolování diagnostiky"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Vyhodnocení"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Časový limit vyhodnocení (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Rozšíření"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Rozšíření přiřazují zkratku k celému slovu (např. 'arg' → 'argument'), aby generátor četl 'arguments' místo 'arg'."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "Kompilátor F#"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "Přípony souborů vázané na schémata XML"
 
 msgid "File format default"
-msgstr ""
+msgstr "Výchozí formát souboru"
 
 msgid "File name"
-msgstr ""
+msgstr "Název souboru"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Šířka souboru (sloupec pravítka)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Filtr:"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "Filtrovat seznam doplňování podle procházených členů"
 
 msgid "Find"
 msgstr ""
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Plochá struktura složek"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Zaškrtněte, pokud chcete ve výchozím nastavení sbalovat komentáře."
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Ve výchozím nastavení sbalovat oblasti"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Generovat kontroly přetečení"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Seskupovat neveřejné členy v oknech proměnných"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Seskupovat statické členy v oknech proměnných"
 
 msgid "Header text"
-msgstr ""
+msgstr "Text hlavičky"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Hierarchická struktura složek"
 
 msgid "High priority"
-msgstr ""
+msgstr "Vysoká priorita"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Zvýraznit změněné řádky"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Zvýraznit aktuální řádek"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Zvýraznit odkazy na identifikátory"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Zvýraznit odpovídající závorky"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Zvýraznit proměnlivé vazby v editoru (podtrženě)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Ignorovat upozornění:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Zahrnout fragmenty kódu do seznamu doplňování"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Zahrnout klíčová slova do seznamu doplňování"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "Zahrnout standardní hlavičku do nově vytvářených souborů"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Odsadit každou položku"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Šířka odsazení"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Odsazovat mezery"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Odsazovat tabulátory"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Režim odsazování"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Počáteční adresář"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Nainstalované jazykové sady"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Nainstalované moduly runtime"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Integrovat se správou verzí"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Přejít na první"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "Ponechat název souboru a zprávy na samostatných řádcích"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Konce řádků"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Vypisuje moduly runtime zaregistrované službou runtime; výchozí je uložen se starým klíčem MonoDevelop.Ide.DefaultTargetRuntime."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Načíst předchozí řešení"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Při otevření dokumentů načíst předchozí uživatelské vlastnosti"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Nízká priorita"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "Podrobnost MSBuildu"
 
 msgid "Macros"
-msgstr ""
+msgstr "Makra"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Makra se v šablonách dokumentace rozšiřují jako ${Tag}. Ukládají se v konfiguraci DocFood (Macros), ve stejném XML, které čte generátor."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Okraj a sbalování"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Příkaz nabídky"
 
 msgid "Message bubbles"
-msgstr ""
+msgstr "Zprávové bubliny"
 
 msgid "Message header"
-msgstr ""
+msgstr "Záhlaví zprávy"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Umístění sady Microsoft .NET Core SDK"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Posunout dolů"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Posunout nahoru"
 
 msgid "New Solution"
 msgstr "Nové řešení"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Žádné tabulátory za netabulátorovými znaky"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Normální priorita"
 
 msgid "On startup"
-msgstr ""
+msgstr "Při spuštění"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Otevřít složku"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Panel výstupu"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Obnovení balíčků"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Aktualizace balíčků"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Zdroje balíčků"
 
 msgid "Pad"
-msgstr ""
+msgstr "Panel"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Předponová slova pro změnu pořadí:"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Vyzvat k uložení"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "Čte a zapisuje NuGet.Config pomocí nastavení NuGet.Configuration (stejné pozadí jako GTK)."
 
 msgid "Ready"
 msgstr ""
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Při ukládání přeformátovat dokument"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Odesílat chyby a informace o použití, aby pomohly zlepšit mé zkušenosti s MonoDevelopem."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "Při potvrzování vyžadovat ChangeLog záznamy pro všechny soubory"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Obnovit výchozí nastavení"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Pojmenování prostředků"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "Restartovat MonoDevelop"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Spustit i při upozorněních"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Uložit všechny soubory"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "Schémata jsou ve složce XmlSchemas v datové složce MonoDevelopu; přípony jsou uloženy jako vlastnosti Association* v XmlEditor.AddIn.Options (stejně jako v GTK)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Zobrazit pravítko sloupců"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Po sestavení zobrazit panel chyb"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Zobrazit okraj pro sbalování"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Zobrazovat v editoru signatury typů funkcí"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Zobrazovat neviditelné znaky:"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Zobrazovat položky z neimportovaných oborů názvů"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Zobrazit čísla řádků"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Zobrazit oddělovače řádků procedur"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Zobrazit anotace schématu"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Zobrazit úvodní okno"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Inteligentní umístění středníku"
 
 msgid "Solution name:"
 msgstr "Název řešení:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "Adresa URL zdroje"
 
 msgid "Spaces"
-msgstr ""
+msgstr "Mezery"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -29273,163 +29273,163 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "Uloženo jako ColorScheme (světlé) / ColorScheme-Dark (tmavé) v MonoDevelopProperties.xml, se stejnými klíči jako v GTK. Uživatelská témata jsou ve složce ColorThemes."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "Uloženo jako DotNetCoreRuntimeFileName (stejný klíč jako v GTK); změna znovu vyhodnotí otevřené projekty .NET Core."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Uloženo jako vnořené FontProperties v MonoDevelopProperties.xml, se stejnými klíči jako v GTK."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "Uloženo jako vnořené vlastnosti pod PackageManagementSettings v MonoDevelopProperties.xml, stejně jako v GTK."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Uloženo jako vnořené vlastnosti pod XmlEditor.AddIn.Options, stejně jako v GTK."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Uloženo jako položka ChangeLogPolicy globální sady zásad, stejně jako v GTK."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Uloženo jako položka DotNetNamingPolicy globální sady zásad (Policies/UserDefault.mdpolicy.xml), stejně jako v GTK."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Uloženo jako položka StandardHeader globální sady zásad (Policies/UserDefault.mdpolicy.xml), stejně jako v GTK."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Uloženo jako položka TextStylePolicy globální sady zásad (stejné klíče jako v GTK). Strom výběru sady zásad pro jednotlivé MIME typy vyžaduje modul doplňků."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Uloženo jako položka VersionControlPolicy globální sady zásad, stejně jako v GTK."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "Uloženo v VersionControl.config (stejný soubor, který čte GTK; úložiště jsou zachována)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Uloženo se starým klíčem CompletionOptionsHideAdvancedMembers."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Uloženo se starými klíči MonoDevelop.Debugger.DebuggingService.* v MonoDevelopProperties.xml."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Uloženo se starým klíčem PerformanceDiagnosticsAddIn.OutputPath."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Uloženo se starými klíči MonoDevelop.AnalysisCore.AnalysisEnabled_V2 a Testing.EnableUnitTestEditorIntegration. „Celé řešení“ závisí na klíči možností Roslynu pro daný jazyk a zůstává zakázané, dokud není připojen odkaz na Roslyn."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Uloženo se starými klíči MonoDevelop.VersionControl.Git.* v MonoDevelopProperties.xml."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Uloženo se stejnými klíči Roslyn pro jednotlivé jazyky, které GTK počítá pomocí OptionKey.GetPropertyName()."
 
 msgid "System"
-msgstr ""
+msgstr "Systém"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "Systém následuje nastavení světlý/tmavý režim operačního systému. Starý dialog GTK vypisoval nainstalovaná témata GTK; nové rozhraní je mapuje na varianty Fluent."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Klávesa Tab znovu odsadí výběr"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Šířka tabulátoru"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tabulátory"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Formátování textových souborů"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "Ladicí program bude vstupovat do kódu a narazí na výjimky v závislostech, které nejsou považovány za součást vašeho projektu, například v balíčcích a referencích."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "Pravidla dokumentace jsou definována v XML. Úplné vysvětlení zobrazíte kliknutím na Nápovědu."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Tyto předvolby se projeví až při příštím spuštění MonoDevelopu."
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Tento panel možností je poskytován doplňkem a zatím není propojen s novým rozhraním."
 
 msgid "Total"
 msgstr ""
 
 msgid "Trademark"
-msgstr ""
+msgstr "Ochranná známka"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Považovat upozornění za chyby"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Použít odrážky pro každou položku"
 
 msgid "Use git for version control"
 msgstr "Použít git pro správu verzí"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Použít režim návrhů (nepotvrzovat při psaní)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "Použít výchozí kompilátor F#"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "Použít výchozí obor názvů jako kořen všech oborů názvů"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "Použít nejbližší soubor ChangeLog"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "Použít nové stromové zobrazení proměnných"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Jazyk uživatelského rozhraní"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Téma uživatelského rozhraní"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Uživatelská schémata XML"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "Uživatelské sady jsou ve složce LanguageBundles; vestavěné sady poskytuje IDE."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Zobrazit konflikty"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Styl Visual Studio (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Úroveň upozornění:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Upozornění"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Režim dělení slov"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Zalomovat řádky"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Slova, která lze změnit pořadí s úvodním „of the“ (např. „a list of the items“), a předponová slova, která změnu pořadí spouštějí."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Slova, která v generovaných shrnutích nikdy nedostávají předponu „the“ (např. „the index“ zůstane „the index“ jen tehdy, když „index“ není v tomto seznamu)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Zalomovat řádky po 60 znacích"
 
 msgid "_Scope:"
 msgstr ""
@@ -29438,7 +29438,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -29529,3 +29529,15 @@ msgstr "Vytvoří stránku zobrazení Razor."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Vytvoří stránku spuštění zobrazení Razor."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Upravuje přímo soubor globálního pravidelníku (stejný soubor, který upravuje karta Pravidla kódu v GTK). Řádky pravidel: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "Návrhář UI"
+
+
+msgid "Rules"
+msgstr "Pravidla"

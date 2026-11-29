@@ -147,17 +147,15 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1199
 msgid "'null' checking:"
-msgstr ""
+msgstr "Controle op 'null':"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1196
-#, fuzzy
 msgid "'this.' preferences:"
-msgstr "Referenties _updaten:"
+msgstr "Voorkeuren voor 'this.':"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1198
-#, fuzzy
 msgid "'var' preferences:"
-msgstr "Referenties _updaten:"
+msgstr "Voorkeuren voor 'var':"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1447
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:829
@@ -443,9 +441,8 @@ msgstr "Maakt een ASP.NET-webservice aan."
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:11
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1568
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1571
-#, fuzzy
 msgid ".NET Core"
-msgstr "Voeg resource toe"
+msgstr ".NET Core"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore/DotNetCoreDevCertsTool.cs:46
 #, fuzzy
@@ -535,9 +532,8 @@ msgid ".NET Runtime"
 msgstr "VB.NET-bestanden"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:25
-#, fuzzy
 msgid ".NET Runtimes"
-msgstr "VB.NET-bestanden"
+msgstr ".NET-runtimes"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:272
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:283
@@ -1662,7 +1658,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:750
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:826
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Scaffolding/Scaffolders/EmptyApiControllerScaffolder.cs:34
 #, fuzzy
@@ -1678,9 +1674,8 @@ msgid "API Controller with read / write actions"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:876
-#, fuzzy
 msgid "API Documentation"
-msgstr "Documentatie"
+msgstr "API-documentatie"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Templates.addin.xml:137
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:251
@@ -2117,9 +2112,8 @@ msgstr "Actieve layout"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:368
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:209
-#, fuzzy
 msgid "Active Runtime"
-msgstr "Actieve layout"
+msgstr "Actieve runtime"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:490
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/EnvironmentVariableCollectionEditor.cs:67
@@ -2294,9 +2288,8 @@ msgstr "Voeg bestanden toe..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:261
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:268
-#, fuzzy
 msgid "Add View..."
-msgstr "Bestanden toevoegen"
+msgstr "Weergave toevoegen..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:972
 #, fuzzy
@@ -2313,9 +2306,8 @@ msgid "Add _Platform Implementation..."
 msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/Gui/MonoDevelop.VersionControl.CommitMessageStylePanelWidget.cs:109
-#, fuzzy
 msgid "Add a blank line between messages"
-msgstr "_Lege regels tussen members"
+msgstr "Voeg een lege regel toe tussen berichten"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/KeyBindingsPanel.cs:177
 msgid "Add a new binding for this command"
@@ -2505,9 +2497,8 @@ msgid "Add the user defined header to the top of the file"
 msgstr "Gebruikers gedefinieerde koptekst invoegen bovenaan het bestand"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:179
-#, fuzzy
 msgid "Add to Ignore List"
-msgstr "Overgeslagen testen weergeven"
+msgstr "Toevoegen aan negeerlijst"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.ExtractInterface/ExtractInterfaceDialog.cs:155
 #, fuzzy
@@ -2709,9 +2700,8 @@ msgid "Advanced Settings"
 msgstr "Instellingen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:138
-#, fuzzy
 msgid "Advanced options"
-msgstr "Instellingen"
+msgstr "Geavanceerde opties"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:74
 msgid "Adventure style game"
@@ -2837,7 +2827,7 @@ msgstr "Sta '_onveilige' code toe"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:112
 msgid "Allow implicit property evaluation and method invocation"
-msgstr ""
+msgstr "Sta impliciete evaluatie van eigenschappen en aanroep van methoden toe"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:146
 msgid "Alpha updates (very often, very unstable)"
@@ -2859,18 +2849,16 @@ msgstr "Alternerende constructies"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:77
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:146
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:105
-#, fuzzy
 msgid "Always"
-msgstr "Altijd weergeven"
+msgstr "Altijd"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:49
 msgid "Always ask for conversion"
-msgstr ""
+msgstr "Altijd om conversie vragen"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:51
-#, fuzzy
 msgid "Always convert line endings"
-msgstr "Ga naar de volgende regel"
+msgstr "Regelafbrekingen altijd converteren"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/FileCopyMode.cs:38
 #, fuzzy
@@ -3073,7 +3061,7 @@ msgstr ""
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:146
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:211
 msgid "Any CPU"
-msgstr ""
+msgstr "Alle CPU's"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Policies.addin.xml:33
 #, fuzzy
@@ -3100,9 +3088,8 @@ msgid "App URL:"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:151
-#, fuzzy
 msgid "Appearance"
-msgstr "<b>Sjabloon</b>"
+msgstr "Uiterlijk"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:77
 #, fuzzy
@@ -3231,7 +3218,7 @@ msgstr "Standaard C-compiler:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:371
 msgid "Apply Policy..."
-msgstr ""
+msgstr "Beleid toepassen..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.StashManagerDialog.cs:55
 msgid "Apply and Remove"
@@ -3513,9 +3500,8 @@ msgstr "Argumenten:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:369
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:100
-#, fuzzy
 msgid "Arguments"
-msgstr "Argumenten:"
+msgstr "Argumenten"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/AssemblyRunConfigurationEditor.cs:114
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/ProcessRunConfigurationEditor.cs:77
@@ -3566,9 +3552,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/DisplayBinding.cs:47
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/AssemblyBrowserViewContent.cs:67
-#, fuzzy
 msgid "Assembly Browser"
-msgstr "Webbrowser"
+msgstr "Assemblybrowser"
 
 #: ../src/addins/VBNetBinding/templates/AssemblyInfo.xft.xml:9
 #: ../src/addins/CSharpBinding/templates/AssemblyInfo.xft.xml:9
@@ -3662,7 +3647,7 @@ msgstr "Een woordverwerker"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:80
 msgid "Attach to Process..."
-msgstr ""
+msgstr "Aan proces koppelen..."
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.AttachToProcessDialog.cs:44
 msgid "Attach to:"
@@ -3703,9 +3688,8 @@ msgstr "Auteur"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:11
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:42
-#, fuzzy
 msgid "Author Information"
-msgstr "Oplossing informatie"
+msgstr "Auteurinformatie"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitCommitDialogExtensionWidget.cs:88
 #, fuzzy
@@ -3728,9 +3712,8 @@ msgstr "Auteur"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:171
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:150
-#, fuzzy
 msgid "Authors"
-msgstr "Auteur"
+msgstr "Auteurs"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.cs:390
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/BlameWidget.AuthorSectionAccessible.cs:61
@@ -3778,29 +3761,24 @@ msgid "Automatically check for updates:"
 msgstr "Automatisch gevonden bestanden toevoegen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:87
-#, fuzzy
 msgid "Automatically format block on }"
-msgstr "Automatisch gevonden bestanden toevoegen"
+msgstr "Blok automatisch opmaken bij }"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:96
-#, fuzzy
 msgid "Automatically format on paste"
-msgstr "Automatisch gevonden bestanden toevoegen"
+msgstr "Automatisch opmaken bij plakken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:92
-#, fuzzy
 msgid "Automatically format on return"
-msgstr "Automatisch gevonden bestanden toevoegen"
+msgstr "Automatisch opmaken bij Enter"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:82
-#, fuzzy
 msgid "Automatically format statement on ;"
-msgstr "Automatisch gevonden bestanden toevoegen"
+msgstr "Instructie automatisch opmaken bij ;"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:77
-#, fuzzy
 msgid "Automatically format when typing"
-msgstr "Automatisch gevonden bestanden toevoegen"
+msgstr "Automatisch opmaken tijdens typen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItemTitleTab.cs:325
 #, fuzzy
@@ -3828,17 +3806,16 @@ msgstr "Automatisch gevonden bestanden toevoegen"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:2145
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:29
 msgid "Automatically stash/unstash changes when switching branches"
-msgstr ""
+msgstr "Wijzigingen automatisch stashen/unstashen bij het wisselen van branches"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:71
-#, fuzzy
 msgid "Automatically stash/unstash local changes"
-msgstr "Automatisch gevonden bestanden toevoegen"
+msgstr "Lokale wijzigingen automatisch stashen/unstashen"
 
 #: ../src/addins/MonoDevelop.GtkCore/Gui/MonoDevelop.GtkCore.Dialogs.GtkDesignerOptionsPanelWidget.cs:24
 msgid ""
 "Automatically switch to the \"GUI Builder\" layout when opening the designer"
-msgstr ""
+msgstr "Automatisch overschakelen naar de indeling \"GUI Builder\" bij het openen van de ontwerper"
 
 #: ../src/addins/MonoDevelop.Autotools/MonoDevelop.Autotools.addin.xml:35
 msgid "Autotools"
@@ -3919,9 +3896,8 @@ msgstr ""
 "Bijvoorbeeld, (\\w)\\1 vindt dubbele woordkarakters."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.BehaviorPanel.cs:246
-#, fuzzy
 msgid "Backspace removes indentation"
-msgstr "<b>Inspringen van labels</b>"
+msgstr "Backspace verwijdert inspringing"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/PackageSourceViewModelChecker.cs:175
 msgid "Bad request"
@@ -4503,7 +4479,7 @@ msgstr "Alle standen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:115
 msgid "Call string-conversion function on objects in variables windows"
-msgstr ""
+msgstr "Functie voor tekenreeksconversie aanroepen op objecten in de vensters Variabelen"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:42
 msgid "Camera tools, etc."
@@ -4594,9 +4570,8 @@ msgstr "Open een bestand in de huidige oplossing..."
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:192
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:133
 #: ../external/xwt/Xwt/Xwt/Command.cs:61
-#, fuzzy
 msgid "Cancel"
-msgstr "Bouwen geannuleerd"
+msgstr "Annuleren"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/DirtyFilesDialog.cs:123
 #, fuzzy
@@ -5687,9 +5662,8 @@ msgstr "Laden..."
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.PreviewVisualizers/PreviewVisualizerWindow.cs:63
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:479
 #: ../external/xwt/Xwt/Xwt/Command.cs:64
-#, fuzzy
 msgid "Close"
-msgstr "_Sluit bestand"
+msgstr "Sluiten"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:556
 #, fuzzy
@@ -5834,9 +5808,8 @@ msgid "Code"
 msgstr "Broncode"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:132
-#, fuzzy
 msgid "Code Actions"
-msgstr "Veelgebruikte acties"
+msgstr "Codeacties"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:74
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:75
@@ -5847,14 +5820,12 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:40
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:104
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/ItemOptionPanels.addin.xml:108
-#, fuzzy
 msgid "Code Formatting"
-msgstr "Formattering"
+msgstr "Codeopmaak"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:133
-#, fuzzy
 msgid "Code Generation"
-msgstr "Broncode-generatie"
+msgstr "Codegeneratie"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:19
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:51
@@ -5864,24 +5835,20 @@ msgid "Code Navigation"
 msgstr "Navigeer"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:134
-#, fuzzy
 msgid "Code Rules"
-msgstr "Reset opties"
+msgstr "Coderegels"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:32
-#, fuzzy
 msgid "Code Snippets"
-msgstr "Reset opties"
+msgstr "Codefragmenten"
 
 #: ../src/addins/CSharpBinding/CSharpBinding.addin.xml:338
-#, fuzzy
 msgid "Code Style"
-msgstr "Text Stijl"
+msgstr "Codestijl"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1201
-#, fuzzy
 msgid "Code block preferences:"
-msgstr "Geselecteerde referentie:"
+msgstr "Voorkeuren voor codeblokken:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/ProjectOperations.cs:2622
 msgid "Code completion database generation"
@@ -5915,9 +5882,8 @@ msgid "Collection to iterate through"
 msgstr "Collectie om te itereren"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:153
-#, fuzzy
 msgid "Color Theme"
-msgstr "<b>Elementen</b>"
+msgstr "Kleurthema"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:204
 msgid "Color themes (Visual Studio, Xamarin Studio, TextMate) "
@@ -6132,9 +6098,8 @@ msgid "Compiling resource {0} with {1}"
 msgstr "Bezig met compileren van resource {0} met {1}"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1047
-#, fuzzy
 msgid "Complete Word"
-msgstr "Geneste naamruimtes"
+msgstr "Woord aanvullen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1182
 #, fuzzy
@@ -6423,9 +6388,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:93
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:190
-#, fuzzy
 msgid "Continue"
-msgstr "Containers"
+msgstr "Doorgaan"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/IdeStartup.cs:657
 #, fuzzy
@@ -6457,14 +6421,12 @@ msgid "Controller name:"
 msgstr "Ga naar _regel..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:256
-#, fuzzy
 msgid "Controller..."
-msgstr "Ga naar _regel..."
+msgstr "Controller..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:360
-#, fuzzy
 msgid "Convert Solution Format..."
-msgstr "Kies aub een project of oplossing."
+msgstr "Oplossingsformaat converteren..."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor/SourceEditorWidget.cs:905
 #, fuzzy
@@ -6505,7 +6467,7 @@ msgstr "Ga naar de volgende regel"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ObjectValue/Mac/MacObjectValueTreeView.cs:978
 #: ../external/xwt/Xwt/Xwt/Command.cs:69
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:138
-#, fuzzy
+
 msgid "Copy"
 msgstr "_Kopiëren"
 
@@ -6561,12 +6523,11 @@ msgid "Copying files..."
 msgstr "Bezig met bestanden kopiëren..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/AboutMonoDevelopTabPage.cs:113
-#, fuzzy
 msgid "Copyright"
-msgstr "_Kopiëren"
+msgstr "Auteursrecht"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:249
-#, fuzzy
+
 msgid "Copyright:"
 msgstr "_Kopiëren"
 
@@ -7594,9 +7555,8 @@ msgid "Current Profile:"
 msgstr "Huidige bestand"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring/AnalyzeCurrentProjectHandler.cs:56
-#, fuzzy
 msgid "Current Project"
-msgstr "Wis recente projecten"
+msgstr "Huidig project"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:410
 #, fuzzy
@@ -7760,7 +7720,7 @@ msgstr "Een nieuwe klasse aanmaken"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:686
 #: ../external/xwt/Xwt/Xwt/Command.cs:70
-#, fuzzy
+
 msgid "Cut"
 msgstr "K_nippen"
 
@@ -7807,7 +7767,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/IDEStyleOptionsPanel.cs:204
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:150
 msgid "Dark"
-msgstr ""
+msgstr "Donker"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:95
 msgid "Data visualization software"
@@ -7844,9 +7804,8 @@ msgid "Debug"
 msgstr "Debug"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:66
-#, fuzzy
 msgid "Debug All Tests"
-msgstr "Debug"
+msgstr "Alle tests debuggen"
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.DebugApplicationDialog.cs:36
 #, fuzzy
@@ -7879,9 +7838,8 @@ msgstr "Leeg resourcebestand."
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:63
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:477
-#, fuzzy
 msgid "Debug Test"
-msgstr "Debug"
+msgstr "Test debuggen"
 
 #: ../src/addins/MonoDevelop.UnitTesting/Gui/TestPad.cs:471
 #, fuzzy
@@ -7889,9 +7847,8 @@ msgid "Debug Test ({0})"
 msgstr "Toon volgende ({0})"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:83
-#, fuzzy
 msgid "Debug Test at Caret"
-msgstr "Debug"
+msgstr "Test op cursor debuggen"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:128
 #, fuzzy
@@ -7920,9 +7877,8 @@ msgstr "Wis recente projecten"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:235
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:245
-#, fuzzy
 msgid "Debug information:"
-msgstr "Debuginformatie opnemen"
+msgstr "Debuginformatie:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:61
 #, fuzzy
@@ -7932,9 +7888,8 @@ msgstr "Expressie"
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:928
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:271
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:281
-#, fuzzy
 msgid "Debugger"
-msgstr "Debug"
+msgstr "Debugger"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:930
 #, fuzzy
@@ -8371,9 +8326,8 @@ msgstr "Toepassing voor bureaupublicaties en kleurenbeheer"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebugCommands.cs:230
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:83
-#, fuzzy
 msgid "Detach"
-msgstr "Zoek"
+msgstr "Loskoppelen"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:104
 #, fuzzy
@@ -8418,7 +8372,7 @@ msgstr "Internetpagina's voor ontwikkeling"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:105
 msgid "Diagnostic"
-msgstr ""
+msgstr "Diagnostisch"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:146
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.BuildOutputView/BuildOutputWidget.cs:150
@@ -8567,9 +8521,8 @@ msgid "Disable Version Control for this solution"
 msgstr "Maakt een lege C-oplossing aan."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Dialogs/VersionControlGeneralOptionsPanel.cs:43
-#, fuzzy
 msgid "Disable Version Control globally"
-msgstr "Versiebeheer"
+msgstr "Versiebeheer globaal uitschakelen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/ViewCommandHandlers.cs:527
 #, fuzzy
@@ -8652,7 +8605,7 @@ msgstr "Niet kopiëren"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1208
 msgid "Do not prefer 'this.'"
-msgstr ""
+msgstr "'this.' niet gebruiken"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CompilerOptionsPanelWidget.cs:204
 msgid "Do not reference mscorlib.dll"
@@ -8818,9 +8771,8 @@ msgstr "Documenten"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:829
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:202
-#, fuzzy
 msgid "Document List"
-msgstr "Documenten"
+msgstr "Documentlijst"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:153
 #, fuzzy
@@ -8912,22 +8864,20 @@ msgid "Downloads"
 msgstr "<b>Lettertype</b>"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:905
-#, fuzzy
 msgid "Dump Accessibility Tree"
-msgstr "Bereikbaarheid"
+msgstr "Toegankelijkheidsboom dumpen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:908
-#, fuzzy
 msgid "Dump Accessibility Tree (10s)"
-msgstr "Bereikbaarheid"
+msgstr "Toegankelijkheidsboom dumpen (10s)"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:902
 msgid "Dump UI Tree"
-msgstr ""
+msgstr "UI-boom dumpen"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:15
 msgid "Dump live widgets"
-msgstr ""
+msgstr "Actieve widgets dumpen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:201
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:192
@@ -9015,9 +8965,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:733
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ToolsCommands.cs:102
-#, fuzzy
 msgid "Edit Custom Tools..."
-msgstr "Ander beleid"
+msgstr "Aangepaste hulpmiddelen bewerken..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:356
 #, fuzzy
@@ -9119,7 +9068,7 @@ msgstr "Regex elementen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1234
 msgid "Elsewhere"
-msgstr ""
+msgstr "Elders"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:28
 msgid "Email application"
@@ -9343,9 +9292,8 @@ msgid "Enable automated test support"
 msgstr "Ondersteuning voor gettext inschakelen"
 
 #: ../src/addins/MonoDevelop.DocFood/gtk-gui/MonoDevelop.DocFood.Options.OptionsPanelWidget.cs:33
-#, fuzzy
 msgid "Enable automatic documentation"
-msgstr "Genereer _Xml-documentatie"
+msgstr "Automatische documentatie inschakelen"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.GeneralOptionsPanel.cs:172
 msgid "Enable code _folding"
@@ -9375,9 +9323,8 @@ msgstr "Meer gedetailleerde InvalidCastException meldingen inschakelen."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:155
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:156
-#, fuzzy
 msgid "Enable or Disable All Breakpoints"
-msgstr "Wis alle breakpoints"
+msgstr "Alle breakpoints in- of uitschakelen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:149
 #, fuzzy
@@ -9398,22 +9345,19 @@ msgstr "Synchronisatie van referenties inschakelen"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:66
 msgid "Enable source analysis of open files"
-msgstr ""
+msgstr "Broncode-analyse van open bestanden inschakelen"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:68
-#, fuzzy
 msgid "Enable source analysis of whole solution"
-msgstr "S_luit oplossing"
+msgstr "Bronanalyse van de hele oplossing inschakelen"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/AnalysisOptionsPanel.cs:70
-#, fuzzy
 msgid "Enable text editor unit test integration"
-msgstr "Genereer _Xml-documentatie"
+msgstr "Integratie van eenheidstests in de teksteditor inschakelen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:148
-#, fuzzy
 msgid "Enable/Disable Breakpoint"
-msgstr "Wis alle breakpoints"
+msgstr "Breakpoint in-/uitschakelen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:169
 #, fuzzy
@@ -9479,7 +9423,7 @@ msgstr "Fabricagesoftware, bv. CAD-programma's"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:22
 msgid "Enhance Sample output file"
-msgstr ""
+msgstr "Uitvoerbestand van voorbeeld verrijken"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ViewCommands.cs:236
 #, fuzzy
@@ -9967,9 +9911,8 @@ msgstr "Gelijk aan {n} (lazy {n})."
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:105
 #: ../external/xwt/Xwt/Xwt/MessageDialog.cs:61
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.ErrorDialog.cs:23
-#, fuzzy
 msgid "Error"
-msgstr "{0} fout"
+msgstr "Fout"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/InformationPopoverWidget.cs:127
 #, fuzzy
@@ -10035,9 +9978,8 @@ msgid "Error opening file."
 msgstr "Fout bij lezen van bestand {0} : "
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:60
-#, fuzzy
 msgid "Error or Warning"
-msgstr "Waarschuwingen weergeven"
+msgstr "Fout of waarschuwing"
 
 #: ../src/addins/Xml/Editor/XmlTextEditorExtension.cs:767
 #, fuzzy
@@ -10181,9 +10123,8 @@ msgid "Errors"
 msgstr "{0} fout"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:22
-#, fuzzy
 msgid "Errors and Warnings"
-msgstr "_Negeer waarschuwingen:"
+msgstr "Fouten en waarschuwingen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CustomTools/CustomToolService.cs:212
 #, fuzzy
@@ -10523,9 +10464,8 @@ msgid "Export Policies"
 msgstr "Exporteer Project"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:374
-#, fuzzy
 msgid "Export Policy..."
-msgstr "Exporteer..."
+msgstr "Beleid exporteren..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.ExportSolutionDialog.cs:32
 #, fuzzy
@@ -10543,9 +10483,8 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.Debugger/Gui/MonoDevelop.Debugger.ExpressionEvaluatorDialog.cs:20
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:168
-#, fuzzy
 msgid "Expression Evaluator"
-msgstr "Expressie"
+msgstr "Expressie-evaluator"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ImmediatePad.cs:108
 #, fuzzy
@@ -10553,9 +10492,8 @@ msgid "Expression not supported."
 msgstr "Expressie"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1202
-#, fuzzy
 msgid "Expression preferences:"
-msgstr "Referenties _updaten:"
+msgstr "Voorkeuren voor expressies:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:659
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:755
@@ -10674,9 +10612,8 @@ msgstr "Unix-integratie"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:223
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:257
-#, fuzzy
 msgid "F# Interactive"
-msgstr "Methode hernoemen"
+msgstr "F# Interactive"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:121
 #, fuzzy
@@ -10684,9 +10621,8 @@ msgid "F# Script File"
 msgstr "Kies bestand"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:50
-#, fuzzy
 msgid "F# Settings"
-msgstr "Instellingen"
+msgstr "F#-instellingen"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:125
 #, fuzzy
@@ -10825,7 +10761,7 @@ msgstr "Spel met vallende blokken"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:48
 msgid "Feedback"
-msgstr ""
+msgstr "Feedback"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitConfigurationDialog.cs:307
 msgid "Fetch"
@@ -10867,9 +10803,8 @@ msgid "Field name"
 msgstr "Veldnaam:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1200
-#, fuzzy
 msgid "Field preferences:"
-msgstr "Geselecteerde referentie:"
+msgstr "Voorkeuren voor velden:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:57
 #, fuzzy
@@ -11250,9 +11185,8 @@ msgid "Find Method Overloads"
 msgstr "_Zoek verwijzingen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:953
-#, fuzzy
 msgid "Find Next Like Selection"
-msgstr "Zoek volgende selectie"
+msgstr "Volgende zoals selectie zoeken"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:958
 #, fuzzy
@@ -11422,31 +11356,27 @@ msgstr "_Commentaar:"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:13
 msgid "Fonts"
-msgstr ""
+msgstr "Lettertypen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:83
-#, fuzzy
 msgid "For Errors"
-msgstr "Fouten weergeven"
+msgstr "Bij fouten"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:84
 msgid "For Errors and Warnings"
 msgstr "Voor Fouten en Waarschuwingen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1232
-#, fuzzy
 msgid "For built-in types"
-msgstr "Print_voorbeeld"
+msgstr "Voor ingebouwde typen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1228
-#, fuzzy
 msgid "For locals, parameters and members"
-msgstr "Zoekopdracht afgerond. "
+msgstr "Voor lokale variabelen, parameters en leden"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1229
-#, fuzzy
 msgid "For member access expressions"
-msgstr "Expressie"
+msgstr "Voor expressies voor ledentoegang"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/RestoreAndUninstallNuGetPackageAction.cs:135
 msgid "Forcing a NuGet package to be removed may break the build."
@@ -11770,9 +11700,8 @@ msgstr "Algemeen"
 
 #: ../src/addins/VBNetBinding/VBNetBinding.addin.xml:33
 #: ../src/addins/AspNet/Execution/XspOptionsPanelWidget.cs:100
-#, fuzzy
 msgid "General Options"
-msgstr "<b>Algemene opties</b>"
+msgstr "Algemene opties"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MonoDevelop.Ide.addin.xml:378
 #, fuzzy
@@ -11815,9 +11744,8 @@ msgid "Generate Type"
 msgstr "Property hernoemen"
 
 #: ../src/addins/VBNetBinding/Gui/MonoDevelop.VBNetBinding.ConfigurationOptionsPanelWidget.cs:355
-#, fuzzy
 msgid "Generate XML documentation:"
-msgstr "Genereer _Xml-documentatie"
+msgstr "XML-documentatie genereren:"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:170
 #, fuzzy
@@ -12061,9 +11989,8 @@ msgid "Getting restore information for solution {0}"
 msgstr "Kies een doelconfiguratie voor ieder oplossingonderdeel:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:83
-#, fuzzy
 msgid "Git"
-msgstr "Gtk"
+msgstr "Git"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.CredentialsDialog.cs:22
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/XwtCredentialsDialog.cs:49
@@ -12164,9 +12091,8 @@ msgid "Go to Breakpoint"
 msgstr "Schakel breakpoint aan of uit"
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:273
-#, fuzzy
 msgid "Go to Controller"
-msgstr "Ga naar _regel..."
+msgstr "Naar controller gaan"
 
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:72
 msgid "Go to Download Page"
@@ -12208,9 +12134,8 @@ msgid "Go to Type..."
 msgstr "Ga naar type..."
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:264
-#, fuzzy
 msgid "Go to View"
-msgstr "Weergeven"
+msgstr "Naar weergave gaan"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Refactoring/GotoBaseDeclarationHandler.cs:50
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/RefactoringOperationsHandler.fs:505
@@ -12293,9 +12218,8 @@ msgid "Go to end of line"
 msgstr "Ga naar het eind van de regel"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:71
-#, fuzzy
 msgid "Go to failure"
-msgstr "Ga naar regel"
+msgstr "Naar fout gaan"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1018
 #, fuzzy
@@ -12526,9 +12450,8 @@ msgstr "Tekstbewerker"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/CommandSearchCategory.cs:41
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:189
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:112
-#, fuzzy
 msgid "Hidden"
-msgstr "Verberg"
+msgstr "Verborgen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:575
 msgid "Hide"
@@ -12546,9 +12469,8 @@ msgid "Hide Categories"
 msgstr "NUnit-categoriën"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1229
-#, fuzzy
 msgid "Hide Current Message"
-msgstr "Huidige pagina opnieuw laden"
+msgstr "Huidig bericht verbergen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:83
 #, fuzzy
@@ -12572,11 +12494,11 @@ msgstr "Hoog"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:151
 msgid "High Contrast Dark"
-msgstr ""
+msgstr "Hoog contrast donker"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:152
 msgid "High Contrast Light"
-msgstr ""
+msgstr "Hoog contrast licht"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.MarkerPanel.cs:102
 #, fuzzy
@@ -13225,25 +13147,24 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:17
-#, fuzzy
 msgid "Induce Hang"
-msgstr "Aantal woor_den..."
+msgstr "Hang veroorzaken"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:11
 msgid "Induce Managed Crash"
-msgstr ""
+msgstr "Beheerde crash veroorzaken"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:14
 msgid "Induce Native Crash"
-msgstr ""
+msgstr "Natieve crash veroorzaken"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/ReliabilityDiagnostics.addin.xml:8
 msgid "Induce UI Thread Crash"
-msgstr ""
+msgstr "Crash van UI-thread veroorzaken"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.AnalysisCore/Gui/ResultTooltipProvider.cs:97
 msgid "Info"
-msgstr ""
+msgstr "Info"
 
 #: ../external/xwt/Xwt/Xwt/MessageDialog.cs:136
 #, fuzzy
@@ -13396,7 +13317,7 @@ msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:73
 msgid "Insert carets at all matching"
-msgstr ""
+msgstr "Cursors bij alle overeenkomsten invoegen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1176
 msgid "Insert line break after the caret"
@@ -13408,9 +13329,8 @@ msgid "Insert new line"
 msgstr "Voor toevoegen"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:69
-#, fuzzy
 msgid "Insert next matching caret"
-msgstr "_Bijbehorende haakje oplichten"
+msgstr "Volgende overeenkomende cursor invoegen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:483
 #, fuzzy
@@ -13602,7 +13522,7 @@ msgstr "<b>Inspringen</b>"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:737
 msgid "Instrumentation Monitor"
-msgstr ""
+msgstr "Instrumentatiemonitor"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/Ide.cs:606
 msgid "Instrumentation service enabled"
@@ -13615,7 +13535,7 @@ msgstr "Wijzigingsgeschiedenis integreren met versiebeheer"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:148
 msgid "IntelliSense"
-msgstr ""
+msgstr "IntelliSense"
 
 #: ../external/nrefactory/ICSharpCode.NRefactory/Analysis/AbiComparer.cs:133
 msgid "Interafce {0} has changed."
@@ -14034,9 +13954,8 @@ msgstr "Taal '{0}' succesvol toegevoegd."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:33
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Editor.TextMate/TextMateBundleOptionsPanelWidget.cs:72
-#, fuzzy
 msgid "Language Bundles"
-msgstr "Taal instellingen"
+msgstr "Taalpakketten"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Editor.TextMate.TextMateBundleOptionsPanelWidget.cs:41
 msgid ""
@@ -14140,9 +14059,8 @@ msgid "Leave empty if is set in a Razor _viewstart file"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:50
-#, fuzzy
 msgid "Leave line endings as is"
-msgstr "Beschikbare coderingen:"
+msgstr "Regelafbrekingen ongewijzigd laten"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:592
 msgid "Leave statements and member declarations on the same line"
@@ -14204,7 +14122,7 @@ msgstr ""
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/HighlightingPanel.cs:149
 #: ../external/xwt/Xwt/Xwt/ColorSelector.cs:172
 msgid "Light"
-msgstr ""
+msgstr "Licht"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:664
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/CommentTasksView.cs:119
@@ -14410,9 +14328,8 @@ msgid "Location:"
 msgstr "Locatie:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:163
-#, fuzzy
 msgid "Lock"
-msgstr "Dock"
+msgstr "Vergrendelen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:199
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion/MonoDevelop.VersionControl.Subversion/SubversionRepository.cs:143
@@ -14432,7 +14349,6 @@ msgstr "Laden..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/LogView.cs:44
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/VersionControlDocumentController.cs:151
-#, fuzzy
 msgid "Log"
 msgstr "Logboek"
 
@@ -14713,7 +14629,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:24
 msgid "Manage Branches and Remotes"
-msgstr ""
+msgstr "Branches en remotes beheren"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.UI.cs:85
 #, fuzzy
@@ -14756,9 +14672,8 @@ msgid "Manage packages for the solution"
 msgstr "Bewaar deze pakketconfiguratie in de oplossing"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:41
-#, fuzzy
 msgid "Manage stashes"
-msgstr "Wijzigingslogboek add-in"
+msgstr "Stashes beheren"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/NoSourceView.cs:71
 msgid "Manage the locations used to find source files in the {0}"
@@ -14774,9 +14689,8 @@ msgid "Manifest File"
 msgstr "Doelnaam"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:911
-#, fuzzy
 msgid "Mark Log"
-msgstr "Berichtenlogboek"
+msgstr "Log markeren"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:48
 #, fuzzy
@@ -15026,7 +14940,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:27
 msgid "Merge Branch..."
-msgstr ""
+msgstr "Branch samenvoegen..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.ConflictResolutionDialog.cs:19
 #, fuzzy
@@ -15139,7 +15053,7 @@ msgstr "Mime-types"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:102
 msgid "Minimal"
-msgstr ""
+msgstr "Minimaal"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.Docking/DockItem.cs:582
 msgid "Minimize"
@@ -15312,9 +15226,8 @@ msgid "MonoDevelop Log Directory"
 msgstr "Map bij opstarten van MonoDevelop"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:49
-#, fuzzy
 msgid "MonoDevelop Maintenance"
-msgstr "MonoDevelop pakket"
+msgstr "MonoDevelop-onderhoud"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/CustomStringTagProvider.cs:54
 msgid "MonoDevelop Startup Directory"
@@ -15399,9 +15312,8 @@ msgid "Move cursor to previous error or search match"
 msgstr "Verplaats cursor naar de vorige fout of zoekresultaat"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:81
-#, fuzzy
 msgid "Move last caret down"
-msgstr "Laatste actie ongedaan maken"
+msgstr "Laatste cursor naar beneden verplaatsen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1114
 msgid "Move the line or highlighted selection down"
@@ -15726,9 +15638,8 @@ msgid "Navigate"
 msgstr "Navigeer _vooruit"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:999
-#, fuzzy
 msgid "Navigate To..."
-msgstr "Navigeer"
+msgstr "Navigeren naar..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:632
 msgid "Navigate _Back"
@@ -15788,9 +15699,8 @@ msgstr "Netwerktoepassingen zoals een webbrowser"
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:58
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:144
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:106
-#, fuzzy
 msgid "Never"
-msgstr "Herstel"
+msgstr "Nooit"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:197
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:188
@@ -15821,9 +15731,8 @@ msgid "New BSD License"
 msgstr "De nieuwe BSD licentie"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:119
-#, fuzzy
 msgid "New Breakpoint…"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Nieuw breakpoint…"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/RunConfigurationsPanel.cs:251
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/SolutionRunConfigurationsPanel.cs:236
@@ -15836,9 +15745,8 @@ msgid "New Dialog..."
 msgstr "Nieuwe dialoog..."
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:127
-#, fuzzy
 msgid "New Exception Catchpoint"
-msgstr "Opties"
+msgstr "Nieuw uitzondering-catchpoint"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.NewFileDialog.cs:57
 #, fuzzy
@@ -15859,9 +15767,8 @@ msgid "New Format:"
 msgstr "Bestandsformaat:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:123
-#, fuzzy
 msgid "New Function Breakpoint"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Nieuw functiebreakpoint"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/GroupPicker.cs:128
 msgid "New Group"
@@ -15905,14 +15812,12 @@ msgid "New Project..."
 msgstr "Nieuw project"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:893
-#, fuzzy
 msgid "New Scaffolding..."
-msgstr "Nieuwe regio..."
+msgstr "Nieuwe scaffolding..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:69
-#, fuzzy
 msgid "New Solution..."
-msgstr "Ni_euwe oplossing..."
+msgstr "Nieuwe oplossing..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Tasks/UserTasksView.cs:126
 msgid "New Task"
@@ -16041,9 +15946,8 @@ msgstr "Links naar nieuws"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:84
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:163
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Wizard/WizardDialog.cs:335
-#, fuzzy
 msgid "Next"
-msgstr "_Volgende tip"
+msgstr "Volgende"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:80
 #, fuzzy
@@ -16051,13 +15955,12 @@ msgid "Next Change"
 msgstr "_Volgend venster"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:63
-#, fuzzy
 msgid "Next Error"
-msgstr "Tekstbewerker"
+msgstr "Volgende fout"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:53
 msgid "Next Issue in File"
-msgstr ""
+msgstr "Volgende probleem in bestand"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageTipOfTheDaySection.cs:74
 #, fuzzy
@@ -16074,9 +15977,8 @@ msgstr "Documenten"
 #: ../src/addins/MacPlatform/MacPlatform.cs:405
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:105
 #: ../external/xwt/Xwt/Xwt/Command.cs:63
-#, fuzzy
 msgid "No"
-msgstr "Geen"
+msgstr "Nee"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Templates/CodeTranslationFileDescriptionTemplate.cs:164
 msgid "No CodeDomProvider was found for the language '{0}'."
@@ -16484,14 +16386,12 @@ msgid "Omit XML declaration"
 msgstr "_Ga naar declaratie"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:78
-#, fuzzy
 msgid "On Errors"
-msgstr "Fouten weergeven"
+msgstr "Bij fouten"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/BuildMessagePanel.cs:79
-#, fuzzy
 msgid "On Errors or Warnings"
-msgstr "geen waarschuwingen"
+msgstr "Bij fouten of waarschuwingen"
 
 #: ../src/addins/ChangeLogAddIn/Gui/MonoDevelop.ChangeLogAddIn.ProjectOptionPanelWidget.cs:106
 msgid "One ChangeLog in each directory"
@@ -16502,9 +16402,8 @@ msgid "One ChangeLog in the project root directory"
 msgstr "Een enkel wijzigingslogboek in de hoofdmap van het project"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:685
-#, fuzzy
 msgid "One Column"
-msgstr "Kolommen"
+msgstr "Eén kolom"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:686
 msgid "One Editor Column"
@@ -16575,9 +16474,8 @@ msgid "Open Glade File"
 msgstr "Bestand _opnieuw inladen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:888
-#, fuzzy
 msgid "Open Log Directory"
-msgstr "Doelmap:"
+msgstr "Logmap openen"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/PackageSourcesLoadErrorWidget.UI.cs:76
 #, fuzzy
@@ -16595,13 +16493,12 @@ msgid "Open Resource Folder"
 msgstr "_Open map"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:45
-#, fuzzy
 msgid "Open Service Details"
-msgstr "Details"
+msgstr "Servicedetails openen"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:42
 msgid "Open Service Gallery"
-msgstr ""
+msgstr "Servicegalerij openen"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/Gui/MonoDevelop.SourceEditor.OptionPanels.HighlightingPanel.cs:106
 #, fuzzy
@@ -16675,9 +16572,8 @@ msgid "Open {0}"
 msgstr "Bezig met openen van {0}"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageRecentProjectsList.cs:98
-#, fuzzy
 msgid "Open..."
-msgstr "O_pen..."
+msgstr "Openen..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Documents/DocumentManager.cs:296
 msgid "Opening {0}"
@@ -16884,9 +16780,8 @@ msgid "Output directory variable:"
 msgstr "Uitvoer-mapvariabele:"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/GlobalOptionsDialog.cs:26
-#, fuzzy
 msgid "Output directory:"
-msgstr "Uitvoer-mapvariabele:"
+msgstr "Uitvoermap:"
 
 #: ../src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft/CustomSoftDebuggerEngine.cs:225
 #, fuzzy
@@ -16976,9 +16871,8 @@ msgid "P_roject version:"
 msgstr "Projectversie:"
 
 #: ../src/addins/MonoDevelop.DotNetCore/Properties/MonoDevelop.DotNetCore.addin.xml:1607
-#, fuzzy
 msgid "Pack"
-msgstr "Pakket"
+msgstr "Pakket maken"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/SelectReferenceDialog.cs:300
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/PackageReferencePanel.cs:97
@@ -17256,7 +17150,7 @@ msgstr "Wachtwoord:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components/GtkUtil.cs:694
 #: ../external/xwt/Xwt/Xwt/Command.cs:71
-#, fuzzy
+
 msgid "Paste"
 msgstr "_Plakken"
 
@@ -17334,7 +17228,7 @@ msgstr "Plakken van het plakbord"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:47
 msgid "Performance Diagnostics"
-msgstr ""
+msgstr "Prestatiediagnostiek"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/Project.cs:2037
 msgid "Performing main compilation…"
@@ -17459,9 +17353,8 @@ msgstr "Meervoudvormen:"
 
 #: ../src/addins/CSharpBinding/Gui/MonoDevelop.CSharp.Project.CodeGenerationPanelWidget.cs:224
 #: ../external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.FSharpCompilerOptionsWidget.cs:256
-#, fuzzy
 msgid "Platform target:"
-msgstr "Meervoudvormen:"
+msgstr "Doelplatform:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/MultiConfigItemOptionsPanel.cs:118
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/NewConfigurationDialog.cs:108
@@ -17573,9 +17466,8 @@ msgid "Policies to set or replace:"
 msgstr ""
 
 #: ../src/addins/MacPlatform/MacPlatform.cs:570
-#, fuzzy
 msgid "Policies..."
-msgstr "Standaard C-compiler:"
+msgstr "Beleid..."
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects.OptionPanels/CodeFormattingPanel.cs:302
 msgid "Policy"
@@ -17598,7 +17490,7 @@ msgstr ""
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:37
 msgid "Pop stash"
-msgstr ""
+msgstr "Stash poppen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:509
 msgid "Popping stash"
@@ -17669,7 +17561,7 @@ msgstr "Vorige weergeven ({0})"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1266
 msgid "Prefer 'is null' for reference equality checks"
-msgstr ""
+msgstr "'is null' gebruiken voor referentiegelijkheid"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1207
 #, fuzzy
@@ -17677,49 +17569,40 @@ msgid "Prefer 'this.'"
 msgstr "Verwijderen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1219
-#, fuzzy
 msgid "Prefer 'var'"
-msgstr "Pad"
+msgstr "'var' gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1286
-#, fuzzy
 msgid "Prefer Braces"
-msgstr "Voorkeuren"
+msgstr "Accolades gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1238
-#, fuzzy
 msgid "Prefer auto properties"
-msgstr "Eigenschappen voor bouwen"
+msgstr "Automatische eigenschappen gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1264
-#, fuzzy
 msgid "Prefer coalesce expression"
-msgstr "Expressie"
+msgstr "Coalesce-expressie gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1244
-#, fuzzy
 msgid "Prefer collection initializer"
-msgstr "Van MonoDevelop"
+msgstr "Collectie-initializer gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1263
-#, fuzzy
 msgid "Prefer conditional delegate call"
-msgstr "Van MonoDevelop"
+msgstr "Voorwaardelijke delegaten aanroepen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1259
-#, fuzzy
 msgid "Prefer deconstructed variable declaration"
-msgstr "_Ga naar declaratie"
+msgstr "Gedeconstrueerde variabeldeclaratie gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1249
-#, fuzzy
 msgid "Prefer explicit tuple name"
-msgstr "(subexpressie)"
+msgstr "Expliciete tuple-naam gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1220
-#, fuzzy
 msgid "Prefer explicit type"
-msgstr "(subexpressie)"
+msgstr "Expliciet type gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1214
 #, fuzzy
@@ -17727,58 +17610,52 @@ msgid "Prefer framework type"
 msgstr "Doelnaam"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1252
-#, fuzzy
 msgid "Prefer inferred anonymous type member names"
-msgstr "Ga naar de volgende regel"
+msgstr "Afgeleide namen van anonieme typeleden gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1251
 msgid "Prefer inferred tuple element names"
-msgstr ""
+msgstr "Afgeleide tuple-elementnamen gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1258
-#, fuzzy
 msgid "Prefer inlined variable declaration"
-msgstr "_Ga naar declaratie"
+msgstr "Inline variabeldeclaratie gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1253
 msgid "Prefer local function over anonymous function"
-msgstr ""
+msgstr "Lokale functie boven anonieme functie verkiezen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1265
 msgid "Prefer null propagation"
-msgstr ""
+msgstr "Null-propagatie gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1243
-#, fuzzy
 msgid "Prefer object initializer"
-msgstr "Van MonoDevelop"
+msgstr "Object-initializer gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1246
 msgid "Prefer pattern matching over 'as' with 'null' check"
-msgstr ""
+msgstr "Patroonvergelijking gebruiken in plaats van 'as' met 'null'-controle"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1245
 msgid "Prefer pattern matching over 'is' with 'cast' check"
-msgstr ""
+msgstr "Patroonvergelijking gebruiken in plaats van 'is' met cast-controle"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1213
-#, fuzzy
 msgid "Prefer predefined type"
-msgstr "Referentie: "
+msgstr "Vooraf gedefinieerd type gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1269
-#, fuzzy
 msgid "Prefer readonly"
-msgstr "Afgerond"
+msgstr "Readonly gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1250
 msgid "Prefer simple 'default' expression"
-msgstr ""
+msgstr "Eenvoudige 'default'-expressie gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1262
-#, fuzzy
 msgid "Prefer throw-expression"
-msgstr "ASP.NET opties"
+msgstr "Throw-expressie gebruiken"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui/Workbench.cs:680
 msgid "Preferences"
@@ -17876,9 +17753,8 @@ msgid "Preview:"
 msgstr "Prefix:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/GtkNewProjectDialogBackend.UI.cs:307
-#, fuzzy
 msgid "Previous"
-msgstr "Vorige weergeven ({0})"
+msgstr "Vorige"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:79
 #, fuzzy
@@ -17886,13 +17762,12 @@ msgid "Previous Change"
 msgstr "Veranderingen weergeven"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:68
-#, fuzzy
 msgid "Previous Error"
-msgstr "Vorige markering"
+msgstr "Vorige fout"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:58
 msgid "Previous Issue in File"
-msgstr ""
+msgstr "Vorig probleem in bestand"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.DockNotebook/TabStrip.cs:184
 #, fuzzy
@@ -17976,9 +17851,8 @@ msgid "Process T4 Templates"
 msgstr "Sjabloon"
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:41
-#, fuzzy
 msgid "Process T4 Templates..."
-msgstr "Sjabloon"
+msgstr "T4-sjablonen verwerken..."
 
 #: ../src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.addin.xml:42
 #, fuzzy
@@ -17993,7 +17867,7 @@ msgstr "Programma bestanden"
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:9
 msgid "Profile for 5 seconds"
-msgstr ""
+msgstr "Profileren gedurende 5 seconden"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core/BrandingService.cs:119
 #, fuzzy
@@ -18369,9 +18243,8 @@ msgstr "Publiceren..."
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:235
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Dialogs/PublishToFolderDialog.cs:132
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:890
-#, fuzzy
 msgid "Publish"
-msgstr "Publiceren..."
+msgstr "Publiceren"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/PublishCommand.cs:131
 #, fuzzy
@@ -18385,9 +18258,8 @@ msgid "Publish to Folder"
 msgstr "Voeg aan oplossing toe"
 
 #: ../src/addins/MonoDevelop.AspNetCore/Properties/MonoDevelop.AspNetCore.addin.xml:886
-#, fuzzy
 msgid "Publish to Folder..."
-msgstr "Kies map"
+msgstr "Naar map publiceren..."
 
 #: ../src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Commands/PublishToFolderProfilesCommandHandler.cs:28
 msgid "Publish to {0} - {1}"
@@ -18418,9 +18290,8 @@ msgid "Push Changes"
 msgstr "Veranderingen weergeven"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:14
-#, fuzzy
 msgid "Push Changes..."
-msgstr "Bekijk wijzigingslogboek"
+msgstr "Wijzigingen pushen..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.EditRemoteDialog.cs:110
 #, fuzzy
@@ -18486,19 +18357,19 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1226
 msgid "Qualify event access with 'this'"
-msgstr ""
+msgstr "Eventtoegang kwalificeren met 'this'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1223
 msgid "Qualify field access with 'this'"
-msgstr ""
+msgstr "Veldtoegang kwalificeren met 'this'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1225
 msgid "Qualify method access with 'this'"
-msgstr ""
+msgstr "Methodetoegang kwalificeren met 'this'"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1224
 msgid "Qualify property access with 'this'"
-msgstr ""
+msgstr "Eigenschapstoegang kwalificeren met 'this'"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/RegexElements.xml:93
 msgid "Quantifiers"
@@ -18551,10 +18422,10 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:101
 msgid "Quiet"
-msgstr ""
+msgstr "Stil"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs:251
-#, fuzzy
+
 msgid "Quit"
 msgstr "_Afsluiten"
 
@@ -18766,7 +18637,7 @@ msgstr "Verwijderen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:30
 msgid "Rebase to Branch..."
-msgstr ""
+msgstr "Rebase naar branch..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/GitRepository.cs:1373
 msgid "Rebasing"
@@ -18985,9 +18856,8 @@ msgstr "Regex bibliotheek"
 
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:61
 #: ../src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit/Commands.cs:70
-#, fuzzy
 msgid "Regex Toolkit"
-msgstr "_Regex gereedschapskist"
+msgstr "Regex-gereedschapskist"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.CodeTemplates/MonoDevelop-templates.xml:470
 #, fuzzy
@@ -19040,7 +18910,7 @@ msgstr "_Relatief aan uitvoerpad:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:167
 msgid "Release Lock"
-msgstr ""
+msgstr "Vergrendeling opheffen"
 
 #: ../src/addins/MonoDevelop.Packaging/Gui/MonoDevelop.Packaging.Gui.GtkNuGetPackageMetadataOptionsPanelWidget.cs:425
 msgid "Release Notes:"
@@ -19115,9 +18985,8 @@ msgid "Remove"
 msgstr "Verwijderen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:162
-#, fuzzy
 msgid "Remove All Breakpoints"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Alle breakpoints verwijderen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/BreakpointPad.cs:338
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:136
@@ -19144,9 +19013,8 @@ msgstr "Kopiëer commentaartaak"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:48
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:57
-#, fuzzy
 msgid "Remove Service…"
-msgstr "Verwijderen"
+msgstr "Service verwijderen…"
 
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/Translatable.cs:56
 #, fuzzy
@@ -19169,9 +19037,8 @@ msgid "Remove an item from the project"
 msgstr "_Verwijder uit project"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/VersionControl.addin.xml:182
-#, fuzzy
 msgid "Remove from Ignore List"
-msgstr "_Verwijder uit project"
+msgstr "Uit negeerlijst verwijderen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/Commands.cs:241
 #, fuzzy
@@ -19183,9 +19050,8 @@ msgid "Remove integer checks:"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:77
-#, fuzzy
 msgid "Remove last caret"
-msgstr "_Vraag om argumenten"
+msgstr "Laatste cursor verwijderen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl/AddRemoveMoveCommand.cs:144
 #, fuzzy
@@ -19241,9 +19107,8 @@ msgid "Remove this scope expression"
 msgstr "Schakel breakpoint aan of uit"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:128
-#, fuzzy
 msgid "Remove trailing whitespace"
-msgstr "Achteropkomende witruimte verwijderen"
+msgstr "Volgende witruimte verwijderen"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/ConnectedServices.cs:177
 #, fuzzy
@@ -19486,9 +19351,8 @@ msgid "Replacing {0}: existing file is older."
 msgstr "{0} wordt vervangen: bestaande bestand is ouder."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:745
-#, fuzzy
 msgid "Replay Session..."
-msgstr "_Vervang..."
+msgstr "Sessie afspelen..."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:303
 #, fuzzy
@@ -19562,9 +19426,8 @@ msgid "Rerun Tests"
 msgstr "Test uitvoeren"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:74
-#, fuzzy
 msgid "Rerun test"
-msgstr "Test uitvoeren"
+msgstr "Test opnieuw uitvoeren"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpInteractivePad.fs:433
 msgid "Reset"
@@ -19979,11 +19842,11 @@ msgstr "Doelmap:"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:85
 msgid "Rotate primary caret down"
-msgstr ""
+msgstr "Primaire cursor naar beneden roteren"
 
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:89
 msgid "Rotate primary caret up"
-msgstr ""
+msgstr "Primaire cursor omhoog roteren"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.Execution/IExecutionModeSet.cs:57
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Core.addin.xml:178
@@ -19998,14 +19861,12 @@ msgstr "Uitvoeren"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:380
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:593
-#, fuzzy
 msgid "Run Code Analysis on Project"
-msgstr "ILAsm-consoleproject"
+msgstr "Codeanalyse op project uitvoeren"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:377
-#, fuzzy
 msgid "Run Code Analysis on Solution"
-msgstr "S_luit oplossing"
+msgstr "Codeanalyse op oplossing uitvoeren"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:589
 msgid "Run Code Analysis on {0}"
@@ -20053,9 +19914,8 @@ msgid "Run Test With"
 msgstr "Open met"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:82
-#, fuzzy
 msgid "Run Test at Caret"
-msgstr "Open met"
+msgstr "Test op cursor uitvoeren"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:185
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:186
@@ -20063,16 +19923,14 @@ msgid "Run To Cursor"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:53
-#, fuzzy
 msgid "Run Unit Tests"
-msgstr "Unittesten"
+msgstr "Unittests uitvoeren"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads.ProjectPad/ProjectPadContextMenu.addin.xml:48
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MainMenu.addin.xml:240
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:59
-#, fuzzy
 msgid "Run With"
-msgstr "Open met"
+msgstr "Uitvoeren met"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:308
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:309
@@ -20310,9 +20168,8 @@ msgid "SDK"
 msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:27
-#, fuzzy
 msgid "SDK Locations"
-msgstr "Lokatie"
+msgstr "SDK-locaties"
 
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore/DotNetCoreSystemInformation.cs:141
 #, fuzzy
@@ -20393,7 +20250,6 @@ msgstr "Configuratie"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/AddPackageSourceDialog.UI.cs:135
 #: ../external/xwt/Xwt/Xwt/Command.cs:72
 #: ../src/tools/mdmonitor/gtk-gui/Mono.Instrumentation.Monitor.InstrumentationViewerDialog.cs:123
-#, fuzzy
 msgid "Save"
 msgstr "Opslaan"
 
@@ -20593,9 +20449,8 @@ msgid "Scientific software"
 msgstr "Wetenschappelijke software"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:77
-#, fuzzy
 msgid "Scope"
-msgstr "Stop"
+msgstr "Bereik"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/BasicOptionPanelWidget.cs:43
 msgid "Script name not provided"
@@ -20997,9 +20852,8 @@ msgid "Select Scaffolder"
 msgstr "Kies map"
 
 #: ../src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.addin.xml:84
-#, fuzzy
 msgid "Select Test at Caret"
-msgstr "Kies test in boom"
+msgstr "Test op cursor selecteren"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.SelectEncodingsDialog.cs:53
 #, fuzzy
@@ -21632,9 +21486,8 @@ msgstr ""
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:197
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/MarkerPanel.cs:145
-#, fuzzy
 msgid "Selection"
-msgstr "Selecteer alles"
+msgstr "Selectie"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:564
 msgid "Selects  the  Garbage Collector engine for Mono to use."
@@ -21651,20 +21504,19 @@ msgstr ""
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:265
 msgid "Send current file to F# Interactive"
-msgstr ""
+msgstr "Huidig bestand naar F# Interactive sturen"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:279
 msgid "Send line to F# Interactive"
-msgstr ""
+msgstr "Regel naar F# Interactive sturen"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:286
 msgid "Send references to F# Interactive"
-msgstr ""
+msgstr "Verwijzingen naar F# Interactive sturen"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:272
-#, fuzzy
 msgid "Send selection to F# Interactive"
-msgstr "Ga naar de volgende regel"
+msgstr "Selectie naar F# Interactive sturen"
 
 #: ../external/fsharpbinding/MonoDevelop.FSharpBinding/FSharpBinding.addin.xml:266
 #, fuzzy
@@ -21716,7 +21568,7 @@ msgstr "Server:"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Properties/MonoDevelop.ConnectedServices.addin.xml:15
 msgid "Service Capabilities"
-msgstr ""
+msgstr "Servicemogelijkheden"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServiceWidget.cs:167
 #, fuzzy
@@ -21897,7 +21749,7 @@ msgstr "Broncode-generatie"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:172
 msgid "Show Current Execution Line"
-msgstr ""
+msgstr "Huidige uitvoeringsregel tonen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:79
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Dialogs/CommonAboutDialog.cs:88
@@ -21908,9 +21760,8 @@ msgid "Show Details"
 msgstr "Details"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:165
-#, fuzzy
 msgid "Show Disassembly"
-msgstr "_Onderteken deze assembly"
+msgstr "Demontage tonen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:186
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Pads/ErrorListPad.cs:187
@@ -21979,9 +21830,8 @@ msgid "Show More"
 msgstr "Fouten weergeven"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:620
-#, fuzzy
 msgid "Show Next"
-msgstr "Volgende weergeven ({0})"
+msgstr "Volgende tonen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:164
 #, fuzzy
@@ -22021,9 +21871,8 @@ msgid "Show Parameter Value"
 msgstr "Parameterlijst weergeven"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:626
-#, fuzzy
 msgid "Show Previous"
-msgstr "Vorige weergeven ({0})"
+msgstr "Vorige tonen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.Views/DiffWidget.cs:180
 #, fuzzy
@@ -22128,13 +21977,12 @@ msgid "Show categories"
 msgstr "Sorteer in categoriën"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:101
-#, fuzzy
 msgid "Show completion item filters"
-msgstr "Oplossingsitem"
+msgstr "Filters voor aanvullingsitems tonen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/OnTheFlyFormattingPanel.cs:105
 msgid "Show completion list after a character is deleted"
-msgstr ""
+msgstr "Aanvullingslijst tonen nadat een teken is verwijderd"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:73
 #, fuzzy
@@ -22172,7 +22020,7 @@ msgstr "In bureaubladmenu weergeven"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:118
 msgid "Show inherited class members in a base class group"
-msgstr ""
+msgstr "Overgeërfde klasseleden in een groep voor de basisklasse tonen"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildMessagePanelWidget.cs:84
 #, fuzzy
@@ -22310,7 +22158,7 @@ msgstr "Misluke testen weergeven"
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/GeneralOptionsPanel.cs:61
 msgid "Show visible glyphs for word wrap"
-msgstr ""
+msgstr "Zichtbare tekens voor woordafbreking tonen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageOptionPanel.cs:45
 msgid "Show welcome page on startup"
@@ -22422,7 +22270,7 @@ msgstr "Bestandspad"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.BuildPanelWidget.cs:118
 msgid "Skip building unmodified projects"
-msgstr ""
+msgstr "Niet-gewijzigde projecten overslaan bij het bouwen"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix/SvnClient.cs:1329
 #: ../src/addins/VersionControl/Subversion.Win32/SvnSharpClient.cs:749
@@ -22699,7 +22547,7 @@ msgstr "Bron:"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.addin.xml:130
 msgid "Source Analysis"
-msgstr ""
+msgstr "Broncodeanalyse"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/DefaultPolicyPanels.addin.xml:16
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:36
@@ -22734,9 +22582,8 @@ msgid ""
 msgstr ""
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:150
-#, fuzzy
 msgid "Sources"
-msgstr "Bron:"
+msgstr "Bronnen"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects.Text/TextEncoding.cs:188
 msgid "South European"
@@ -22978,7 +22825,7 @@ msgstr "Specificeert nul herhalingen indien mogelijk, of één (lazy ?)."
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:12
 msgid "SpinDump for 5 seconds"
-msgstr ""
+msgstr "SpinDump gedurende 5 seconden"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.Shell/GtkShellDocumentViewContainer.cs:90
 #, fuzzy
@@ -23062,7 +22909,7 @@ msgstr "Op externe console uitvoeren"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:741
 msgid "Start Session Recorder"
-msgstr ""
+msgstr "Sessie-opname starten"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.WelcomePage/WelcomePageCommands.cs:52
 #, fuzzy
@@ -23072,7 +22919,7 @@ msgstr "_Volgend venster"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:304
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/ProjectCommands.cs:279
 msgid "Start Without Debugging"
-msgstr ""
+msgstr "Starten zonder debuggen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:63
 #, fuzzy
@@ -23104,7 +22951,7 @@ msgstr "Plakken van het plakbord"
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Commands.cs:29
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:6
 msgid "Start monitoring UIThread hangs"
-msgstr ""
+msgstr "Bewaking van UIThread-hangs starten"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:303
 msgid "Start program without debugging"
@@ -23201,7 +23048,7 @@ msgstr "Oplossing is succesvol uitgerold"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:33
 msgid "Stash..."
-msgstr ""
+msgstr "Stash..."
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git/MergeDialog.cs:74
 msgid "Stash/unstash local changes before/after rebasing"
@@ -23262,13 +23109,12 @@ msgid "Step Over"
 msgstr "Stap over"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:80
-#, fuzzy
 msgid "Step into external code"
-msgstr "In externe console uitvoeren"
+msgstr "In externe code stappen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggerOptionsPanelWidget.cs:78
 msgid "Step over properties and operators"
-msgstr ""
+msgstr "Over eigenschappen en operatoren heen stappen"
 
 #: ../src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.NodeBuilders/StockIconsNodeBuilder.cs:59
 #: ../src/addins/MonoDevelop.GtkCore/libstetic/editor/StockIconSelectorItem.cs:13
@@ -23290,14 +23136,12 @@ msgid "Stop Debugger"
 msgstr "Debug"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/DebuggingService.cs:132
-#, fuzzy
 msgid "Stop Debugging"
-msgstr "Debug"
+msgstr "Debuggen stoppen"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:182
-#, fuzzy
 msgid "Stop Evaluation"
-msgstr "Opslaan..."
+msgstr "Evaluatie stoppen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:338
 msgid "Stop current build or application execution"
@@ -23497,7 +23341,7 @@ msgstr "Om_ringen Met..."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.addin.xml:108
 #: ../src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/Properties/MonoDevelop.TextEditor.addin.xml:257
-#, fuzzy
+
 msgid "Surround With..."
 msgstr "Om_ringen Met..."
 
@@ -23512,7 +23356,7 @@ msgstr "Omwisselen karakters aan weerszijden van de cursor"
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1052
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1053
 msgid "Switch Completion/Suggestion Mode"
-msgstr ""
+msgstr "Wisselen tussen aanvullings- en suggestiemodus"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:591
 #, fuzzy
@@ -23544,9 +23388,8 @@ msgstr "Een tekstbewerker"
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:19
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:48
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.addin.xml:63
-#, fuzzy
 msgid "Switch to Branch"
-msgstr "Een tekstbewerker"
+msgstr "Naar branch wisselen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Commands/TextEditorCommands.cs:121
 #, fuzzy
@@ -23796,9 +23639,8 @@ msgstr "Taaklijst"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/GlobalOptionsDialog.addin.xml:15
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Pads.addin.xml:34
-#, fuzzy
 msgid "Tasks"
-msgstr "Taaklijst"
+msgstr "Taken"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux/DesktopInfo.xml:60
 msgid "Telephony tools, to dial a number, manage PBX, ..."
@@ -25992,9 +25834,8 @@ msgid "Toggle Breakpoint"
 msgstr "Schakel breakpoint aan of uit"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1240
-#, fuzzy
 msgid "Toggle Issues"
-msgstr "Verander actie"
+msgstr "Problemen aan/uit zetten"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:176
 #, fuzzy
@@ -26027,9 +25868,8 @@ msgid "Toggle for toolbox to use full layout"
 msgstr ""
 
 #: ../src/addins/PerformanceDiagnostics/PerformanceDiagnostics/Properties/PerformanceDiagnostics.addin.xml:19
-#, fuzzy
 msgid "Toggle profiling"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Profiling aan/uit zetten"
 
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/MacToolbox.cs:357
 #: ../src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Toolbox/Toolbox.cs:181
@@ -26270,9 +26110,8 @@ msgid "Turns on the unsupported security manager (off by default)."
 msgstr "Schakel de niet-ondersteunde security manager in (standaard uit)."
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:678
-#, fuzzy
 msgid "Two Columns"
-msgstr "Kolommen"
+msgstr "Twee kolommen"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:679
 msgid "Two Editor Columns"
@@ -26677,9 +26516,8 @@ msgid "Unit test '{0}' could not be loaded."
 msgstr "Het bestand '{0}' kon niet worden geladen."
 
 #: ../src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.OptionPanels/BehaviorPanel.cs:46
-#, fuzzy
 msgid "Unix"
-msgstr "NUnit"
+msgstr "Unix"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/TextStylePolicyPanel.cs:73
 msgid "Unix / Mac"
@@ -26804,7 +26642,6 @@ msgstr "Geen versie"
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.NodeBuilders/PackageReferenceNode.cs:205
 #: ../src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore.NodeBuilders/PackageDependencyNode.cs:210
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:220
-#, fuzzy
 msgid "Update"
 msgstr "Update"
 
@@ -26916,9 +26753,8 @@ msgstr[1] "Webreferentie updaten"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:125
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:373
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:223
-#, fuzzy
 msgid "Updates"
-msgstr "Update"
+msgstr "Updates"
 
 #: ../src/addins/MonoDevelop.Gettext/MonoDevelop.Gettext.addin.xml:32
 msgid "Updates all translation files."
@@ -27030,9 +26866,8 @@ msgid "Use Default"
 msgstr "Standaard"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1033
-#, fuzzy
 msgid "Use Selection for Find"
-msgstr "Selectie naar _hoofdletters"
+msgstr "Selectie voor zoeken gebruiken"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:1037
 #, fuzzy
@@ -27080,34 +26915,28 @@ msgid "Use existing Makefiles"
 msgstr "Gebruik bestaand makefiles"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1367
-#, fuzzy
 msgid "Use expression body for accessors"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Expressiebody voor accessors gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1339
-#, fuzzy
 msgid "Use expression body for constructors"
-msgstr "Sjabloon voor constructor"
+msgstr "Expressiebody voor constructors gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1360
-#, fuzzy
 msgid "Use expression body for indexers"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Expressiebody voor indexers gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1332
-#, fuzzy
 msgid "Use expression body for methods"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Expressiebody voor methoden gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1346
-#, fuzzy
 msgid "Use expression body for operators"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Expressiebody voor operatoren gebruiken"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1353
-#, fuzzy
 msgid "Use expression body for properties"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Expressiebody voor eigenschappen gebruiken"
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Projects.GtkProjectConfigurationWidget.cs:245
 #, fuzzy
@@ -27129,9 +26958,8 @@ msgid "Use the MonoDevelop configuration:"
 msgstr "Standaard configuratie:"
 
 #: ../src/addins/VersionControl/MonoDevelop.VersionControl.Git/Gui/MonoDevelop.VersionControl.Git.GitOptionsPanelWidget.cs:59
-#, fuzzy
 msgid "Use the Rebase option for merging"
-msgstr "Selectie naar _hoofdletters"
+msgstr "De optie Rebase gebruiken voor samenvoegen"
 
 #: ../src/addins/MonoDevelop.Autotools/Gui/MonoDevelop.Autotools.MakefileSwitchEditorWidget.cs:57
 msgid ""
@@ -27323,9 +27151,8 @@ msgid "Variable name"
 msgstr "Variabele hernoemen"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1203
-#, fuzzy
 msgid "Variable preferences:"
-msgstr "Referenties _updaten:"
+msgstr "Voorkeuren voor variabelen:"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.CodeRefactorings/ConvertToEnum/ConvertToEnumDialog.cs:60
 #, fuzzy
@@ -27513,9 +27340,8 @@ msgid "View (Pads)"
 msgstr "Weergave:"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.addin.xml:131
-#, fuzzy
 msgid "View Breakpoints"
-msgstr "Schakel breakpoint aan of uit"
+msgstr "Breakpoints bekijken"
 
 #: ../src/addins/ChangeLogAddIn/CommitDialogExtensionWidget.cs:62
 msgid "View ChangeLog..."
@@ -27546,9 +27372,8 @@ msgid "View disassembly in the {0}"
 msgstr ""
 
 #: ../src/addins/AspNet/Properties/MonoDevelop.AspNet.addin.xml:260
-#, fuzzy
 msgid "View..."
-msgstr "Weergeven"
+msgstr "Weergave..."
 
 #: ../src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser/AssemblyBrowserWidget.cs:264
 #, fuzzy
@@ -27868,9 +27693,8 @@ msgid "When hit count is less than or equal to"
 msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1279
-#, fuzzy
 msgid "When on multiple lines"
-msgstr "_Start een blok van broncode op dezelfde regel"
+msgstr "Wanneer op meerdere regels"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1325
 #, fuzzy
@@ -27918,7 +27742,7 @@ msgstr ""
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1233
 msgid "When variable type is apparent"
-msgstr ""
+msgstr "Wanneer het variabeltype duidelijk is"
 
 #: ../src/addins/Deployment/MonoDevelop.Deployment/Gui/MonoDevelop.Deployment.Gui.DeployDialog.cs:403
 msgid "Where do you want to save this configuration?"
@@ -28160,7 +27984,7 @@ msgstr "Formattering"
 
 #: ../src/addins/Xml/Properties/MonoDevelop.XmlEditor.addin.xml:92
 msgid "XML Schemas"
-msgstr ""
+msgstr "XML-schema's"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/MimeTypes.addin.xml:19
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/MimeTypeCatalog.cs:40
@@ -28224,7 +28048,7 @@ msgstr "Bewerk"
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.Options/Style/AbstractCodeStyleOptionViewModel.cs:104
 #: ../external/xwt/Xwt/Xwt/Command.cs:62
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/FileConflictResolver.cs:37
 #, fuzzy
@@ -30105,9 +29929,8 @@ msgid "copy {0}"
 msgstr "Bezig met openen van {0}"
 
 #: ../src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.GenerateType/GenerateTypeDialog.cs:284
-#, fuzzy
 msgid "default"
-msgstr "Standaard"
+msgstr "default"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:176
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/ApplyPolicyDialog.cs:287
@@ -30339,9 +30162,8 @@ msgid "pkg-config folder"
 msgstr "pkg-config map"
 
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.OptionProvider/StyleViewModel.cs:1197
-#, fuzzy
 msgid "predefined type preferences:"
-msgstr "Referenties _updaten:"
+msgstr "Voorkeuren voor vooraf gedefinieerde typen:"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.MainToolbar/RoslynSearchCategory.DeclaredSymbolInfoResult.cs:210
 #, fuzzy
@@ -34235,9 +34057,9 @@ msgstr "Over MonoDevelop"
 #~ msgid "Match at offset {0}"
 #~ msgstr "Overeenkomst op afstand (offset) {0}"
 
-#, fuzzy
-#~ msgid "Message bubbles"
-#~ msgstr "Bericht"
+
+msgid "Message bubbles"
+msgstr "Berichtballons"
 
 #, fuzzy
 #~ msgid "Message bubbles error count"
@@ -36021,9 +35843,9 @@ msgstr "Afgerond"
 #~ msgid "Source:"
 #~ msgstr "Bron:"
 
-#, fuzzy
-#~ msgid "Spaces"
-#~ msgstr "Ve_rvang"
+
+msgid "Spaces"
+msgstr "Spaties"
 
 #, fuzzy
 #~ msgid "Spacious"
@@ -37531,22 +37353,22 @@ msgstr "Totaal"
 
 # Textos de la interfaz del shell Avalonia
 msgid "(none)"
-msgstr ""
+msgstr "(geen)"
 
 msgid "/usr/bin/dotnet"
-msgstr ""
+msgstr "/usr/bin/dotnet"
 
 msgid "Acronyms"
-msgstr ""
+msgstr "Acroniemen"
 
 msgid "Active configuration"
 msgstr ""
 
 msgid "Add an undo step for formatting changes"
-msgstr ""
+msgstr "Voeg een stap voor ongedaan maken toe voor opmaakwijzigingen"
 
 msgid "Add one line per file changed"
-msgstr ""
+msgstr "Voeg één regel toe per gewijzigd bestand"
 
 msgid "Add to open solution"
 msgstr "Toevoegen aan geopende oplossing"
@@ -37555,85 +37377,85 @@ msgid "Add to project:"
 msgstr "Toevoegen aan project:"
 
 msgid "Add…"
-msgstr ""
+msgstr "Toevoegen…"
 
 msgid "Advance to the next line when sending a line to the F# Interactive"
-msgstr ""
+msgstr "Ga naar de volgende regel bij het verzenden van een regel naar de F# Interactive"
 
 msgid "Align the message text"
-msgstr ""
+msgstr "Lijn de berichttekst uit"
 
 msgid "All words that consist of only consonants (like sql) and/or upper case letters (like HTML) are treated as acronyms. However the acronym recognition can be improved by defining acronyms."
-msgstr ""
+msgstr "Alle woorden die alleen uit medeklinkers (zoals sql) en/of hoofdletters (zoals HTML) bestaan, worden als acroniemen beschouwd. De herkenning van acroniemen kan echter worden verbeterd door acroniemen te definiëren."
 
 msgid "Apply to open editors"
-msgstr ""
+msgstr "Toepassen op open editors"
 
 msgid "Associate namespaces with directory names"
-msgstr ""
+msgstr "Naamruimten aan mappenamen koppelen"
 
 msgid "Automatic source download"
-msgstr ""
+msgstr "Automatische download van broncode"
 
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Automatisch naar updates zoeken"
 
 msgid "Automatically complete elements"
-msgstr ""
+msgstr "Elementen automatisch aanvullen"
 
 msgid "Automatically insert braces"
-msgstr ""
+msgstr "Accolades automatisch invoegen"
 
 msgid "Automatically insert closing fragments"
-msgstr ""
+msgstr "Sluitende fragmenten automatisch invoegen"
 
 msgid "Automatically restore packages when opening a solution."
-msgstr ""
+msgstr "Pakketten automatisch herstellen bij het openen van een oplossing."
 
 msgid "Automatically set search pattern case sensitivity"
-msgstr ""
+msgstr "Hoofdlettergevoeligheid van het zoekpatroon automatisch instellen"
 
 msgid "Available color themes"
-msgstr ""
+msgstr "Beschikbare kleurthema's"
 
 msgid "Before compiling"
-msgstr ""
+msgstr "Voor het compileren"
 
 msgid "Browse…"
-msgstr ""
+msgstr "Bladeren…"
 
 msgid "Build before executing"
-msgstr ""
+msgstr "Bouwen voor uitvoeren"
 
 msgid "Build before running tests"
-msgstr ""
+msgstr "Bouwen voor het uitvoeren van tests"
 
 msgid "Build multiple projects in parallel"
-msgstr ""
+msgstr "Meerdere projecten parallel bouwen"
 
 msgid "C# code actions (refactorings). Uncheck an action to disable it (same CodeActions.C#.* keys the GTK UI writes; enabled by default)."
-msgstr ""
+msgstr "C#-codeacties (herfactoring). Haal het vinkje bij een actie weg om deze uit te schakelen (dezelfde CodeActions.C#.*-sleutels die de GTK-interface schrijft; standaard ingeschakeld)."
 
 msgid "C# code style options (stored with the same Roslyn keys the GTK UI writes; the live preview shows the selected style)."
-msgstr ""
+msgstr "C#-codestijlopties (opgeslagen met dezelfde Roslyn-sleutels die de GTK-interface schrijft; het livevoorbeeld toont de gekozen stijl)."
 
 msgid "ChangeLog update mode"
-msgstr ""
+msgstr "Bijwerkmodus voor ChangeLog"
 
 msgid "Check for package updates when opening a solution."
-msgstr ""
+msgstr "Bij het openen van een oplossing naar pakketupdates zoeken."
 
 msgid "Code snippets"
-msgstr ""
+msgstr "Codesnippets"
 
 msgid "Colors for user-defined tasks, as #RRGGBB."
-msgstr ""
+msgstr "Kleuren voor door de gebruiker gedefinieerde taken, als #RRGGBB."
 
 msgid "Company"
-msgstr ""
+msgstr "Bedrijf"
 
 msgid "Compiler path"
-msgstr ""
+msgstr "Compilerpad"
 
 msgid "Count"
 msgstr ""
@@ -37645,337 +37467,337 @@ msgid "Create a directory for the solution"
 msgstr "Map voor de oplossing maken"
 
 msgid "Create backup copies of files before saving"
-msgstr ""
+msgstr "Back-upkopieën van bestanden maken vóór het opslaan"
 
 msgid "Default project directory"
-msgstr ""
+msgstr "Standaardprojectmap"
 
 msgid "Define Symbols:"
-msgstr ""
+msgstr "Symbolen definiëren:"
 
 msgid "Do not generate ChangeLog entries"
-msgstr ""
+msgstr "Geen ChangeLog-items genereren"
 
 msgid "Do nothing"
-msgstr ""
+msgstr "Niets doen"
 
 msgid "Draw indentation markers"
-msgstr ""
+msgstr "Inspringingsmarkeringen tekenen"
 
 msgid "Editor"
-msgstr ""
+msgstr "Bewerker"
 
 msgid "Email"
-msgstr ""
+msgstr "E-mailadres"
 
 msgid "Empty environment"
-msgstr ""
+msgstr "Lege omgeving"
 
 msgid "Enable animations in the text editor"
-msgstr ""
+msgstr "Animaties in de teksteditor inschakelen"
 
 msgid "Enable automated testing"
-msgstr ""
+msgstr "Geautomatiseerd testen inschakelen"
 
 msgid "Enable automatic code completion"
-msgstr ""
+msgstr "Automatische code-aanvulling inschakelen"
 
 msgid "Enable instrumentation"
-msgstr ""
+msgstr "Instrumentatie inschakelen"
 
 msgid "Enable optimizations"
-msgstr ""
+msgstr "Optimalisaties inschakelen"
 
 msgid "Enable selection surrounding keys"
-msgstr ""
+msgstr "Toetsen voor het omgeven van de selectie inschakelen"
 
 msgid "Enable some diagnostic logging"
-msgstr ""
+msgstr "Enige diagnostische logboekregistratie inschakelen"
 
 msgid "Evaluation"
-msgstr ""
+msgstr "Evaluatie"
 
 msgid "Evaluation timeout (ms)"
-msgstr ""
+msgstr "Time-out voor evaluatie (ms)"
 
 msgid "Expansions"
-msgstr ""
+msgstr "Uitbreidingen"
 
 msgid "Expansions map an abbreviation to its full word (e.g. 'arg' → 'argument') so the generator reads 'arguments' instead of 'arg'."
-msgstr ""
+msgstr "Uitbreidingen koppelen een afkorting aan het volledige woord (bijv. 'arg' → 'argument'), zodat de generator 'arguments' leest in plaats van 'arg'."
 
 msgid "F# Compiler"
-msgstr ""
+msgstr "F#-compiler"
 
 msgid "File extensions bound to XML schemas"
-msgstr ""
+msgstr "Bestandsextensies die aan XML-schema's zijn gekoppeld"
 
 msgid "File format default"
-msgstr ""
+msgstr "Standaard voor bestandsindeling"
 
 msgid "File name"
-msgstr ""
+msgstr "Bestandsnaam"
 
 msgid "File width (ruler column)"
-msgstr ""
+msgstr "Bestandsbreedte (kolom van de liniaal)"
 
 msgid "Filter"
-msgstr ""
+msgstr "Filteren"
 
 msgid "Filter the completion list by browsable members"
-msgstr ""
+msgstr "De aanvullingslijst filteren op doorzoekbare leden"
 
 msgid "Flat folder structure"
-msgstr ""
+msgstr "Platte mapstructuur"
 
 msgid "Fold comments by default"
-msgstr ""
+msgstr "Commentaren standaard samenvouwen"
 
 msgid "Fold regions by default"
-msgstr ""
+msgstr "Regio's standaard samenvouwen"
 
 msgid "Generate overflow checks"
-msgstr ""
+msgstr "Controles op overflow genereren"
 
 msgid "Group non-public members in the Variables windows"
-msgstr ""
+msgstr "Niet-publieke leden groeperen in de vensters Variabelen"
 
 msgid "Group static members in the Variables windows"
-msgstr ""
+msgstr "Statische leden groeperen in de vensters Variabelen"
 
 msgid "Header text"
-msgstr ""
+msgstr "Koptekst"
 
 msgid "Hierarchical folder structure"
-msgstr ""
+msgstr "Hiërarchische mapstructuur"
 
 msgid "High priority"
-msgstr ""
+msgstr "Hoge prioriteit"
 
 msgid "Highlight changed lines"
-msgstr ""
+msgstr "Gewijzigde regels markeren"
 
 msgid "Highlight current line"
-msgstr ""
+msgstr "Huidige regel markeren"
 
 msgid "Highlight identifier references"
-msgstr ""
+msgstr "Verwijzingen naar identifiers markeren"
 
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Overeenkomende haakjes markeren"
 
 msgid "Highlight mutable bindings in the editor (underlined)"
-msgstr ""
+msgstr "Veranderlijke bindingen in de editor markeren (onderstreept)"
 
 msgid "Ignore warnings:"
-msgstr ""
+msgstr "Waarschuwingen negeren:"
 
 msgid "Include code snippets in the completion list"
-msgstr ""
+msgstr "Codesnippets in de aanvullingslijst opnemen"
 
 msgid "Include keywords in the completion list"
-msgstr ""
+msgstr "Trefwoorden in de aanvullingslijst opnemen"
 
 msgid "Include the standard header in newly created files"
-msgstr ""
+msgstr "De standaardkop in nieuw gemaakte bestanden opnemen"
 
 msgid "Indent each entry"
-msgstr ""
+msgstr "Elke item inspringen"
 
 msgid "Indent width"
-msgstr ""
+msgstr "Inspringingsbreedte"
 
 msgid "Indent with spaces"
-msgstr ""
+msgstr "Inspringen met spaties"
 
 msgid "Indent with tabs"
-msgstr ""
+msgstr "Inspringen met tabs"
 
 msgid "Indentation mode"
-msgstr ""
+msgstr "Inspringingsmodus"
 
 msgid "Initial Directory"
-msgstr ""
+msgstr "Beginmap"
 
 msgid "Installed language bundles"
-msgstr ""
+msgstr "Geïnstalleerde taalbundels"
 
 msgid "Installed runtimes"
-msgstr ""
+msgstr "Geïnstalleerde runtimes"
 
 msgid "Integrate with version control"
-msgstr ""
+msgstr "Integreren met versiebeheer"
 
 msgid "Jump to first"
-msgstr ""
+msgstr "Naar de eerste springen"
 
 msgid "Keep the file name and messages on separate lines"
-msgstr ""
+msgstr "De bestandsnaam en de berichten op aparte regels houden"
 
 msgid "Last"
 msgstr ""
 
 msgid "Line endings"
-msgstr ""
+msgstr "Regelafbrekingen"
 
 msgid "Lists the runtimes registered by the runtime service; the default is stored with the legacy MonoDevelop.Ide.DefaultTargetRuntime key."
-msgstr ""
+msgstr "Geeft de runtimes weer die door de runtime-service zijn geregistreerd; de standaard wordt opgeslagen met de oude sleutel MonoDevelop.Ide.DefaultTargetRuntime."
 
 msgid "Load previous solution"
-msgstr ""
+msgstr "Vorige oplossing laden"
 
 msgid "Load previous user properties when opening documents"
-msgstr ""
+msgstr "Vorige gebruikerseigenschappen laden bij het openen van documenten"
 
 msgid "Low priority"
-msgstr ""
+msgstr "Lage prioriteit"
 
 msgid "MSBuild verbosity"
-msgstr ""
+msgstr "Uitvoerigheid van MSBuild"
 
 msgid "Macros"
-msgstr ""
+msgstr "Macro's"
 
 msgid "Macros expand as ${Tag} in the documentation templates. Stored in the DocFood config (Macros), the same XML the generator reads."
-msgstr ""
+msgstr "Macro's worden als ${Tag} in de documentatiesjablonen uitgebreid. Opgeslagen in de DocFood-configuratie (Macros), dezelfde XML die de generator leest."
 
 msgid "Margin and folding"
-msgstr ""
+msgstr "Marge en samenvouwen"
 
 msgid "Maximize"
 msgstr ""
 
 msgid "Menu Command"
-msgstr ""
+msgstr "Menuopdracht"
 
 msgid "Message header"
-msgstr ""
+msgstr "Berichtkoptekst"
 
 msgid "Microsoft .NET Core SDK location"
-msgstr ""
+msgstr "Locatie van de Microsoft .NET Core SDK"
 
 msgid "MonoDevelop — Avalonia Shell"
 msgstr ""
 
 msgid "Move Down"
-msgstr ""
+msgstr "Omlaag verplaatsen"
 
 msgid "Move Up"
-msgstr ""
+msgstr "Omhoog verplaatsen"
 
 msgid "No tabs after non-tab characters"
-msgstr ""
+msgstr "Geen tabs na niet-tabtekens"
 
 msgid "Normal priority"
-msgstr ""
+msgstr "Normale prioriteit"
 
 msgid "On startup"
-msgstr ""
+msgstr "Bij het opstarten"
 
 msgid "Open folder"
-msgstr ""
+msgstr "Map openen"
 
 msgid "Output Pad"
-msgstr ""
+msgstr "Uitvoervenster"
 
 msgid "Package Restore"
-msgstr ""
+msgstr "Pakket herstellen"
 
 msgid "Package Updates"
-msgstr ""
+msgstr "Pakketupdates"
 
 msgid "Package sources"
-msgstr ""
+msgstr "Pakketbronnen"
 
 msgid "Pad"
-msgstr ""
+msgstr "Venster"
 
 msgid "Prefix words for the reordering"
-msgstr ""
+msgstr "Voorvoegwoorden voor de herschikking"
 
 msgid "Prompt to save"
-msgstr ""
+msgstr "Vragen om op te slaan"
 
 msgid "Re_gular expression"
 msgstr ""
 
 msgid "Reads/writes NuGet.Config through NuGet.Configuration Settings (same backend as the GTK UI)."
-msgstr ""
+msgstr "Leest/schrijft NuGet.Config via NuGet.Configuration Settings (dezelfde backend als de GTK-interface)."
 
 msgid "Reformat document when saving"
-msgstr ""
+msgstr "Document heropmaken bij het opslaan"
 
 msgid "Report errors and usage information to help MonoDevelop improve my experience."
-msgstr ""
+msgstr "Fouten en gebruiksgegevens rapporteren om MonoDevelop te helpen mijn ervaring te verbeteren."
 
 msgid "Require ChangeLog entries for all files when committing"
-msgstr ""
+msgstr "ChangeLog-items vereisen voor alle bestanden bij het committen"
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Terugzetten naar standaardwaarden"
 
 msgid "Resource naming"
-msgstr ""
+msgstr "Naamgeving van resources"
 
 msgid "Restart MonoDevelop"
-msgstr ""
+msgstr "MonoDevelop opnieuw starten"
 
 msgid "Run even when there are warnings"
-msgstr ""
+msgstr "Uitvoeren zelfs als er waarschuwingen zijn"
 
 msgid "Save all files"
-msgstr ""
+msgstr "Alle bestanden opslaan"
 
 msgid "Schemas live in XmlSchemas under the MonoDevelop data folder; extensions are stored as Association* properties under XmlEditor.AddIn.Options (same as the GTK UI)."
-msgstr ""
+msgstr "Schema's staan in XmlSchemas in de gegevensmap van MonoDevelop; extensies worden opgeslagen als Association*-eigenschappen onder XmlEditor.AddIn.Options (net als in de GTK-interface)."
 
 msgid "Search (:commands, :files)"
 msgstr ""
 
 msgid "Show column ruler"
-msgstr ""
+msgstr "Kolomliniaal tonen"
 
 msgid "Show error pad after build"
-msgstr ""
+msgstr "Foutvenster tonen na het bouwen"
 
 msgid "Show folding margin"
-msgstr ""
+msgstr "Samenvouwzone tonen"
 
 msgid "Show function type signatures in the editor"
-msgstr ""
+msgstr "Handtekeningen van functietypen in de editor tonen"
 
 msgid "Show invisible characters"
-msgstr ""
+msgstr "Onzichtbare tekens tonen"
 
 msgid "Show items from unimported namespaces"
-msgstr ""
+msgstr "Items uit niet-geïmporteerde naamruimten tonen"
 
 msgid "Show line numbers"
-msgstr ""
+msgstr "Regelnummers tonen"
 
 msgid "Show loaded assemblies"
 msgstr ""
 
 msgid "Show procedure line separators"
-msgstr ""
+msgstr "Scheidingstekens tussen procedures tonen"
 
 msgid "Show schema annotations"
-msgstr ""
+msgstr "Schema-aantekeningen tonen"
 
 msgid "Show start window"
-msgstr ""
+msgstr "Startvenster tonen"
 
 msgid "Since"
 msgstr ""
 
 msgid "Smart semicolon placement"
-msgstr ""
+msgstr "Slimme plaatsing van puntkomma's"
 
 msgid "Solution name:"
 msgstr "Naam van de oplossing:"
 
 msgid "Source URL"
-msgstr ""
+msgstr "Bron-URL"
 
 msgid "Start Debugging (F5)"
 msgstr ""
@@ -37993,160 +37815,160 @@ msgid "Step Over (F10)"
 msgstr ""
 
 msgid "Stored as ColorScheme (light) / ColorScheme-Dark (dark) in MonoDevelopProperties.xml, same keys as the GTK UI. User themes live in the ColorThemes folder."
-msgstr ""
+msgstr "Opgeslagen als ColorScheme (licht) / ColorScheme-Dark (donker) in MonoDevelopProperties.xml, dezelfde sleutels als de GTK-interface. Gebruikersthema's staan in de map ColorThemes."
 
 msgid "Stored as DotNetCoreRuntimeFileName (same key as the GTK UI); changing it re-evaluates open .NET Core projects."
-msgstr ""
+msgstr "Opgeslagen als DotNetCoreRuntimeFileName (dezelfde sleutel als de GTK-interface); wijzigen ervoor zorgt dat open .NET Core-projecten opnieuw worden geëvalueerd."
 
 msgid "Stored as FontProperties (nested) in MonoDevelopProperties.xml, same keys as the GTK UI."
-msgstr ""
+msgstr "Opgeslagen als FontProperties (genest) in MonoDevelopProperties.xml, dezelfde sleutels als de GTK-interface."
 
 msgid "Stored as nested properties under PackageManagementSettings in MonoDevelopProperties.xml, same as the GTK UI."
-msgstr ""
+msgstr "Opgeslagen als geneste eigenschappen onder PackageManagementSettings in MonoDevelopProperties.xml, net als in de GTK-interface."
 
 msgid "Stored as nested properties under XmlEditor.AddIn.Options, same as the GTK UI."
-msgstr ""
+msgstr "Opgeslagen als geneste eigenschappen onder XmlEditor.AddIn.Options, net als in de GTK-interface."
 
 msgid "Stored as the ChangeLogPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Opgeslagen als het ChangeLogPolicy-item van de globale beleidsset, net als in de GTK-interface."
 
 msgid "Stored as the DotNetNamingPolicy entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Opgeslagen als het DotNetNamingPolicy-item van de globale beleidsset (Policies/UserDefault.mdpolicy.xml), net als in de GTK-interface."
 
 msgid "Stored as the StandardHeader entry of the global policy set (Policies/UserDefault.mdpolicy.xml), same as the GTK UI."
-msgstr ""
+msgstr "Opgeslagen als het StandardHeader-item van de globale beleidsset (Policies/UserDefault.mdpolicy.xml), net als in de GTK-interface."
 
 msgid "Stored as the TextStylePolicy entry of the global policy set (same keys as the GTK UI). The per-MimeType policy-set selection tree needs the add-in engine."
-msgstr ""
+msgstr "Opgeslagen als het TextStylePolicy-item van de globale beleidsset (dezelfde sleutels als de GTK-interface). De selectieboom van beleidssets per MimeType heeft de add-in-engine nodig."
 
 msgid "Stored as the VersionControlPolicy entry of the global policy set, same as the GTK UI."
-msgstr ""
+msgstr "Opgeslagen als het VersionControlPolicy-item van de globale beleidsset, net als in de GTK-interface."
 
 msgid "Stored in VersionControl.config (same file the GTK UI reads; repositories are preserved)."
-msgstr ""
+msgstr "Opgeslagen in VersionControl.config (hetzelfde bestand dat de GTK-interface leest; repositories blijven bewaard)."
 
 msgid "Stored with the legacy CompletionOptionsHideAdvancedMembers key."
-msgstr ""
+msgstr "Opgeslagen met de oude sleutel CompletionOptionsHideAdvancedMembers."
 
 msgid "Stored with the legacy MonoDevelop.Debugger.DebuggingService.* keys in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Opgeslagen met de oude MonoDevelop.Debugger.DebuggingService.*-sleutels in MonoDevelopProperties.xml."
 
 msgid "Stored with the legacy PerformanceDiagnosticsAddIn.OutputPath key."
-msgstr ""
+msgstr "Opgeslagen met de oude sleutel PerformanceDiagnosticsAddIn.OutputPath."
 
 msgid "Stored with the legacy keys MonoDevelop.AnalysisCore.AnalysisEnabled_V2 and Testing.EnableUnitTestEditorIntegration. 'Whole solution' depends on a Roslyn per-language option key and stays disabled until the Roslyn reference is wired."
-msgstr ""
+msgstr "Opgeslagen met de oude sleutels MonoDevelop.AnalysisCore.AnalysisEnabledV2 en Testing.EnableUnitTestEditorIntegration. 'Hele oplossing' hangt af van een Roslyn-optiesleutel per taal en blijft uitgeschakeld totdat de Roslyn-referentie is gekoppeld."
 
 msgid "Stored with the legacy keys MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
-msgstr ""
+msgstr "Opgeslagen met de oude sleutels MonoDevelop.VersionControl.Git.* in MonoDevelopProperties.xml."
 
 msgid "Stored with the same Roslyn per-language keys the GTK UI computes via OptionKey.GetPropertyName()."
-msgstr ""
+msgstr "Opgeslagen met dezelfde Roslyn-sleutels per taal die de GTK-interface berekent via OptionKey.GetPropertyName()."
 
 msgid "System"
-msgstr ""
+msgstr "Systeem"
 
 msgid "System follows the operating system light/dark setting. The legacy GTK dialog listed the installed GTK themes; the new UI maps them to the Fluent variants."
-msgstr ""
+msgstr "Het systeem volgt de licht/donker-instelling van het besturingssysteem. In het oude GTK-dialoogvenster stonden de geïnstalleerde GTK-thema's; de nieuwe interface wijst ze toe aan de Fluent-varianten."
 
 msgid "Tab key reindents the selection"
-msgstr ""
+msgstr "Tabtoets herindent de selectie"
 
 msgid "Tab width"
-msgstr ""
+msgstr "Tabbreedte"
 
 msgid "Tabs"
-msgstr ""
+msgstr "Tabtekens"
 
 msgid "Target framework"
 msgstr ""
 
 msgid "Text file formatting"
-msgstr ""
+msgstr "Opmaak van tekstbestanden"
 
 msgid "The debugger will step into code and hit exceptions in dependencies that aren't considered part of your project, like packages and references."
-msgstr ""
+msgstr "De debugger stapt in code en loopt tegen uitzonderingen aan in afhankelijkheden die niet als onderdeel van je project worden beschouwd, zoals pakketten en verwijzingen."
 
 msgid "The documentation rules are defined using XML. Click Help for a full explanation."
-msgstr ""
+msgstr "De documentatieregels zijn gedefinieerd met XML. Klik op Hulp voor een volledige uitleg."
 
 msgid "The news feed service is no longer available."
 msgstr ""
 
 msgid "These preferences will take effect next time you start MonoDevelop"
-msgstr ""
+msgstr "Deze voorkeuren worden van kracht de volgende keer dat u MonoDevelop start"
 
 msgid "This options panel is provided by an add-in and has not been wired to the new UI yet."
-msgstr ""
+msgstr "Dit optievenster wordt door een add-in geleverd en is nog niet aan de nieuwe interface gekoppeld."
 
 msgid "Trademark"
-msgstr ""
+msgstr "Handelsmerk"
 
 msgid "Treat warnings as errors"
-msgstr ""
+msgstr "Waarschuwingen als fouten behandelen"
 
 msgid "Uninstall..."
 msgstr ""
 
 msgid "Use bullets for each entry"
-msgstr ""
+msgstr "Voor elk item een opsommingsteken gebruiken"
 
 msgid "Use git for version control"
 msgstr "Git gebruiken voor versiebeheer"
 
 msgid "Use suggestion mode (do not commit on typing)"
-msgstr ""
+msgstr "Suggestiemodus gebruiken (niet vastleggen tijdens typen)"
 
 msgid "Use the default F# compiler"
-msgstr ""
+msgstr "De standaard F#-compiler gebruiken"
 
 msgid "Use the default namespace as the root of all namespaces"
-msgstr ""
+msgstr "De standaardnaamruimte als hoofd van alle naamruimten gebruiken"
 
 msgid "Use the nearest ChangeLog file"
-msgstr ""
+msgstr "Het dichtstbijzijnde ChangeLog-bestand gebruiken"
 
 msgid "Use the new variables tree view"
-msgstr ""
+msgstr "De nieuwe structuurweergave voor variabelen gebruiken"
 
 msgid "User Interface Language"
-msgstr ""
+msgstr "Taal van de gebruikersinterface"
 
 msgid "User Interface Theme"
-msgstr ""
+msgstr "Thema van de gebruikersinterface"
 
 msgid "User XML schemas"
-msgstr ""
+msgstr "Door de gebruiker gedefinieerde XML-schema's"
 
 msgid "User bundles live in the LanguageBundles folder; built-in bundles are provided by the IDE."
-msgstr ""
+msgstr "Gebruikersbundels staan in de map LanguageBundles; ingebouwde bundels worden door de IDE geleverd."
 
 msgid "View Conflicts"
-msgstr ""
+msgstr "Conflicten bekijken"
 
 msgid "Visual Studio style (MSBuild)"
-msgstr ""
+msgstr "Visual Studio-stijl (MSBuild)"
 
 msgid "Warning Level:"
-msgstr ""
+msgstr "Waarschuwingsniveau:"
 
 msgid "Warnings"
-msgstr ""
+msgstr "Waarschuwingen"
 
 msgid "Word break mode"
-msgstr ""
+msgstr "Woordafbrekingsmodus"
 
 msgid "Word wrap"
-msgstr ""
+msgstr "Woordafbreking"
 
 msgid "Words that may be reordered with the leading 'of the' (e.g. 'a list of the items') and the prefix words that trigger the reordering."
-msgstr ""
+msgstr "Woorden die met het voorvoegsel 'of the' mogen worden herschikt (bijv. 'a list of the items') en de voorvoegwoorden die de herschikking veroorzaken."
 
 msgid "Words that never take the 'the' prefix in generated summaries (e.g. 'the index' becomes 'the index' only if 'index' is not in this list)."
-msgstr ""
+msgstr "Woorden die in gegenereerde samenvattingen nooit het voorvoegsel 'the' krijgen (bijv. 'the index' blijft 'the index' alleen als 'index' niet in deze lijst staat)."
 
 msgid "Wrap the lines at 60 characters"
-msgstr ""
+msgstr "Regels afbreken na 60 tekens"
 
 msgid "_Scope:"
 msgstr ""
@@ -38155,7 +37977,7 @@ msgid "mono projects news"
 msgstr ""
 
 msgid "~/Desktop"
-msgstr ""
+msgstr "~/Desktop"
 
 msgid "ð"
 msgstr ""
@@ -38243,3 +38065,15 @@ msgstr "Maakt een Razor-weergavepagina aan."
 
 msgid "Creates a Razor View Start Page."
 msgstr "Maakt een Razor-weergave-startpagina aan."
+
+
+msgid "Edits the global ruleset file directly (same file the GTK Code Rules tab edits). Rule lines: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+msgstr "Bewerkt het globale regelsetbestand rechtstreeks (hetzelfde bestand dat het tabblad Coderegels van GTK bewerkt). Regelregels: <Rule Id=\"CA0001\" Action=\"Warning|Error|Info|None|Hidden|Default\"/>."
+
+
+msgid "UI Designer"
+msgstr "UI-ontwerper"
+
+
+msgid "Rules"
+msgstr "Regels"

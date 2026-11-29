@@ -473,6 +473,10 @@ public partial class MainWindow : Window
 				var dlg = new PreferencesDialog { WindowStartupLocation = WindowStartupLocation.CenterOwner };
 				dlg.DumpTreeForQa ();
 				dlg.ShowDialog (this);
+			} else if (qa == "--prefs-qa-all") {
+				var dlg = new PreferencesDialog { WindowStartupLocation = WindowStartupLocation.CenterOwner };
+				dlg.Opened += (_, _) => dlg.QaDumpAllPanels ();
+				dlg.ShowDialog (this);
 			} else if (qa == "--deps") {
 				// QA (pad Solution, Dependencies): dump every project's Dependencies
 				// subtree from xwtSolutionStore IN STORE ORDER (the Xwt.TreeStore has
