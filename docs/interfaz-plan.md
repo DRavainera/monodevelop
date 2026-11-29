@@ -6575,3 +6575,19 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** `msgfmt` 24/24; oráculos en es, fr, de, ja y ru con las 9 claves traducidas en el panel central; builds shell y `Main.sln` 0 errores; `--menudump` y `--activeconfig` sin regresión. **QA §18.5: APROBADO, 0 hallazgos** (`~/opencode/qa_r6_qa_report.md`).
 
 **Archivos y cierre.** 24 `main/po/*.po` + `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/NewFileDialog.axaml.cs`. Sin submódulos. Commit por nombre + commit `Docs:` por nombre; push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 2026-11-29 — M31-af Traducción completa del diálogo Preferences — CERRADO (QA PASS)
+
+**Diagnóstico y fix.** Auditoría de los 54 paneles con `--prefs-qa-all`: (A) 251 msgids sin msgstr/ausentes en los 24 catálogos; (B) nodos de grupo y secciones de addin construidos sin `GettextService.T`; (C) `ComboBoxItem` con `Content` materializado como `TextBlock` tras el layout, no cubierto por la pasada global. Fix: 262 msgids traducidos en 24 idiomas; `Group()` para grupos del árbol y traducción en `AddSection`/root; `XamlTranslation.Translate` sobre el header y el host de paneles en `ShowPanel`; oráculo `--prefs-qa-all` que vuelca los 54 paneles.
+
+**Validación.** `msgfmt` 25/25; 0 msgstr preexistentes modificados; oráculo en es/fr/de/ja/zh_CN/ru con 54/54 paneles y sin textos UI sin traducir; builds shell y `Main.sln` 0 errores; `--menudump`, `--activeconfig`, `--newfile-lang` sin regresión. **QA §18.5: 3 hallazgos → §M31-ag** (`~/opencode/qa_r7_qa_report.md`).
+
+**Archivos y cierre.** 24 `main/po/*.po` + `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/PreferencesDialog.axaml.cs`. Sin submódulos. Cierre pendiente de QA: commit por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
+
+## 2026-11-29 — M31-ag Ciclo QA R7 → R8 (fuzzy en Preferences) — CERRADO (QA PASS)
+
+**Diagnóstico y fix.** El QA R7 encontró 311 msgids objetivo con `#, fuzzy`: `msgfmt` los omite del `.mo` y los paneles se pintan en inglés. Oráculo R8 (24 idiomas): 257 msgids en 11 idiomas. Cuatro tablas nuevas cubren esos msgids; el aplicador parte de HEAD, limpia fuzzy solo en las 519 entradas objetivo, respeta traducciones válidas y activa `#~` obsoletas in place. Se descartó un primer intento que limpiaba fuzzy globalmente (diff inflado y traducciones erróneas activadas).
+
+**Validación.** `msgfmt` 25/25; 0 vacíos y 0 fuzzy objetivo; builds shell y `Main.sln` 0 errores; diff 7676/9014. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r8_qa_report.md`). Sin submódulos.
+
+**Cierre.** Commit `3700b01efe` + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.

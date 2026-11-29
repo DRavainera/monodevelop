@@ -6246,3 +6246,27 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 **Archivos tocados.** 24 `main/po/*.po` + `MonoDevelop.Startup.Avalonia/Program.cs`, `Views/MainWindow.axaml.cs` y `Views/NewFileDialog.axaml.cs`. Sin submódulos.
 
 **Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3). Push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 65. Traducción completa del diálogo Preferences panel por panel (2026-11-29)
+
+**Diagnóstico.** Auditoría del oráculo `--prefs-qa-all` (nuevo) sobre los 54 paneles seleccionables del diálogo Preferences: muchos `TextBlock`, `CheckBox` y `ComboBoxItem` se pintaban en inglés pese a tener msgid en los catálogos. Tres causas: (A) 251 msgids de UI con `msgstr ""` o ausentes en los 24 catálogos; (B) los nodos de grupo del árbol (`Build`, `SDK Locations`, `Behavior`, `IntelliSense`, `Source Analysis`, `DocFood`) y las secciones aportadas por addins se construían con `new PrefsNode(...)` directo, sin `GettextService.T`, a diferencia de `Cat`/`Leaf`; (C) los `ComboBoxItem` materializan su `Content` como `TextBlock` tras el layout, y la pasada global de `XamlTranslation` no los alcanzaba al hacerse visible un panel.
+
+**Cambios.** (1) 262 msgids traducidos en los 24 `main/po/*.po` (4748 msgstr rellenados + 12 entradas nuevas); los `.mo` se recompilaron con `msgfmt` (gitignoreados). Identificadores de datos (`/usr/bin/dotnet`, `~/Desktop`, nombres de temas `Light`/`Dark`, `C#`, `F#`, `MSBuild`, claves de configuración) se conservan. (2) `PreferencesDialog.axaml.cs`: helper `Group()` que traduce la etiqueta y preserva `SourceLabel` para los merges legacy; usado en los 6 nodos de grupo; `AddSection` y el punto raíz de addins también traducen sus etiquetas; `ShowPanel` llama a `XamlTranslation.Translate(PanelHeader)` y al host de paneles para traducir los controles que se materializan al mostrar cada panel. (3) Oráculo `--prefs-qa-all` (`QaDumpAllPanels()`) que recorre los 54 paneles y vuelca `[prefs-qa-all] id=... header='...' texts=[...] combos=[...]`; flag registrado en `Program.cs` y `MainWindow.axaml.cs`.
+
+**Validación.** `msgfmt -o /dev/null`: 25/25 `.po` válidos; 0 msgstr preexistentes modificados y 0 entradas perdidas. Oráculo en es, fr, de, ja, zh_CN y ru: 54/54 paneles volcados, sin textos de UI sin traducir (quedan solo datos/identificadores legítimos). Builds shell y `Main.sln` (`--old-gui`) 0 errores; regresiones `--menudump`, `--activeconfig` y `--newfile-lang` intactas. ~~QA §18.5: PENDIENTE~~ → ver §66.
+
+**Archivos tocados.** 24 `main/po/*.po` + `MonoDevelop.Startup.Avalonia/Program.cs`, `Views/MainWindow.axaml.cs` y `Views/PreferencesDialog.axaml.cs`. Sin submódulos.
+
+**Cierre.** Pendiente de QA: commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 66. Ciclo QA R7 → R8: limpieza de entradas fuzzy en Preferences (2026-11-29)
+
+**Hallazgo QA (3, unificados).** El Tester QA Senior detectó que 311 msgids objetivo seguían marcados `#, fuzzy` en 12 catálogos: `msgfmt` los excluye del `.mo`, por lo que el texto pintado seguía en inglés en nl/sv/da (y catálogos vecinos), incluidos encabezados de panel (`Author Information`, `Code Style`, `F# Settings`). Un primer intento de limpieza (_qa_r7_clear_fuzzy.py_) eliminó el flag en todas las entradas fuzzy del archivo (787 en `ca`), inflando el diff y activando traducciones erróneas preexistentes; se descartó.
+
+**Solución R8.** Oráculo de 24 idiomas (`qa_r8_collect.py`, salida `qa_r8_needs.json`): 257 msgids pintados en inglés en 11 idiomas (`ca`, `da`, `gl`, `hu`, `id`, `nb`, `nl`, `pt`, `sl`, `sv`, `uk`), ninguno en la tabla R7. Se generaron 4 tablas de traducción (`qa_r8_tr_G1..G4`, 519 msgids nuevos en total combinados con R7) y un aplicador idempotente (`qa_r8_apply_final.py`) que parte de `HEAD` en cada idioma, rellena msgstr vacíos, sustituye msgstr de entradas fuzzy objetivo, elimina `#, fuzzy` **solo** en esas entradas, activa entradas `#~` obsoletas en lugar de duplicarlas y regenera los 24 `.mo`. Se corrigió además un caso de msgid multilínea con `\"` que el parser inicial duplicaba.
+
+**Validación.** `msgfmt`: 25/25 `.po` válidos. 519 msgids objetivo: 0 msgstr vacíos y 0 fuzzy en 24 idiomas. Builds shell y `Main.sln` (`--old-gui`) 0 errores. Diff reducido a 7676 inserciones / 9014 borrados. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r8_qa_report.md`, oráculo 24/24 idiomas × 54 paneles, 0 defectos R7).
+
+**Archivos tocados.** 24 `main/po/*.po` + `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/PreferencesDialog.axaml.cs` + 3 docs. Sin submódulos.
+
+**Cierre.** Commit de código/catálogos `3700b01efe`, commit `Docs:` posterior, push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
