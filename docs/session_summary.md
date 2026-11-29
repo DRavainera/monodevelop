@@ -6234,3 +6234,15 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 **Archivos tocados.** 24 `main/po/*.po`, `MonoDevelop.Startup.Avalonia/Program.cs`, `Views/MainWindow.axaml.cs`, `Views/NewSolutionDialog.axaml.cs`. Sin submódulos.
 
 **Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3). Push a `origin/agents/sub-agent-senior-dev-role-report`. **Sin PRs.**
+
+## 64. Traducción de plantillas Razor/Controller de New File en los 24 idiomas (2026-11-29)
+
+**Bug.** El operador reportó que el panel central del diálogo New File (título + descripción de la plantilla) quedaba sin traducir al elegir otro elemento de la lista media. El oráculo `--newfile-lang-all` con el fixture estándar (`QaProj.sln`, proyecto C#) recorría todas las plantillas de core y salía traducido; la reproducción real ocurría con un proyecto ASP.NET Core activo, donde `RebuildCatalog` añade la categoría `ASP.NET Core` con las plantillas Razor/Controller de `NewFileAddinTemplates.cs`. Auditoría de ese archivo contra los 24 `.mo`: 9 msgids ausentes en todos los catálogos — `Controller Class`, `Razor Layout`, `Razor View`, `Razor View Imports`, `Razor View Start`, `Creates a Razor View Import Page.`, `Creates a Razor View Layout page.`, `Creates a Razor View Page.` y `Creates a Razor View Start Page.`.
+
+**Cambios.** Los 24 `main/po/*.po` (excepto `messages.po`) se actualizaron con `~/opencode/qa_r6_fill_razor.py` (parámetro opcional de tabla añadido a `~/opencode/qa_r5_patch_po.py`): 216 entradas nuevas (9 msgids × 24 idiomas), sin sobreescribir traducciones existentes. Los 24 `.mo` se recompilaron con `msgfmt` (gitignoreados; `Makefile.am` los regenera). Oráculo nuevo `--newfile-lang-all`: `QaDumpAllTemplates()` en `NewFileDialog.axaml.cs` itera todas las categorías/plantillas y vuelca `[newfile-qa-all] root=... cat=... tmpl=... title='...' desc='...'`; flag registrado en `MainWindow.axaml.cs` y `Program.cs`. Fixture ASP.NET Core en `~/opencode/qa_r6_aspnet/WebApp.sln` (`Sdk="Microsoft.NET.Sdk.Web"`).
+
+**Validación.** `msgfmt -o /dev/null` 24/24 sin errores; los 24 `.mo` traducen los 9 msgids nuevos (verificado en es, fr, de, ja, ru, zh_CN, ca, gl, nb, sv, ko, it, pt, pl, zh_TW, tr y uk). Oráculo con el fixture ASP.NET en es, fr, de, ja y ru: todas las plantillas Razor/Controller con título y descripción traducidos (`Clase controladora`, `Vista Razor`, `Diseño Razor`, `Inicio de la vista Razor`; fr `Classe de contrôleur`, `Vue Razor`; ja `コントローラー クラス`, `Razor ビュー`). Builds shell y `Main.sln` (ruta `--old-gui`) 0 errores; regresiones `--menudump` (11 menús/302 ítems) y `--activeconfig` (painted='Debug', tooltip='Configuración activa', Release persistido) intactas. **QA §18.5: VERDE, 0 hallazgos** (`~/opencode/qa_r6_qa_report.md`; logs en `~/opencode/qa_r6_qa/`).
+
+**Archivos tocados.** 24 `main/po/*.po` + `MonoDevelop.Startup.Avalonia/Program.cs`, `Views/MainWindow.axaml.cs` y `Views/NewFileDialog.axaml.cs`. Sin submódulos.
+
+**Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3). Push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.

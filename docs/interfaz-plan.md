@@ -6565,3 +6565,13 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** `msgfmt` 24/24; `git diff --check` limpio; 0 duplicados; 96/96 plantillas con título y descripción traducidos en es, fr, de, ja, zh_CN y ru; categorías sin traducir, como en GTK. Builds shell y `Main.sln` 0 errores; `--menudump`, `--activeconfig`, `--deps`, `--newfile-lang` sin regresión. **QA §18.5: APROBADO, 0 hallazgos** (`~/opencode/qa_r5_qa_report.md`). Nota: colisión de MSBuild con la instancia del operador en el primer build de `Main.sln`; resuelto en modo serial sin tocar dicha instancia.
 
 **Archivos y cierre.** 24 `main/po/*.po` + `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/NewSolutionDialog.axaml.cs`. Sin submódulos. Commit por nombre + commit `Docs:` por nombre; push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 2026-11-29 — M31-ae Plantillas Razor/Controller de New File traducidas en 24 idiomas — CERRADO (QA VERDE, 0 hallazgos)
+
+**Bug y causa.** El texto central de New File (título + descripción) quedaba en inglés al seleccionar otra plantilla de la lista media, pero solo con un proyecto ASP.NET Core abierto: las plantillas Razor/Controller de `NewFileAddinTemplates.cs` tenían 9 msgids ausentes en los 24 catálogos (`Controller Class`, `Razor Layout`, `Razor View`, `Razor View Imports`, `Razor View Start` y cuatro descripciones `Creates a Razor View ... Page.`). Con el fixture C# el oráculo `--newfile-lang-all` no las alcanzaba, por eso el bug parecía no reproducible.
+
+**Fix.** 216 entradas nuevas en los 24 `main/po/*.po` (9 msgids × 24 idiomas) vía `~/opencode/qa_r6_fill_razor.py` reutilizando el parser de `qa_r5_patch_po.py` (ahora con parámetro `table=None`); 24 `.mo` recompilados con `msgfmt`. Oráculo `--newfile-lang-all` en `NewFileDialog.QaDumpAllTemplates()` + flag en `Program.cs`/`MainWindow.axaml.cs`; fixture ASP.NET Core `~/opencode/qa_r6_aspnet/WebApp.sln`.
+
+**Validación.** `msgfmt` 24/24; oráculos en es, fr, de, ja y ru con las 9 claves traducidas en el panel central; builds shell y `Main.sln` 0 errores; `--menudump` y `--activeconfig` sin regresión. **QA §18.5: APROBADO, 0 hallazgos** (`~/opencode/qa_r6_qa_report.md`).
+
+**Archivos y cierre.** 24 `main/po/*.po` + `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/NewFileDialog.axaml.cs`. Sin submódulos. Commit por nombre + commit `Docs:` por nombre; push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
