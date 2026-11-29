@@ -29727,3 +29727,30 @@ msgstr "Samouczek F#"
 
 msgid "Unit Test Project"
 msgstr "Projekt testów jednostkowych"
+
+msgid "Controller Class"
+msgstr "Klasa kontrolera"
+
+msgid "Razor Layout"
+msgstr "Układ Razor"
+
+msgid "Razor View"
+msgstr "Widok Razor"
+
+msgid "Razor View Imports"
+msgstr "Importy widoku Razor"
+
+msgid "Razor View Start"
+msgstr "Uruchomienie widoku Razor"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Tworzy stronę importów widoku Razor."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Tworzy stronę układu widoku Razor."
+
+msgid "Creates a Razor View Page."
+msgstr "Tworzy stronę widoku Razor."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Tworzy stronę uruchomienia widoku Razor."

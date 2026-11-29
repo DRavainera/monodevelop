@@ -29442,3 +29442,30 @@ msgstr "F# 자습서"
 
 msgid "Unit Test Project"
 msgstr "단위 테스트 프로젝트"
+
+msgid "Controller Class"
+msgstr "컨트롤러 클래스"
+
+msgid "Razor Layout"
+msgstr "Razor 레이아웃"
+
+msgid "Razor View"
+msgstr "Razor 보기"
+
+msgid "Razor View Imports"
+msgstr "Razor 보기 가져오기"
+
+msgid "Razor View Start"
+msgstr "Razor 보기 시작"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Razor 보기 가져오기 페이지를 만듭니다."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Razor 보기 레이아웃 페이지를 만듭니다."
+
+msgid "Creates a Razor View Page."
+msgstr "Razor 보기 페이지를 만듭니다."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Razor 보기 시작 페이지를 만듭니다."

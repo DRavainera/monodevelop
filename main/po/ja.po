@@ -29630,3 +29630,30 @@ msgstr "F# チュートリアル"
 
 msgid "Unit Test Project"
 msgstr "単体テスト プロジェクト"
+
+msgid "Controller Class"
+msgstr "コントローラー クラス"
+
+msgid "Razor Layout"
+msgstr "Razor レイアウト"
+
+msgid "Razor View"
+msgstr "Razor ビュー"
+
+msgid "Razor View Imports"
+msgstr "Razor ビュー インポート"
+
+msgid "Razor View Start"
+msgstr "Razor ビュー スタート"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Razor ビュー インポート ページを作成します。"
+
+msgid "Creates a Razor View Layout page."
+msgstr "Razor ビュー レイアウト ページを作成します。"
+
+msgid "Creates a Razor View Page."
+msgstr "Razor ビュー ページを作成します。"
+
+msgid "Creates a Razor View Start Page."
+msgstr "Razor ビュー スタート ページを作成します。"

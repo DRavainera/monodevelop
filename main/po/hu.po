@@ -38398,3 +38398,30 @@ msgstr "F# oktatóanyag"
 
 msgid "Unit Test Project"
 msgstr "Egységteszt projekt"
+
+msgid "Controller Class"
+msgstr "Vezérlő osztály"
+
+msgid "Razor Layout"
+msgstr "Razor elrendezés"
+
+msgid "Razor View"
+msgstr "Razor nézet"
+
+msgid "Razor View Imports"
+msgstr "Razor nézet importjai"
+
+msgid "Razor View Start"
+msgstr "Razor nézet indítása"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Razor nézetimport oldalt hoz létre."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Razor nézetelrendezés oldalt hoz létre."
+
+msgid "Creates a Razor View Page."
+msgstr "Razor nézetoldalt hoz létre."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Razor nézetindító oldalt hoz létre."

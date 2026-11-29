@@ -29964,3 +29964,30 @@ msgstr "F#-Tutorial"
 
 msgid "Unit Test Project"
 msgstr "Komponententestprojekt"
+
+msgid "Controller Class"
+msgstr "Controller-Klasse"
+
+msgid "Razor Layout"
+msgstr "Razor-Layout"
+
+msgid "Razor View"
+msgstr "Razor-Ansicht"
+
+msgid "Razor View Imports"
+msgstr "Razor-Ansichtsimports"
+
+msgid "Razor View Start"
+msgstr "Razor-Ansichtsstart"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Erstellt eine Razor-Ansichtsimportseite."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Erstellt eine Razor-Ansichtslayoutseite."
+
+msgid "Creates a Razor View Page."
+msgstr "Erstellt eine Razor-Ansichtsseite."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Erstellt eine Razor-Ansichtsstartseite."

@@ -1174,6 +1174,29 @@ type Test() =
 		Close ();
 	}
 
+	/// <summary>QA: walks every category/template and dumps the painted title
+	/// and description, so untranslated template strings are easy to spot.</summary>
+	public void QaDumpAllTemplates ()
+	{
+		foreach (var root in languageRoots ()) {
+			var categories = new List<NewFileCategory> ();
+			void Collect (NewFileCategory c) { categories.Add (c); foreach (var ch in c.Children) Collect (ch); }
+			Collect (root);
+			foreach (var cat in categories) {
+				if (cat.Templates.Count == 0)
+					continue;
+				CategoryTree.SelectedItem = cat;
+				Avalonia.Threading.Dispatcher.UIThread.RunJobs ();
+				foreach (var tmpl in cat.Templates) {
+					TemplateList.SelectedItem = tmpl;
+					Avalonia.Threading.Dispatcher.UIThread.RunJobs ();
+					MainWindow.Instance?.Output ($"[newfile-qa-all] root={root.Name} cat={cat.Name} tmpl={tmpl.Id} title='{TemplateTitle.Text}' desc='{TemplateDescription.Text}'");
+				}
+			}
+		}
+		Close ();
+	}
+
 	/// <summary>QA: dumps every painted string in the dialog (title, labels,
 	/// buttons, checkboxes and list items) so missing catalog entries are visible.</summary>
 	internal void DumpAllUiText (string tag)

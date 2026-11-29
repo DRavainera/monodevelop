@@ -36563,3 +36563,30 @@ msgstr "Навчальний посібник F#"
 
 msgid "Unit Test Project"
 msgstr "Проєкт модульних тестів"
+
+msgid "Controller Class"
+msgstr "Клас контролера"
+
+msgid "Razor Layout"
+msgstr "Макет Razor"
+
+msgid "Razor View"
+msgstr "Подання Razor"
+
+msgid "Razor View Imports"
+msgstr "Імпорти подання Razor"
+
+msgid "Razor View Start"
+msgstr "Запуск подання Razor"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Створює сторінку імпорту подання Razor."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Створює сторінку макету подання Razor."
+
+msgid "Creates a Razor View Page."
+msgstr "Створює сторінку подання Razor."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Створює сторінку запуску подання Razor."

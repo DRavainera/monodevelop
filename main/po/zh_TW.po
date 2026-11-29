@@ -28896,3 +28896,30 @@ msgstr "F# 教學課程"
 
 msgid "Unit Test Project"
 msgstr "單元測試專案"
+
+msgid "Controller Class"
+msgstr "控制器類別"
+
+msgid "Razor Layout"
+msgstr "Razor 版面配置"
+
+msgid "Razor View"
+msgstr "Razor 檢視"
+
+msgid "Razor View Imports"
+msgstr "Razor 檢視匯入"
+
+msgid "Razor View Start"
+msgstr "Razor 檢視啟動"
+
+msgid "Creates a Razor View Import Page."
+msgstr "建立 Razor 檢視匯入頁面"
+
+msgid "Creates a Razor View Layout page."
+msgstr "建立 Razor 檢視版面配置頁面"
+
+msgid "Creates a Razor View Page."
+msgstr "建立 Razor 檢視頁面"
+
+msgid "Creates a Razor View Start Page."
+msgstr "建立 Razor 檢視啟動頁面"

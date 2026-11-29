@@ -38216,3 +38216,30 @@ msgstr "F#-zelfstudie"
 
 msgid "Unit Test Project"
 msgstr "Eenheidstestproject"
+
+msgid "Controller Class"
+msgstr "Controller-klasse"
+
+msgid "Razor Layout"
+msgstr "Razor-indeling"
+
+msgid "Razor View"
+msgstr "Razor-weergave"
+
+msgid "Razor View Imports"
+msgstr "Razor-weergave-imports"
+
+msgid "Razor View Start"
+msgstr "Razor-weergave-start"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Maakt een Razor-weergave-importpagina aan."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Maakt een Razor-weergave-layoutpagina aan."
+
+msgid "Creates a Razor View Page."
+msgstr "Maakt een Razor-weergavepagina aan."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Maakt een Razor-weergave-startpagina aan."

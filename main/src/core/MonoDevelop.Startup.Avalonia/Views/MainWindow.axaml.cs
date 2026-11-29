@@ -1368,6 +1368,13 @@ public partial class MainWindow : Window
 					dlg.Opened += (_, _) => dlg.QaSwitchAndDump ("EmptyFSharpSource");
 					_ = dlg.ShowDialog (this);
 				});
+			} else if (qa == "--newfile-lang-all") {
+				_ = Avalonia.Threading.Dispatcher.UIThread.InvokeAsync (() => {
+					var activeProj = ResolveActiveProject ();
+					var dlg = new NewFileDialog (GetSolutionProjectPaths (), activeProj);
+					dlg.Opened += (_, _) => dlg.QaDumpAllTemplates ();
+					_ = dlg.ShowDialog (this);
+				});
 			} else if (qa == "--newfile-visual") {
 				// QA: abre el diálogo New File (free mode) con una template
 				// preseleccionada y LO DEJA ABIERTO (ShowDialog modal bloquea) para

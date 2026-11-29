@@ -29502,3 +29502,30 @@ msgstr "Kurz F#"
 
 msgid "Unit Test Project"
 msgstr "Projekt jednotkových testů"
+
+msgid "Controller Class"
+msgstr "Třída kontroléru"
+
+msgid "Razor Layout"
+msgstr "Rozvržení Razor"
+
+msgid "Razor View"
+msgstr "Zobrazení Razor"
+
+msgid "Razor View Imports"
+msgstr "Importy zobrazení Razor"
+
+msgid "Razor View Start"
+msgstr "Spuštění zobrazení Razor"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Vytvoří stránku importů zobrazení Razor."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Vytvoří stránku rozvržení zobrazení Razor."
+
+msgid "Creates a Razor View Page."
+msgstr "Vytvoří stránku zobrazení Razor."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Vytvoří stránku spuštění zobrazení Razor."

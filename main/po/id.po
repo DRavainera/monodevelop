@@ -38511,3 +38511,30 @@ msgstr "Tutorial F#"
 
 msgid "Unit Test Project"
 msgstr "Proyek uji unit"
+
+msgid "Controller Class"
+msgstr "Kelas Controller"
+
+msgid "Razor Layout"
+msgstr "Tata letak Razor"
+
+msgid "Razor View"
+msgstr "Tampilan Razor"
+
+msgid "Razor View Imports"
+msgstr "Impor Tampilan Razor"
+
+msgid "Razor View Start"
+msgstr "Mulai Tampilan Razor"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Membuat halaman impor tampilan Razor."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Membuat halaman tata letak tampilan Razor."
+
+msgid "Creates a Razor View Page."
+msgstr "Membuat halaman tampilan Razor."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Membuat halaman mulai tampilan Razor."

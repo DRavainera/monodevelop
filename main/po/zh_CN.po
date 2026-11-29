@@ -29053,3 +29053,30 @@ msgstr "F# 教程"
 
 msgid "Unit Test Project"
 msgstr "单元测试项目"
+
+msgid "Controller Class"
+msgstr "控制器类"
+
+msgid "Razor Layout"
+msgstr "Razor 布局"
+
+msgid "Razor View"
+msgstr "Razor 视图"
+
+msgid "Razor View Imports"
+msgstr "Razor 视图导入"
+
+msgid "Razor View Start"
+msgstr "Razor 视图启动"
+
+msgid "Creates a Razor View Import Page."
+msgstr "创建 Razor 视图导入页"
+
+msgid "Creates a Razor View Layout page."
+msgstr "创建 Razor 视图布局页"
+
+msgid "Creates a Razor View Page."
+msgstr "创建 Razor 视图页"
+
+msgid "Creates a Razor View Start Page."
+msgstr "创建 Razor 视图启动页"

@@ -37234,3 +37234,30 @@ msgstr "F#-handledning"
 
 msgid "Unit Test Project"
 msgstr "Enhetstestprojekt"
+
+msgid "Controller Class"
+msgstr "Kontrollklass"
+
+msgid "Razor Layout"
+msgstr "Razor-layout"
+
+msgid "Razor View"
+msgstr "Razor-vy"
+
+msgid "Razor View Imports"
+msgstr "Razor-vyimporter"
+
+msgid "Razor View Start"
+msgstr "Razor-vystart"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Skapar en Razor-vyimportsida."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Skapar en Razor-vylayoutsida."
+
+msgid "Creates a Razor View Page."
+msgstr "Skapar en Razor-vysida."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Skapar en Razor-vystartsida."

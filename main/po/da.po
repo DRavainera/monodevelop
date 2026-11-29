@@ -38017,3 +38017,30 @@ msgstr "F#-vejledning"
 
 msgid "Unit Test Project"
 msgstr "Enhedstestprojekt"
+
+msgid "Controller Class"
+msgstr "Controller-klasse"
+
+msgid "Razor Layout"
+msgstr "Razor-layout"
+
+msgid "Razor View"
+msgstr "Razor-visning"
+
+msgid "Razor View Imports"
+msgstr "Razor-visningsimports"
+
+msgid "Razor View Start"
+msgstr "Razor-visningsstart"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Opretter en Razor-visningsimportside."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Opretter en Razor-visningslayoutside."
+
+msgid "Creates a Razor View Page."
+msgstr "Opretter en Razor-visningsside."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Opretter en Razor-visningsstartside."

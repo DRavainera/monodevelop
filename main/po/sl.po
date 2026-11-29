@@ -37625,3 +37625,30 @@ msgstr "Vadnik po F#"
 
 msgid "Unit Test Project"
 msgstr "Projekt enotnih testov"
+
+msgid "Controller Class"
+msgstr "Razred kontrolerja"
+
+msgid "Razor Layout"
+msgstr "Razor postavitev"
+
+msgid "Razor View"
+msgstr "Razor pogled"
+
+msgid "Razor View Imports"
+msgstr "Uvozi Razor pogleda"
+
+msgid "Razor View Start"
+msgstr "Zagon Razor pogleda"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Ustvari stran uvoza Razor pogleda."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Ustvari stran postavitve Razor pogleda."
+
+msgid "Creates a Razor View Page."
+msgstr "Ustvari stran Razor pogleda."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Ustvari stran zagona Razor pogleda."

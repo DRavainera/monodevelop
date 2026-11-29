@@ -29672,3 +29672,30 @@ msgstr "Учебник по F#"
 
 msgid "Unit Test Project"
 msgstr "Проект модульных тестов"
+
+msgid "Controller Class"
+msgstr "Класс контроллера"
+
+msgid "Razor Layout"
+msgstr "Макет Razor"
+
+msgid "Razor View"
+msgstr "Представление Razor"
+
+msgid "Razor View Imports"
+msgstr "Импорты представления Razor"
+
+msgid "Razor View Start"
+msgstr "Запуск представления Razor"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Создает страницу импорта представления Razor."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Создает страницу макета представления Razor."
+
+msgid "Creates a Razor View Page."
+msgstr "Создает страницу представления Razor."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Создает страницу запуска представления Razor."

@@ -29543,3 +29543,30 @@ msgstr "F# eğitimi"
 
 msgid "Unit Test Project"
 msgstr "Birim testi projesi"
+
+msgid "Controller Class"
+msgstr "Denetleyici sınıfı"
+
+msgid "Razor Layout"
+msgstr "Razor düzeni"
+
+msgid "Razor View"
+msgstr "Razor görünümü"
+
+msgid "Razor View Imports"
+msgstr "Razor görünüm içe aktarımları"
+
+msgid "Razor View Start"
+msgstr "Razor görünüm başlangıcı"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Bir Razor görünüm içe aktarma sayfası oluşturur."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Bir Razor görünüm düzeni sayfası oluşturur."
+
+msgid "Creates a Razor View Page."
+msgstr "Bir Razor görünüm sayfası oluşturur."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Bir Razor görünüm başlangıç sayfası oluşturur."

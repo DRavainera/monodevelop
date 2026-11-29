@@ -36441,3 +36441,30 @@ msgstr "Tutorial de F#"
 
 msgid "Unit Test Project"
 msgstr "Projecte de prova unitària"
+
+msgid "Controller Class"
+msgstr "Classe controladora"
+
+msgid "Razor Layout"
+msgstr "Disseny Razor"
+
+msgid "Razor View"
+msgstr "Vista Razor"
+
+msgid "Razor View Imports"
+msgstr "Importacions de la vista Razor"
+
+msgid "Razor View Start"
+msgstr "Inici de la vista Razor"
+
+msgid "Creates a Razor View Import Page."
+msgstr "Crea una pàgina d’importació de vista Razor."
+
+msgid "Creates a Razor View Layout page."
+msgstr "Crea una pàgina de disseny de vista Razor."
+
+msgid "Creates a Razor View Page."
+msgstr "Crea una pàgina de vista Razor."
+
+msgid "Creates a Razor View Start Page."
+msgstr "Crea una pàgina d’inici de vista Razor."
