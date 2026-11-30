@@ -30170,3 +30170,59 @@ msgstr "Installazione di {0}…"
 
 msgid "Install failed: {0}"
 msgstr "Installazione non riuscita: {0}"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Task List"
+msgstr "Attività"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add-in Commands"
+msgstr "Comandi"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "List Solution Files"
+msgstr "File di soluzione"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add Translation..."
+msgstr "Aggiungi traduzione..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Scan for Translations"
+msgstr "Cerca traduzioni"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Update Translation"
+msgstr "Aggiorna traduzione"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Update Translations"
+msgstr "Aggiorna traduzione"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add NuGet Packages..."
+msgstr "Aggiungi pacchetti NuGet..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Manage NuGet Packages..."
+msgstr "Gestisci pacchetti NuGet..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "RegEx Toolkit"
+msgstr "Toolkit per espressioni regolari"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Retarget"
+msgstr "Ridestina pacchetto"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Restore"
+msgstr "Ripristina"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "External Terminal"
+msgstr ""
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Stop Session Recorder"
+msgstr ""

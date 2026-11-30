@@ -5246,7 +5246,7 @@ public partial class MainWindow : Window
 			("external", "External Terminal"),
 		};
 		foreach (var (id, label) in modes) {
-			var mi = new MenuItem { Header = label, Tag = id };
+			var mi = new MenuItem { Header = MonoDevelop.Ide.Services.GettextService.T (label), Tag = id };
 			mi.Click += (_, _) => {
 				MonoDevelop.Ide.Services.SettingsStore.SetString ("MonoDevelop.Ide.RunWithMode", (string)mi.Tag!);
 				Output ("[runwith] mode = " + ((string)mi.Tag! is { Length: > 0 } m ? m : "(Default)"));
@@ -12092,7 +12092,9 @@ public partial class MainWindow : Window
 	void SetSessionRecorderMenuLabel (bool recording)
 	{
 		if (FindCommandItem ("MonoDevelop.Ide.Commands.ToolCommands.ToggleSessionRecorder") is { } item)
-			item.Header = recording ? "Stop Session Recorder" : "Start Session Recorder";
+			item.Header = recording
+				? MonoDevelop.Ide.Services.GettextService.T ("Stop Session Recorder")
+				: MonoDevelop.Ide.Services.GettextService.T ("Start Session Recorder");
 	}
 
 	// MenuBuilder tags every built MenuItem with its command id.

@@ -38439,3 +38439,59 @@ msgstr "Menginstal {0}…"
 
 msgid "Install failed: {0}"
 msgstr "Penginstalan gagal: {0}"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Task List"
+msgstr "Tugas"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add-in Commands"
+msgstr "Perintah"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "List Solution Files"
+msgstr "Nama file Solusi"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add Translation..."
+msgstr "Tambah Translasi..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Scan for Translations"
+msgstr "Komentar untuk Translator"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Update Translation"
+msgstr "Update Translasi"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Update Translations"
+msgstr "Update Translasi"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add NuGet Packages..."
+msgstr "Tambahkan Paket..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Manage NuGet Packages..."
+msgstr "Buat Paket"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "RegEx Toolkit"
+msgstr "Regular Expression Toolkit"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Retarget"
+msgstr "Buat Paket"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Restore"
+msgstr "Sumber"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "External Terminal"
+msgstr ""
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Stop Session Recorder"
+msgstr ""

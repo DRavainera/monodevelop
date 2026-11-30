@@ -29645,3 +29645,59 @@ msgstr "{0} yükleniyor…"
 
 msgid "Install failed: {0}"
 msgstr "Yükleme başarısız: {0}"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Task List"
+msgstr "Görevler"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add-in Commands"
+msgstr "Komutlar"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "List Solution Files"
+msgstr "Çözüm Dosyaları"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add Translation..."
+msgstr "Çeviri Ekle..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Scan for Translations"
+msgstr "Çevirileri Tara"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Update Translation"
+msgstr "Çevirileri Güncelleştir"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Update Translations"
+msgstr "Çevirileri Güncelleştir"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Add NuGet Packages..."
+msgstr "NuGet Paketleri Ekle..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Manage NuGet Packages..."
+msgstr "NuGet Paketlerini Yönet..."
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "RegEx Toolkit"
+msgstr "Normal İfadeler Araç Seti"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Retarget"
+msgstr "Paketi Yeniden Hedeflendir"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Restore"
+msgstr "Geri Yükle"
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "External Terminal"
+msgstr ""
+
+#: ../../src/core/MonoDevelop.Startup.Avalonia/Views/MenuService.cs
+msgid "Stop Session Recorder"
+msgstr ""

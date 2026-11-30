@@ -133,14 +133,28 @@ public static class GettextService
 			yield return value [..underscore]; // base language (zh, pt)
 	}
 
-	/// <summary>Translates msgid with the loaded catalog (returns msgid if missing).</summary>
+	/// <summary>Translates msgid with the loaded catalog (returns msgid if missing).
+	/// Menu labels carry legacy "_X" mnemonics in positions that often differ from
+	/// the msgid registered by the GTK add-in manifest ("Ste_p Over" vs "Step Over",
+	/// or "Add Translation..." vs "_Add Translation..."), so mnemonic variants are
+	/// attempted as a fallback, as the legacy ContextMenuItem.SanitizeMnemonics does.</summary>
 	public static string T (string msgid)
 	{
 		if (string.IsNullOrEmpty (msgid))
 			return msgid;
 		if (catalog is null)
 			return msgid;
-		return catalog.TryGetValue (msgid, out var s) && s.Length > 0 ? s : msgid;
+		if (catalog.TryGetValue (msgid, out var s) && s.Length > 0)
+			return s;
+		// Legacy catalogs register most labels with a leading mnemonic ("_Save").
+		// The Avalonia shell passes the same label without it, so try that form.
+		if (msgid.IndexOf ('_') < 0 && catalog.TryGetValue ("_" + msgid, out s) && s.Length > 0)
+			return s;
+		// Some labels carry an internal mnemonic ("Ste_p Over") while the catalog
+		// registers the plain form ("Step Over").
+		if (msgid.IndexOf ('_') >= 0 && catalog.TryGetValue (msgid.Replace ("_", ""), out s) && s.Length > 0)
+			return s;
+		return msgid;
 	}
 
 	/// <summary>Translates msgid and formats it with the given arguments.</summary>

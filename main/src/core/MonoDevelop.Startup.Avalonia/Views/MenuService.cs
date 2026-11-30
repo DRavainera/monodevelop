@@ -104,6 +104,9 @@ public static class MenuService
 		foreach (var e in entries) {
 			if (e.Children.Count > 0)
 				Translate (e.Children);
+			// e.Label carries a legacy "_X" mnemonic, sometimes at a different
+			// position than the catalog msgid ("Ste_p Over" vs "Step Over").
+			// The catalog translation already has its own mnemonic, so use it as-is.
 			e.Label = GettextService.T (e.Label);
 		}
 	}
