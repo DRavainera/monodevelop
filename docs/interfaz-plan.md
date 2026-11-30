@@ -6623,3 +6623,11 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** Builds Debug 0 errores en `net10.0`, `net10.0-windows` y `MonoDevelop.Ide` (`--old-gui`). Oráculo `~/opencode/policies_qa_all.sh`: `DONE=True`, sin excepciones, `sections=Common,Build,Run,DefaultDotNetNamingPolicies,CodeFormattingPolicies,DefaultStandardHeader,DefaultChangeLogIntegration,VersionControlGeneral`, `policies=4`, `attrs>0/children>0` en los 5 paneles. **QA §18.5: PASS 0 hallazgos** (`~/opencode/policies_qa_run_a.txt`, `~/opencode/policies_qa_run_b.txt`; md5 idéntico, `DONE=True`, sin excepciones).
 
 **Archivos y cierre.** `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/PreferencesDialog.axaml.cs` y 15 archivos nuevos en `Views/`. Sin submódulos. Commit de código por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
+
+## 2026-11-30 — M34 Correcciones al diálogo Directivas/Policies — EN CURSO (QA)
+
+**Cambios.** Root del diálogo convertido en `Grid Auto,*,Auto` para anclar Aceptar/Cancelar abajo; árbol reducido a las 5 hojas reales del manifiesto (sin Common/Build/Run); preview de namespaces, filas por MIME type con persistencia `scope`, y lectura/escritura de atributos en `CommitMessageStyle`/`MessageStyle`. Iconos `md-prefs-*` en árbol y header mediante `Image` + `IconService.GetImage`, patrón idéntico al de `PreferencesDialog` y sin Mono.Addins.
+
+**Validación.** Builds Debug 0 errores en net10.0 y net10.0-windows; oráculo `--policies-qa-all` dos veces idéntico con `sections` de 5 hojas, `icons` True ×5, `panel-buttons bottom-grid=True icon=True mime-rows=4`, `DONE=True`, sin excepciones. **QA §18.5: PASS 0 hallazgos** (`~/opencode/policies_qa_final_a.log`, `~/opencode/policies_qa_final_b.log`; md5 idéntico, `DONE=True`, sin excepciones).
+
+**Archivos y cierre.** `Views/PoliciesDialog.axaml`, `Views/PoliciesDialog.axaml.cs`, `Views/PolicySetModel.cs`. Sin submódulos. Commit de código por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.

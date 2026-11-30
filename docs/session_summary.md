@@ -6314,3 +6314,15 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 **Archivos tocados.** `MonoDevelop.Startup.Avalonia/Program.cs`, `Views/MainWindow.axaml.cs`, `Views/PreferencesDialog.axaml.cs` y 15 archivos nuevos en `Views/` (XAML + code-behind de los diálogos, `PolicySetModel.cs`, `QAFlags.cs`). Sin submódulos.
 
 **Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 71. Correcciones al diálogo Directivas/Policies (2026-11-30)
+
+**Objetivo.** Corregir los defectos de UI e implementación del port anterior: botones Aceptar/Cancelar abajo, árbol sin Common/Compilación/Ejecución, paneles y subpaneles de Código fuente y Control de versiones completos, e iconos en el diálogo.
+
+**Cambios.** El root de `PoliciesDialog.axaml` pasa de `DockPanel` a `Grid` con filas `Auto,*,Auto`: la fila inferior ancla los botones de forma fiable (el viejo `Border Dock=Bottom` era el último hijo de un `DockPanel LastChildFill=True`, por lo que se expandía). Se eliminan los nodos sintéticos `Common/Build/Run`, que no existen en el diálogo GTK y no tenían implementación real. Se añaden: vista previa del árbol de namespaces en .NET Naming; filas editables por MIME type en Code Formatting con selección de conjunto/personalizado y persistencia en elementos con `scope`; lectura/escritura de atributos en `CommitMessageStyle` y `MessageStyle` (además de elementos) y normalización de atributos heredados. Los `TreeViewItem` y el encabezado usan `Image` + `IconService.GetImage` con los stocks `md-prefs-*` del manifiesto, igual que `PreferencesDialog`, disponibles sin Mono.Addins. El oráculo QA vuelca ahora `icons`, `panel-buttons` y `mime-rows`.
+
+**Validación.** Builds Debug 0 errores en `net10.0` y `net10.0-windows`. Oráculo `--policies-qa-all` dos veces idéntico: `sections=DefaultDotNetNamingPolicies,CodeFormattingPolicies,DefaultStandardHeader,DefaultChangeLogIntegration,VersionControlGeneral`, 5 iconos resueltos, `panel-buttons bottom-grid=True icon=True mime-rows=4`, 5 paneles con `attrs/children >0`, `DONE=True`, sin excepciones. **QA §18.5: PASS 0 hallazgos** (`~/opencode/policies_qa_final_a.log`, `~/opencode/policies_qa_final_b.log`; md5 idéntico, `DONE=True`, sin excepciones).
+
+**Archivos tocados.** `Views/PoliciesDialog.axaml`, `Views/PoliciesDialog.axaml.cs`, `Views/PolicySetModel.cs`. Sin submódulos.
+
+**Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
