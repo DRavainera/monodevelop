@@ -6599,3 +6599,11 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** `msgfmt` 25/25, build shell 0 errores, oráculo en es/fr/ja/nl/da con el panel traducido. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r9_qa_report.md`); `hu/(Default)` corregido tras el informe. Sin submódulos.
 
 **Cierre.** Commit `9cf2e44743` + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
+
+## 2026-11-30 — M32 Traducción del diálogo Add-in Manager — EN CURSO (QA revalidando)
+
+**Diagnóstico y fix.** El diálogo Add-in Manager pintaba en inglés las cadenas generadas en C# (cabeceras, estados, Marketplace, versión/autor, desinstalación e instalación) y 21 msgids de UI vacíos o fuzzy en 11 catálogos. `BuildTree` reconstruía las categorías sin gettext y perdía la traducción al seleccionar un add-in. Fix: `GettextService.T/N` en los textos dinámicos, traducción del `Header` de categorías (datos `Tag.Name` intactos), flag `--addins-qa-all` con `QaDumpAll()` (4 estados), y 24 `.po` completados: 17 msgids nuevos, 133 rellenos, 104 correcciones fuzzy y 27 restauraciones; plurales, título y `Uninstall` en id/uk corregidos en la segunda pasada.
+
+**Validación.** `msgfmt` 25/25; oráculo en 12 idiomas sin UI inglesa salvo categorías de manifiesto; builds shell y `Main.sln` 0 errores; regresiones prefs/menu/addins `fatal=0`. **QA §18.5: 5 hallazgos en R1 + 1 en R2 (plurales zh con `nplurals=1`), todos corregidos; PASS 0 hallazgos en R3 (`~/opencode/qa_addins_i18n_report_v3.md`). Sin submódulos.
+
+**Cierre.** Commit de código/catálogos por nombre + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.

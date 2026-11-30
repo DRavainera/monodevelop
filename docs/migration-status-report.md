@@ -3727,3 +3727,7 @@ El QA R7 reportó 3 hallazgos (unificados): 311 msgids objetivo con `#, fuzzy` e
 ### Panel Projects > .NET Runtimes traducido (2026-11-29) — EN CURSO
 
 El operador detectó texto en inglés en `LoadRuntimesPanel()` (cadenas compuestas en C# fuera de catálogo, invisibles para el oráculo R8). Fix: `GettextService.T` en `(Default)`, `(running)`, `MonoDevelop is currently running on {0}.` y `an unknown runtime`; 3 msgids nuevos en 24 idiomas y corrección de `(Default)` en 8 catálogos. `msgfmt` 25/25, build shell 0 errores, panel verificado en es/fr/ja/nl/da. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r9_qa_report.md`); `hu/(Default)` corregido tras el informe. Sin submódulos.
+
+### Diálogo Add-in Manager totalmente traducido (2026-11-30) — EN CURSO (QA revalidando)
+
+Las cadenas compuestas en C# del Add-in Manager no pasaban por gettext y 21 msgids de UI estaban vacíos/fuzzy en 11 catálogos; `BuildTree` además perdía la traducción de categorías al reconstruir el árbol. Fix: `GettextService.T/N` en los textos dinámicos, `Header` de categorías traducido, oráculo `--addins-qa-all`, 17 msgids nuevos + 133 rellenos + 104 correcciones fuzzy en 24 `.po`, con arreglo de plurales, título en 9 idiomas y `Uninstall` en id/uk. Verificado: `msgfmt` 25/25, oráculo en 12 idiomas, builds shell/GTK 0 errores, regresiones `fatal=0`. **QA §18.5: 6 hallazgos corregidos (R1: 5; R2: 1 estructural en plurales zh); PASS 0 hallazgos en R3 (`~/opencode/qa_addins_i18n_report_v3.md`). Sin submódulos.
