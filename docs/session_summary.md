@@ -6299,8 +6299,18 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 
 **Cambios.** (1) `GettextService.T` busca ahora tres variantes: la cadena exacta, con `_` delante y sin mnemónicos internos. (2) `MenuService.Translate` y las asignaciones dinámicas `FillRunWithMenu`/`SetSessionRecorderMenuLabel` pasan por `T`. (3) 14 msgids nuevos en los 24 `main/po/*.po`, reutilizando traducciones de variantes con mnemónico cuando existían y añadiendo traducción española para los casos nuevos; `messages.po` intacto por ser plantilla maestra. Los `.mo` se regeneraron con `msgfmt`.
 
-**Validación.** Build Debug 0 errores (advertencias NETSDK1206 conocidas); oráculo `--menuruntime` en es/fr/de/ja sin las 16 etiquetas en inglés; regresiones `addins_qa_regressions.sh` con `fatal=0`. **QA §18.5: 1 hallazgo (H1: `Add NuGet Packages...` y `Retarget` con msgstr vacío en fr/de/ja) corregido desde alias `Add NuGet _Packages...` y `Retarget Package`; PASS 0 hallazgos en la revalidación.**
-
-**Archivos tocados.** 24 `main/po/*.po` + `GettextService.cs`, `Views/MenuService.cs` y `Views/MainWindow.axaml.cs`. Sin submódulos.
-
 **Cierre.** Commit de código/catálogos por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 70. Port completo del diálogo Directivas/Policies a Avalonia (2026-11-30)
+
+**Objetivo.** Portar a la shell Avalonia el subsistema de directivas, no traducirlo: el editor global de conjuntos y los cuatro diálogos auxiliares (`ApplyPolicyDialog`, `ExportProjectPolicyDialog`, `NewPolicySetDialog`, `ImportProjectPolicyDialog`), con el cuerpo `OptionsDialog` completo (árbol de secciones y paneles de General, Build, Run, Source Code, Version Control y ChangeLog), los comandos `DefaultPolicies`/`ApplyPolicy`/`ExportPolicy` y un flag QA determinista.
+
+**Diagnóstico.** El editor GTK `DefaultPolicyOptionsDialog` usa `PolicyService`/`PolicySet` de `MonoDevelop.Core`, que exigen el motor Mono.Addins; la shell Avalonia no lo inicializa y el primer oráculo abortó con `Add-in engine not initialized`. Además el puerto inicial reducía los paneles a marcadores de posición y serializaba las propiedades como elementos hijo, incompatible con el formato GTK (atributos) y destructivo para campos desconocidos.
+
+**Cambios.** Modelo nuevo `PolicySetModel.cs` sin Mono.Addins que lee/escribe `<Policies><PolicySet name id>…` preservando atributos/elements desconocidos, normalizando el `<PolicySet>` anidado de builds anteriores y ofreciendo `PolicyCount`/`EnsurePolicy`/`ToXml`. `PoliciesDialog.axaml(.cs)` reproduce el árbol del manifiesto (`Common`, `Build`, `Run`, `DefaultDotNetNamingPolicies`, `CodeFormattingPolicies`, `DefaultStandardHeader`, `DefaultChangeLogIntegration`, `VersionControlGeneral`) con paneles reales para naming, standard header, code formatting, commit message style y ChangeLog, reutilizando `PreferencesDialog.CmStyleEditor` (hecho `internal`). Se añadieron los cuatro diálogos auxiliares, `ConfirmDialog` y `ProjectSelectorDialog`; `ApplyPolicy` y `ExportPolicy` ahora escriben/exportan conjuntos reales. Flag `--policies-qa-all` + `QAFlags.cs` con oráculo que vuelca los 4 diálogos, los 8 ids de sección y el XML resultante de los 5 paneles.
+
+**Validación.** Builds Debug 0 errores para `net10.0` y `net10.0-windows`; build de `MonoDevelop.Ide` (`--old-gui`) 0 errores. Oráculo `~/opencode/policies_qa_all.sh`: `DONE=True`, sin excepciones ni `Add-in engine not initialized`, `sections=Common,Build,Run,DefaultDotNetNamingPolicies,CodeFormattingPolicies,DefaultStandardHeader,DefaultChangeLogIntegration,VersionControlGeneral`, `policies=4`, los 4 diálogos ejercitados y `attrs>0/children>0` en los 5 paneles. **QA §18.5: PASS 0 hallazgos** (`~/opencode/policies_qa_run_a.txt`, `~/opencode/policies_qa_run_b.txt`; md5 idéntico, `DONE=True`, sin excepciones).
+
+**Archivos tocados.** `MonoDevelop.Startup.Avalonia/Program.cs`, `Views/MainWindow.axaml.cs`, `Views/PreferencesDialog.axaml.cs` y 15 archivos nuevos en `Views/` (XAML + code-behind de los diálogos, `PolicySetModel.cs`, `QAFlags.cs`). Sin submódulos.
+
+**Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.

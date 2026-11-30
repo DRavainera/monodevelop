@@ -6615,3 +6615,11 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** `msgfmt` 25/25; oráculo en 12 idiomas sin UI inglesa salvo categorías de manifiesto; builds shell y `Main.sln` 0 errores; regresiones prefs/menu/addins `fatal=0`. **QA §18.5: 5 hallazgos en R1 + 1 en R2 (plurales zh con `nplurals=1`), todos corregidos; PASS 0 hallazgos en R3 (`~/opencode/qa_addins_i18n_report_v3.md`). Sin submódulos.
 
 **Cierre.** Commit de código/catálogos por nombre + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
+
+## 2026-11-30 — M33 Port completo del diálogo Directivas/Policies — EN CURSO (QA)
+
+**Diagnóstico y fix.** El editor GTK de directivas exige Mono.Addins, que la shell Avalonia no inicializa; el puerto inicial sólo tenía marcadores de posición y una serialización que destruía campos GTK. Se creó `PolicySetModel` sin Mono.Addins (XML `<Policies><PolicySet>`, preservación de atributos/campos desconocidos, normalización del `<PolicySet>` anidado heredado, `PolicyCount`/`EnsurePolicy`/`ToXml`), se portó `PoliciesDialog` con los 8 ids reales del manifiesto y cinco paneles funcionales reutilizando `CmStyleEditor`, y se cablearon `ApplyPolicy`/`ExportPolicy` y los cuatro diálogos auxiliares. Flag `--policies-qa-all` con oráculo determinista de 4 diálogos + paneles.
+
+**Validación.** Builds Debug 0 errores en `net10.0`, `net10.0-windows` y `MonoDevelop.Ide` (`--old-gui`). Oráculo `~/opencode/policies_qa_all.sh`: `DONE=True`, sin excepciones, `sections=Common,Build,Run,DefaultDotNetNamingPolicies,CodeFormattingPolicies,DefaultStandardHeader,DefaultChangeLogIntegration,VersionControlGeneral`, `policies=4`, `attrs>0/children>0` en los 5 paneles. **QA §18.5: PASS 0 hallazgos** (`~/opencode/policies_qa_run_a.txt`, `~/opencode/policies_qa_run_b.txt`; md5 idéntico, `DONE=True`, sin excepciones).
+
+**Archivos y cierre.** `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/PreferencesDialog.axaml.cs` y 15 archivos nuevos en `Views/`. Sin submódulos. Commit de código por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
