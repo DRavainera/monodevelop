@@ -28211,7 +28211,7 @@ msgid "Add to project:"
 msgstr "加入專案:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "增益集管理員"
 
 msgid "Add…"
 msgstr "新增…"
@@ -28763,7 +28763,7 @@ msgid "Treat warnings as errors"
 msgstr "將警告視為錯誤"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "解除安裝..."
 
 msgid "Use bullets for each entry"
 msgstr "為每個項目使用項目符號"
@@ -28947,3 +28947,54 @@ msgstr "MonoDevelop 目前執行於 {0}。"
 
 msgid "an unknown runtime"
 msgstr "未知的執行階段"
+
+msgid "No updates available."
+msgstr "找不到任何更新。"
+
+msgid "No add-ins available from the repository."
+msgstr "存放庫中沒有可用的增益集。"
+
+msgid "Select an add-in."
+msgstr "請選取一個增益集。"
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "正在搜尋 Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "找不到 Visual Studio 擴充功能"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} 個 Visual Studio 擴充功能"
+
+msgid "An update is available ({0})."
+msgstr "有一個可用的更新 ({0})。"
+
+msgid "Update available."
+msgstr "有可用的更新。"
+
+msgid "This add-in is disabled."
+msgstr "此增益集已停用。"
+
+msgid "Version {0}"
+msgstr "版本 {0}"
+
+msgid "By {0}"
+msgstr "作者：{0}"
+
+msgid "Uninstall Add-in"
+msgstr "解除安裝增益集"
+
+msgid "Uninstall {0}?"
+msgstr "要解除安裝 {0} 嗎？"
+
+msgid "Select the add-in package (.zip)"
+msgstr "選取增益集套件 (.zip)"
+
+msgid "Add-in package"
+msgstr "增益集套件"
+
+msgid "Installing {0}…"
+msgstr "正在安裝 {0}…"
+
+msgid "Install failed: {0}"
+msgstr "安裝失敗：{0}"

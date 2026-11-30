@@ -29941,3 +29941,54 @@ msgstr "MonoDevelop se está ejecutando en {0}."
 
 msgid "an unknown runtime"
 msgstr "un entorno de ejecución desconocido"
+
+msgid "No updates available."
+msgstr "No se encontraron actualizaciones."
+
+msgid "No add-ins available from the repository."
+msgstr "No hay complementos disponibles en el repositorio."
+
+msgid "Select an add-in."
+msgstr "Seleccione un complemento."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Buscando en Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "No se encontraron extensiones de Visual Studio"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} extensión(es) de Visual Studio"
+
+msgid "An update is available ({0})."
+msgstr "Hay una actualización disponible ({0})."
+
+msgid "Update available."
+msgstr "Actualización disponible."
+
+msgid "This add-in is disabled."
+msgstr "Este complemento está deshabilitado."
+
+msgid "Version {0}"
+msgstr "Versión {0}"
+
+msgid "By {0}"
+msgstr "Por {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Desinstalar complemento"
+
+msgid "Uninstall {0}?"
+msgstr "¿Desinstalar {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Seleccione el paquete del complemento (.zip)"
+
+msgid "Add-in package"
+msgstr "Paquete de complemento"
+
+msgid "Installing {0}…"
+msgstr "Instalando {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Error al instalar: {0}"

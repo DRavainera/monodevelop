@@ -28945,7 +28945,7 @@ msgid "Add to project:"
 msgstr "プロジェクトに追加:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "アドイン マネージャー"
 
 msgid "Add…"
 msgstr "追加…"
@@ -29497,7 +29497,7 @@ msgid "Treat warnings as errors"
 msgstr "警告をエラーとして扱う"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "アンインストール..."
 
 msgid "Use bullets for each entry"
 msgstr "各エントリに行頭文字を使用する"
@@ -29681,3 +29681,54 @@ msgstr "MonoDevelop は現在 {0} で動作しています。"
 
 msgid "an unknown runtime"
 msgstr "不明なランタイム"
+
+msgid "No updates available."
+msgstr "更新プログラムが見つかりませんでした。"
+
+msgid "No add-ins available from the repository."
+msgstr "リポジトリから使用できる拡張機能はありません。"
+
+msgid "Select an add-in."
+msgstr "拡張機能を選択してください。"
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Visual Studio Marketplace を検索しています…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Visual Studio 拡張機能が見つかりませんでした"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "Visual Studio 拡張機能: {0} 件"
+
+msgid "An update is available ({0})."
+msgstr "更新プログラムを利用できます ({0})。"
+
+msgid "Update available."
+msgstr "更新プログラムが利用可能です。"
+
+msgid "This add-in is disabled."
+msgstr "この拡張機能は無効です。"
+
+msgid "Version {0}"
+msgstr "バージョン {0}"
+
+msgid "By {0}"
+msgstr "作成者: {0}"
+
+msgid "Uninstall Add-in"
+msgstr "拡張機能のアンインストール"
+
+msgid "Uninstall {0}?"
+msgstr "{0} をアンインストールしますか?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "拡張機能パッケージを選択 (.zip)"
+
+msgid "Add-in package"
+msgstr "拡張機能パッケージ"
+
+msgid "Installing {0}…"
+msgstr "{0} をインストールしています…"
+
+msgid "Install failed: {0}"
+msgstr "インストールに失敗しました: {0}"

@@ -29257,7 +29257,7 @@ msgid "Add to project:"
 msgstr "Ajouter au projet :"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "Gestionnaire de modules complémentaires"
 
 msgid "Add…"
 msgstr "Ajouter…"
@@ -29809,7 +29809,7 @@ msgid "Treat warnings as errors"
 msgstr "Traiter les avertissements comme des erreurs"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Désinstaller..."
 
 msgid "Use bullets for each entry"
 msgstr "Utiliser des puces pour chaque entrée"
@@ -29993,3 +29993,54 @@ msgstr "MonoDevelop est en cours d’exécution sur {0}."
 
 msgid "an unknown runtime"
 msgstr "un environnement d’exécution inconnu"
+
+msgid "No updates available."
+msgstr "Aucune mise à jour trouvée."
+
+msgid "No add-ins available from the repository."
+msgstr "Aucun module complémentaire n'est disponible depuis le référentiel."
+
+msgid "Select an add-in."
+msgstr "Sélectionnez un module complémentaire."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Recherche dans Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Aucune extension Visual Studio trouvée"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} extension(s) Visual Studio"
+
+msgid "An update is available ({0})."
+msgstr "Une mise à jour est disponible ({0})."
+
+msgid "Update available."
+msgstr "Mise à jour disponible."
+
+msgid "This add-in is disabled."
+msgstr "Ce module complémentaire est désactivé."
+
+msgid "Version {0}"
+msgstr "Version {0}"
+
+msgid "By {0}"
+msgstr "Par {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Désinstaller le module complémentaire"
+
+msgid "Uninstall {0}?"
+msgstr "Désinstaller {0} ?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Sélectionnez le package du module complémentaire (.zip)"
+
+msgid "Add-in package"
+msgstr "Package du module complémentaire"
+
+msgid "Installing {0}…"
+msgstr "Installation de {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Échec de l'installation : {0}"

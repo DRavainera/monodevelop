@@ -2775,9 +2775,9 @@ msgid "All package sources could not be reached."
 msgstr "Projektet kunde inte skapas"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "Registrerade förråd"
+msgstr "Alla databaser"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3779,9 +3779,9 @@ msgid "Autotools based"
 msgstr "Gå till _bas"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Tillgängliga kodningar:"
+msgstr "Tillgängligt"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -11525,7 +11525,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galleriet"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13317,9 +13317,9 @@ msgid "Install failed. dotnet install returned {0}"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Installera från:"
+msgstr "Installera från fil..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13345,9 +13345,9 @@ msgstr "Körningen misslyckades."
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "Installera"
+msgstr "Installerat"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15093,9 +15093,9 @@ msgstr "Lösningsinformation"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Lösningsinformation"
+msgstr "Mer information"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -15974,9 +15974,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "Inga misslyckade tester hittades."
+msgstr "Inga uppdateringar hittades"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -16526,7 +16526,7 @@ msgstr ""
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:506
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinTreeWidget.cs:213
 msgid "Other"
-msgstr ""
+msgstr "Övrigt"
 
 #: ../src/addins/MonoDevelop.Autotools/Gui/MonoDevelop.Autotools.MakefileOptionPanelWidget.cs:439
 msgid "Other Files"
@@ -26104,9 +26104,9 @@ msgid "Unindent selected lines of code"
 msgstr "Avinde_ntera markering"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "_Avinstallera..."
+msgstr "Avinstallera"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -26282,9 +26282,9 @@ msgid "Update '{0}'"
 msgstr "Öppnar {0}"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "Misslyckades med att spara."
+msgstr "Uppdatera alla"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30548,11 +30548,11 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Nya tilläggsuppdateringar finns tillgängliga:"
-msgstr[1] "Nya tilläggsuppdateringar finns tillgängliga:"
+msgstr[0] "{0} uppdatering tillgänglig"
+msgstr[1] "{0} uppdateringar tillgängliga"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31236,9 +31236,9 @@ msgstr "Om MonoDevelop"
 #~ msgid "Add-in"
 #~ msgstr "Tillägg"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "Tilläggshanterare..."
+#,
+msgid "Add-in Manager"
+msgstr "Tilläggshanterare"
 
 #~ msgid "Add-in Manager..."
 #~ msgstr "Tilläggshanterare..."
@@ -35637,9 +35637,9 @@ msgstr "Totalt"
 #~ msgid "Variable <b>{0}</b>"
 #~ msgstr "Variabel <b>{0}</b>"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Version"
+
+msgid "Version {0}"
+msgstr "Version {0}"
 
 #, fuzzy
 #~ msgid "Very compact"
@@ -36928,7 +36928,7 @@ msgid "Treat warnings as errors"
 msgstr "Behandla varningar som fel"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Avinstallera..."
 
 msgid "Use bullets for each entry"
 msgstr "Använda punkt för varje post"
@@ -37109,3 +37109,51 @@ msgstr "MonoDevelop körs för närvarande på {0}."
 
 msgid "an unknown runtime"
 msgstr "en okänd körningsmiljö"
+
+msgid "No updates available."
+msgstr "Inga uppdateringar hittades."
+
+msgid "No add-ins available from the repository."
+msgstr "Inga tillägg finns tillgängliga från databasen."
+
+msgid "Select an add-in."
+msgstr "Välj ett tillägg."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Söker i Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Inga Visual Studio-tillägg hittades"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} Visual Studio-tillägg"
+
+msgid "An update is available ({0})."
+msgstr "En uppdatering är tillgänglig ({0})."
+
+msgid "Update available."
+msgstr "Uppdatering tillgänglig."
+
+msgid "This add-in is disabled."
+msgstr "Det här tillägget är inaktiverat."
+
+msgid "By {0}"
+msgstr "Av {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Avinstallera tillägg"
+
+msgid "Uninstall {0}?"
+msgstr "Avinstallera {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Välj tilläggspaketet (.zip)"
+
+msgid "Add-in package"
+msgstr "Tilläggspaket"
+
+msgid "Installing {0}…"
+msgstr "Installerar {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Installationen misslyckades: {0}"

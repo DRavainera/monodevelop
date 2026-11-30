@@ -29279,7 +29279,7 @@ msgid "Add to project:"
 msgstr "Zum Projekt hinzufügen:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "Add-in-Manager"
 
 msgid "Add…"
 msgstr "Hinzufügen…"
@@ -29831,7 +29831,7 @@ msgid "Treat warnings as errors"
 msgstr "Warnungen als Fehler behandeln"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Deinstallieren..."
 
 msgid "Use bullets for each entry"
 msgstr "Für jeden Eintrag Aufzählungszeichen verwenden"
@@ -30015,3 +30015,54 @@ msgstr "MonoDevelop wird derzeit auf {0} ausgeführt."
 
 msgid "an unknown runtime"
 msgstr "eine unbekannte Laufzeit"
+
+msgid "No updates available."
+msgstr "Keine Updates gefunden."
+
+msgid "No add-ins available from the repository."
+msgstr "Aus dem Repository sind keine Add-ins verfügbar."
+
+msgid "Select an add-in."
+msgstr "Wählen Sie ein Add-in aus."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Visual Studio Marketplace wird durchsucht…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Keine Visual Studio-Erweiterungen gefunden"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} Visual Studio-Erweiterung(en)"
+
+msgid "An update is available ({0})."
+msgstr "Ein Update ist verfügbar ({0})."
+
+msgid "Update available."
+msgstr "Update verfügbar."
+
+msgid "This add-in is disabled."
+msgstr "Dieses Add-in ist deaktiviert."
+
+msgid "Version {0}"
+msgstr "Version {0}"
+
+msgid "By {0}"
+msgstr "Von {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Add-in deinstallieren"
+
+msgid "Uninstall {0}?"
+msgstr "{0} deinstallieren?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Add-in-Paket auswählen (.zip)"
+
+msgid "Add-in package"
+msgstr "Add-in-Paket"
+
+msgid "Installing {0}…"
+msgstr "{0} wird installiert…"
+
+msgid "Install failed: {0}"
+msgstr "Installation fehlgeschlagen: {0}"

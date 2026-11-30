@@ -28993,7 +28993,7 @@ msgid "Add to project:"
 msgstr "Adicionar ao projeto:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "Gerenciador de extensões"
 
 msgid "Add…"
 msgstr "Adicionar…"
@@ -29545,7 +29545,7 @@ msgid "Treat warnings as errors"
 msgstr "Tratar avisos como erros"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Desinstalar..."
 
 msgid "Use bullets for each entry"
 msgstr "Usar marcadores (bullets) para cada entrada"
@@ -29729,3 +29729,54 @@ msgstr "O MonoDevelop está atualmente em execução em {0}."
 
 msgid "an unknown runtime"
 msgstr "um runtime desconhecido"
+
+msgid "No updates available."
+msgstr "Nenhuma atualização encontrada."
+
+msgid "No add-ins available from the repository."
+msgstr "Não há extensões disponíveis no repositório."
+
+msgid "Select an add-in."
+msgstr "Selecione uma extensão."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Pesquisando no Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Nenhuma extensão do Visual Studio encontrada"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} extensão(ões) do Visual Studio"
+
+msgid "An update is available ({0})."
+msgstr "Há uma atualização disponível ({0})."
+
+msgid "Update available."
+msgstr "Atualização disponível."
+
+msgid "This add-in is disabled."
+msgstr "Esta extensão está desativada."
+
+msgid "Version {0}"
+msgstr "Versão {0}"
+
+msgid "By {0}"
+msgstr "Por {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Desinstalar extensão"
+
+msgid "Uninstall {0}?"
+msgstr "Desinstalar {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Selecione o pacote da extensão (.zip)"
+
+msgid "Add-in package"
+msgstr "Pacote da extensão"
+
+msgid "Installing {0}…"
+msgstr "Instalando {0}…"
+
+msgid "Install failed: {0}"
+msgstr "A instalação falhou: {0}"

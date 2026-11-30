@@ -2800,9 +2800,9 @@ msgid "All package sources could not be reached."
 msgstr "Projekta ni bilo mogoče ustvariti"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "_Repozitoriji..."
+msgstr "Vsa skladišča"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3815,9 +3815,9 @@ msgid "Autotools based"
 msgstr "Pojdi do nadrazreda"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Podprti formati:"
+msgstr "Na voljo"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -11650,7 +11650,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galerija"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13470,9 +13470,9 @@ msgid "Install failed. dotnet install returned {0}"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Naloži od:"
+msgstr "Namesti iz datoteke..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13498,9 +13498,9 @@ msgstr "Namestitev je spodletela!"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "Nameščam"
+msgstr "Nameščeno"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15271,9 +15271,9 @@ msgstr "Informacije o rešitvi"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Informacije o rešitvi"
+msgstr "Več informacij"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -16156,9 +16156,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "Nisem našel datoteke '{0}'"
+msgstr "Ni najdenih posodobitev"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -26391,9 +26391,9 @@ msgid "Unindent selected lines of code"
 msgstr "_Pomakni označeno vsebino nazaj"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "_Odstrani..."
+msgstr "Odstrani"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -26568,9 +26568,9 @@ msgid "Update '{0}'"
 msgstr "Odpiram '{0}'"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "Shranjevanje ni uspelo."
+msgstr "Posodobi vse"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30896,13 +30896,13 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Nove nadgradnje E-Dodatkov so na voljo:"
-msgstr[1] "Nove nadgradnje E-Dodatkov so na voljo:"
-msgstr[2] "Nove nadgradnje E-Dodatkov so na voljo:"
-msgstr[3] "Nove nadgradnje E-Dodatkov so na voljo:"
+msgstr[0] "{0} posodobitev na voljo"
+msgstr[1] "{0} posodobitve na voljo"
+msgstr[2] "{0} posodobitev na voljo"
+msgstr[3] "{0} posodobitev na voljo"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31635,9 +31635,9 @@ msgstr "O programu MonoDevelop"
 #~ msgid "Add-in"
 #~ msgstr "E-Dodatek"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "_Upravitelj E-Dodatkov..."
+#,
+msgid "Add-in Manager"
+msgstr "Upravljalnik dodatkov"
 
 #~ msgid "Add-in Manager..."
 #~ msgstr "Upravitelj E-_Dodatkov..."
@@ -36036,9 +36036,9 @@ msgstr "Presledki"
 #~ msgid "Variable <b>{0}</b>"
 #~ msgstr "Spremenljivka {0}"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Različica"
+
+msgid "Version {0}"
+msgstr "Različica {0}"
 
 #, fuzzy
 #~ msgid "Very compact"
@@ -37311,7 +37311,7 @@ msgid "Treat warnings as errors"
 msgstr "Obravnavaj opozorila kot napake"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Odstrani..."
 
 msgid "Use bullets for each entry"
 msgstr "Uporabi oznake za vsak vnos"
@@ -37492,3 +37492,51 @@ msgstr "MonoDevelop trenutno teče na {0}."
 
 msgid "an unknown runtime"
 msgstr "neznano ogrodje za izvajanje"
+
+msgid "No updates available."
+msgstr "Ni najdenih posodobitev."
+
+msgid "No add-ins available from the repository."
+msgstr "Iz skladišča ni na voljo dodatkov."
+
+msgid "Select an add-in."
+msgstr "Izberite dodatek."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Iskanje v Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Ni najdenih razširitev Visual Studio"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} razširitev Visual Studio"
+
+msgid "An update is available ({0})."
+msgstr "Na voljo je posodobitev ({0})."
+
+msgid "Update available."
+msgstr "Posodobitev je na voljo."
+
+msgid "This add-in is disabled."
+msgstr "Ta dodatek je onemogočen."
+
+msgid "By {0}"
+msgstr "Avtor: {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Odstrani dodatek"
+
+msgid "Uninstall {0}?"
+msgstr "Odstraniti {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Izberite paket dodatka (.zip)"
+
+msgid "Add-in package"
+msgstr "Paket dodatka"
+
+msgid "Installing {0}…"
+msgstr "Nameščanje {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Namestitev ni uspela: {0}"

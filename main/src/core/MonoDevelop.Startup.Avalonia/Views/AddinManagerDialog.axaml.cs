@@ -15,6 +15,7 @@ using Avalonia.Media.Imaging;
 using Avalonia.Platform.Storage;
 using MonoDevelop.AvaloniaAddons;
 using MonoDevelop.AvaloniaAddons.Marketplace;
+using MonoDevelop.Ide.Services;
 
 namespace MonoDevelop.AvaloniaShell.Views;
 
@@ -106,7 +107,7 @@ public partial class AddinManagerDialog : Window
 
 		// Legacy repoCombo is a listbox of repositories; the new host ships a single
 		// local catalog, so it has one entry ("All repositories").
-		RepoCombo!.Items.Add (new ComboBoxItem { Content = "All repositories" });
+		RepoCombo!.Items.Add (new ComboBoxItem { Content = GettextService.T ("All repositories") });
 
 		// Marketplace client/importer for the Gallery tab, created up front on the
 		// UI thread (the search results land on the thread pool, so no lazy init
@@ -194,12 +195,11 @@ public partial class AddinManagerDialog : Window
 		RepoCombo.IsVisible = currentTab == "gallery";
 		UpdateAllButton.IsVisible = currentTab == "updates" && items.Count > 0;
 		PageHeaderLabel.Text = currentTab switch {
-			"updates" => items.Count == 0 ? "No updates found"
-				: items.Count == 1 ? "1 update available"
-				: $"{items.Count} updates available",
+			"updates" => items.Count == 0 ? GettextService.T ("No updates found")
+				: GettextService.N ("{0} update available", "{0} updates available", items.Count).Replace ("{0}", items.Count.ToString ()),
 			_ => "",
 		};
-		UpdatesTabLabel.Text = "Updates" + (currentTab != "updates" && FilterBox!.Text?.Length > 0 && items.Count > 0 ? $" ({items.Count})" : "");
+		UpdatesTabLabel.Text = GettextService.T ("Updates") + (currentTab != "updates" && FilterBox!.Text?.Length > 0 && items.Count > 0 ? $" ({items.Count})" : "");
 
 		BuildTree (items);
 		Console.WriteLine ($"[addins] tab={currentTab} items={items.Count} host={host is not null}");
@@ -244,7 +244,7 @@ public partial class AddinManagerDialog : Window
 				.OrderBy (g => g.Key == "Other" ? "\uFFFF" : g.Key)) {
 				var cat = new TreeViewItem {
 					Tag = new AddinItem { Name = g.Key, Subtitle = "__category__" },
-					Header = g.Key
+					Header = GettextService.T (g.Key)
 				};
 				cat.IsExpanded = saved.Contains (g.Key);
 				foreach (var it in g.OrderBy (i => i.Name))
@@ -376,7 +376,7 @@ public partial class AddinManagerDialog : Window
 		// Capture the term on the UI thread (this runs from TextChanged / tab
 		// selection); the delay and the query then run on the thread pool.
 		var term = (FilterBox?.Text ?? "").Trim ();
-		PageHeaderLabel.Text = "Searching the Visual Studio Marketplace…";
+		PageHeaderLabel.Text = GettextService.T ("Searching the Visual Studio Marketplace…");
 		_ = RunGallerySearchAsync (generation, term, cts.Token);
 	}
 
@@ -444,9 +444,9 @@ public partial class AddinManagerDialog : Window
 		RepoCombo.IsVisible = false;
 		UpdateAllButton.IsVisible = false;
 		PageHeaderLabel.Text = results.Count == 0
-			? "No Visual Studio extensions found"
-			: $"{items.Count} Visual Studio extension(s)";
-		UpdatesTabLabel.Text = "Updates";
+			? GettextService.T ("No Visual Studio extensions found")
+			: GettextService.T ("{0} Visual Studio extension(s)", items.Count);
+		UpdatesTabLabel.Text = GettextService.T ("Updates");
 
 		if (items.Count == 0) {
 			renderedTab = currentTab;
@@ -456,8 +456,8 @@ public partial class AddinManagerDialog : Window
 		// One flat category (the marketplace listing is already ordered by the
 		// search; a per-category tree is not meaningful for the results).
 		var cat = new TreeViewItem {
-			Tag = new AddinItem { Name = "Available", Subtitle = "__category__" },
-			Header = "Available",
+			Tag = new AddinItem { Name = GettextService.T ("Available"), Subtitle = "__category__" },
+			Header = GettextService.T ("Available"),
 		};
 		cat.IsExpanded = true;
 		foreach (var it in items.OrderBy (i => i.Name))
@@ -559,16 +559,16 @@ public partial class AddinManagerDialog : Window
 		if (item.HasUpdate) {
 			DetailsHeaderIcon.Source = LoadIcon ("update-16.png");
 			DetailsHeaderText.Text = item.IsInstalled
-				? $"An update is available ({item.Version})."
-				: "Update available.";
+				? GettextService.T ("An update is available ({0}).", item.Version)
+				: GettextService.T ("Update available.");
 		} else if (item.IsInstalled && !item.Enabled) {
 			DetailsHeaderIcon.Source = LoadIcon ("plugin-32.png");
-			DetailsHeaderText.Text = "This add-in is disabled.";
+			DetailsHeaderText.Text = GettextService.T ("This add-in is disabled.");
 		}
 
 		DetailsName!.Text = item.Name;
-		DetailsVersion!.Text = item.Version.Length > 0 ? "Version " + item.Version : "";
-		DetailsAuthor!.Text = item.Author.Length > 0 ? "By " + item.Author : "";
+		DetailsVersion!.Text = item.Version.Length > 0 ? GettextService.T ("Version {0}", item.Version) : "";
+		DetailsAuthor!.Text = item.Author.Length > 0 ? GettextService.T ("By {0}", item.Author) : "";
 		DetailsDesc!.Text = item.Description;
 		UrlButton.IsVisible = item.Url.Length > 0;
 		updatingDetails = false;
@@ -582,9 +582,9 @@ public partial class AddinManagerDialog : Window
 		DetailsVersion!.Text = "";
 		DetailsAuthor!.Text = "";
 		DetailsDesc!.Text = currentTab switch {
-			"updates" => "No updates available.",
-			"gallery" => "No add-ins available from the repository.",
-			_ => "Select an add-in.",
+			"updates" => GettextService.T ("No updates available."),
+			"gallery" => GettextService.T ("No add-ins available from the repository."),
+			_ => GettextService.T ("Select an add-in."),
 		};
 		UpdateButton!.IsVisible = false;
 		InstallButton!.IsVisible = false;
@@ -616,7 +616,7 @@ public partial class AddinManagerDialog : Window
 		var id = item.Id;
 		// Same confirmation shape as MainWindow.DeleteContextNode.
 		var msg = new Window {
-			Title = "Uninstall Add-in",
+			Title = GettextService.T ("Uninstall Add-in"),
 			Width = 380,
 			SizeToContent = SizeToContent.Height,
 			WindowStartupLocation = WindowStartupLocation.CenterOwner,
@@ -624,14 +624,14 @@ public partial class AddinManagerDialog : Window
 				Margin = new Thickness (16),
 				Spacing = 12,
 				Children = {
-					new TextBlock { Text = $"Uninstall {name}?", TextWrapping = TextWrapping.Wrap },
+					new TextBlock { Text = GettextService.T ("Uninstall {0}?", name), TextWrapping = TextWrapping.Wrap },
 					new StackPanel {
 						Orientation = Orientation.Horizontal,
 						HorizontalAlignment = HorizontalAlignment.Right,
 						Spacing = 8,
 						Children = {
-							new Button { Content = "Cancel" },
-							new Button { Content = "Uninstall" },
+							new Button { Content = GettextService.T ("Cancel") },
+							new Button { Content = GettextService.T ("Uninstall") },
 						},
 					},
 				},
@@ -720,7 +720,7 @@ public partial class AddinManagerDialog : Window
 			return;
 		}
 		installingFromMarketplace = true;
-		PageHeaderLabel.Text = "Installing " + ext.Title + "…";
+		PageHeaderLabel.Text = GettextService.T ("Installing {0}…", ext.Title);
 		try {
 			var tmp = Path.Combine (Path.GetTempPath (), "md-avalonia-mkt-" + Guid.NewGuid ().ToString ("N") + ".vsix");
 			await mktClient.DownloadPackageAsync (packageUrl, tmp, CancellationToken.None);
@@ -731,7 +731,7 @@ public partial class AddinManagerDialog : Window
 				try { File.Delete (tmp); } catch (Exception ex) { Console.WriteLine ("[addins] tmp cleanup: " + ex.Message); }
 			if (!result.Success) {
 				Console.WriteLine ("[addins] import " + ext.ExtensionId + " failed: " + result.Error);
-				PageHeaderLabel.Text = "Install failed: " + ext.Title;
+				PageHeaderLabel.Text = GettextService.T ("Install failed: {0}", ext.Title);
 				return;
 			}
 			Console.WriteLine ("[addins] imported " + ext.ExtensionId + " -> " + result.AddinId
@@ -747,7 +747,7 @@ public partial class AddinManagerDialog : Window
 			// surface a visible failure state, not fault the task and leave the header
 			// stuck on "Installing…". MarketplaceException is one of these.
 			Console.WriteLine ("[addins] marketplace install failed: " + ex.Message);
-			PageHeaderLabel.Text = "Install failed: " + ext.Title;
+			PageHeaderLabel.Text = GettextService.T ("Install failed: {0}", ext.Title);
 		} finally {
 			installingFromMarketplace = false;
 		}
@@ -821,8 +821,8 @@ public partial class AddinManagerDialog : Window
 		try {
 			var files = await sp.OpenFilePickerAsync (new FilePickerOpenOptions {
 				AllowMultiple = false,
-				Title = "Select the add-in package (.zip)",
-				FileTypeFilter = new [] { new FilePickerFileType ("Add-in package") { Patterns = new [] { "*.zip" } } },
+				Title = GettextService.T ("Select the add-in package (.zip)"),
+				FileTypeFilter = new [] { new FilePickerFileType (GettextService.T ("Add-in package")) { Patterns = new [] { "*.zip" } } },
 			});
 			if (files.Count == 0 || files [0].TryGetLocalPath () is not { } path)
 				return;
@@ -835,6 +835,46 @@ public partial class AddinManagerDialog : Window
 		} catch (Exception ex) {
 			Console.WriteLine ("[addins] install from file: " + ex.Message);
 		}
+	}
+
+	/// <summary>QA: recorre todas las pestañas y estados del diálogo y vuelca el
+	/// texto realmente pintado, para hacer visibles las entradas de catálogo que
+	/// faltan. Cierra el diálogo al terminar.</summary>
+	public void QaDumpAll ()
+	{
+		static bool TextHasLetters (string s) => s.Any (char.IsLetter);
+		void Walk (Avalonia.Visual v, List<string> texts)
+		{
+			if (v is TextBlock { Text.Length: > 0 } tb && TextHasLetters (tb.Text))
+				texts.Add (tb.Text);
+			if (v is Avalonia.Controls.ContentControl { Content: string s } && TextHasLetters (s))
+				texts.Add (s);
+			if (v is TextBox { Watermark.Length: > 0 } box && TextHasLetters (box.Watermark))
+				texts.Add (box.Watermark);
+			foreach (var c in Avalonia.VisualTree.VisualExtensions.GetVisualChildren (v))
+				Walk (c, texts);
+		}
+		void Dump (string label)
+		{
+			Avalonia.Threading.Dispatcher.UIThread.RunJobs ();
+			var texts = new List<string> ();
+			Walk (this, texts);
+			MainWindow.Instance?.Output ($"[addins-qa-all] {label} texts=[{string.Join ("|", texts)}]");
+		}
+
+		Dump ("tab=installed selected=none");
+		SelectTab ("updates");
+		Dump ("tab=updates selected=none");
+		SelectTab ("gallery");
+		Dump ("tab=gallery selected=none");
+		SelectTab ("installed");
+		if (AddinList!.Items.Count > 0) {
+			AddinList.SelectedItem = AddinList.Items [0];
+			Avalonia.Threading.Dispatcher.UIThread.RunJobs ();
+		}
+		Dump ("tab=installed selected=first");
+		MainWindow.Instance?.Output ("[addins-qa-all] DONE");
+		Close ();
 	}
 
 	void OnCloseClicked (object? sender, RoutedEventArgs e) => Close ();

@@ -2801,9 +2801,9 @@ msgstr "No s'ha pogut canviar de nom el projecte."
 
 #
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "Dipòsits registrats"
+msgstr "Tots els dipòsits"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3832,9 +3832,9 @@ msgid "Autotools based"
 msgstr "Sortida del muntatge"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Disponible per"
+msgstr "Disponible"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -8443,9 +8443,9 @@ msgstr "Proveïdor"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:163
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:249
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:234
-#, fuzzy
+#,
 msgid "Disable"
-msgstr "Inhabilitat"
+msgstr "Desactiva"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:428
 #, fuzzy
@@ -9178,9 +9178,9 @@ msgstr ""
 #
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:160
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:249
-#, fuzzy
+#,
 msgid "Enable"
-msgstr "Habilitat"
+msgstr "Activa"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/D152AccessibilityPanel.cs:73
 #, fuzzy
@@ -11567,7 +11567,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galeria"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13366,9 +13366,9 @@ msgstr ""
 
 #
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Instal·la..."
+msgstr "Instal·la des del fitxer..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13396,9 +13396,9 @@ msgstr "La validació ha fallat."
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "S'està instal·lant"
+msgstr "Instal·lats"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15145,9 +15145,9 @@ msgstr "Informació de l'autoria"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Informació de l'autoria"
+msgstr "Més informació"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -16022,9 +16022,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "No s'ha trobat"
+msgstr "No s'han trobat actualitzacions"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -26158,9 +26158,9 @@ msgid "Unindent selected lines of code"
 msgstr "Desfés el sagnat de les línies de codi seleccionades"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "S'està instal·lant"
+msgstr "Desinstal·la"
 
 #
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
@@ -26333,9 +26333,9 @@ msgid "Update '{0}'"
 msgstr "Actualitza '{0}'"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "_Nivell d'actualització:"
+msgstr "Actualitza-ho tot"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30540,11 +30540,11 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Cap actualització disponible"
-msgstr[1] "Cap actualització disponible"
+msgstr[0] "{0} actualització disponible"
+msgstr[1] "{0} actualitzacions disponibles"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31187,9 +31187,9 @@ msgstr "Quant al MonoDevelop"
 #~ msgid "Add-in"
 #~ msgstr "Complements"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "_Gestor de complements"
+#,
+msgid "Add-in Manager"
+msgstr "Gestor de complements"
 
 #~ msgid "Add-in Manager..."
 #~ msgstr "Gestor dels complements..."
@@ -35034,9 +35034,9 @@ msgstr "Espais"
 #~ msgid "Validation of style file failed."
 #~ msgstr "La instal·lació ha fallat!"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Versió"
+
+msgid "Version {0}"
+msgstr "Versió {0}"
 
 #~ msgid "Very compact"
 #~ msgstr "Molt compacte"
@@ -36169,7 +36169,7 @@ msgid "Treat warnings as errors"
 msgstr "Tracta els advertiments com a errors"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Desinstal·la..."
 
 msgid "Use bullets for each entry"
 msgstr "Fes servir vinyetes per a cada entrada"
@@ -36350,3 +36350,53 @@ msgstr "MonoDevelop s’està executant a {0}."
 
 msgid "an unknown runtime"
 msgstr "un temps d’execució desconegut"
+
+msgid "No updates available."
+msgstr "No s'ha trobat cap actualització."
+
+msgid "No add-ins available from the repository."
+msgstr "No hi ha complementos disponibles al dipòsit."
+
+msgid "Select an add-in."
+msgstr "Seleccioneu un complement."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Cercant a Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "No s'han trobat extensions de Visual Studio"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} extensió(ns) de Visual Studio"
+
+msgid "An update is available ({0})."
+msgstr "Hi ha una actualització disponible ({0})."
+
+msgid "Update available."
+msgstr "Actualització disponible."
+
+msgid "This add-in is disabled."
+msgstr "Aquest complement està desactivat."
+
+msgid "By {0}"
+msgstr "Per {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Desinstal·la el complement"
+
+msgid "Uninstall {0}?"
+msgstr "Desinstal·lar {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Seleccioneu el paquet del complement (.zip)"
+
+msgid "Add-in package"
+msgstr "Paquet del complement"
+
+msgid "Installing {0}…"
+msgstr "S'està instal·lant {0}…"
+
+msgid "Install failed: {0}"
+msgstr "La instal·lació ha fallat: {0}"
+
+

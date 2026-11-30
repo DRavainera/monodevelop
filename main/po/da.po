@@ -2800,9 +2800,9 @@ msgid "All package sources could not be reached."
 msgstr "Projektet kunne ikke oprettes."
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "_Gå til linje..."
+msgstr "Alle databaser"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3833,9 +3833,9 @@ msgid "Autotools based"
 msgstr "Gå til base"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "<b>Fil tegnkodning</b>"
+msgstr "Tilgængelig"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -11686,7 +11686,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galleriet"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13503,9 +13503,9 @@ msgid "Install failed. dotnet install returned {0}"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Installer fra:"
+msgstr "Installer fra fil..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13531,9 +13531,9 @@ msgstr "Det mislykkedes at gemme."
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "Installerer"
+msgstr "Installeret"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15295,9 +15295,9 @@ msgstr "Indstillinger for Løsning"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Indstillinger for Løsning"
+msgstr "Flere oplysninger"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -16196,9 +16196,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "Vis kun opdateringer"
+msgstr "Ingen opdateringer fundet"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -26417,9 +26417,9 @@ msgid "Unindent selected lines of code"
 msgstr "_Fortryd indryk af markering"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "Afinstallér"
+msgstr "Afinstaller"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -26590,9 +26590,9 @@ msgid "Update '{0}'"
 msgstr "Åbner {0}"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "Det mislykkedes at gemme."
+msgstr "Opdater alle"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30883,11 +30883,11 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Nye add-in-opdateringer er tilgængelige:"
-msgstr[1] "Nye add-in-opdateringer er tilgængelige:"
+msgstr[0] "{0} opdatering tilgængelig"
+msgstr[1] "{0} opdateringer tilgængelige"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31771,9 +31771,9 @@ msgstr "Om MonoDevelop"
 #~ msgid "Add-in"
 #~ msgstr "Add-in"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "Indstillinger for MonoDevelop"
+#,
+msgid "Add-in Manager"
+msgstr "Add-in Manager"
 
 #, fuzzy
 #~ msgid "Add-in installation failed"
@@ -36414,9 +36414,9 @@ msgstr "Mellemrum"
 #~ msgid "Variable <b>{0}</b>"
 #~ msgstr "Variabel {0}"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Version"
+
+msgid "Version {0}"
+msgstr "Version {0}"
 
 #, fuzzy
 #~ msgid "Very compact"
@@ -37695,7 +37695,7 @@ msgid "Treat warnings as errors"
 msgstr "Behandl advarsler som fejl"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Afinstallér..."
 
 msgid "Use bullets for each entry"
 msgstr "Brug punkt for hvert punkt"
@@ -37876,3 +37876,51 @@ msgstr "MonoDevelop kører i øjeblikket på {0}."
 
 msgid "an unknown runtime"
 msgstr "et ukendt runtime-miljø"
+
+msgid "No updates available."
+msgstr "Ingen opdateringer fundet."
+
+msgid "No add-ins available from the repository."
+msgstr "Der er ingen add-ins tilgængelige fra databasen."
+
+msgid "Select an add-in."
+msgstr "Vælg et add-in."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Søger i Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Ingen Visual Studio-udvidelser fundet"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} Visual Studio-udvidelse(r)"
+
+msgid "An update is available ({0})."
+msgstr "En opdatering er tilgængelig ({0})."
+
+msgid "Update available."
+msgstr "Opdatering tilgængelig."
+
+msgid "This add-in is disabled."
+msgstr "Dette add-in er deaktiveret."
+
+msgid "By {0}"
+msgstr "Af {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Afinstaller add-in"
+
+msgid "Uninstall {0}?"
+msgstr "Afinstallere {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Vælg add-in-pakken (.zip)"
+
+msgid "Add-in package"
+msgstr "Add-in-pakke"
+
+msgid "Installing {0}…"
+msgstr "Installerer {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Installationen mislykkedes: {0}"

@@ -2806,9 +2806,9 @@ msgid "All package sources could not be reached."
 msgstr "Het project kon niet gemaakt worden"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "_Repositories..."
+msgstr "Alle opslagplaatsen"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3827,9 +3827,9 @@ msgid "Autotools based"
 msgstr "Op autotools-gebaseerd"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Beschikbare coderingen:"
+msgstr "Beschikbaar"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -11657,7 +11657,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galerij"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13463,9 +13463,9 @@ msgid "Install failed. dotnet install returned {0}"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Installeer van:"
+msgstr "Installeren uit bestand..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13491,9 +13491,9 @@ msgstr "Het bewaren is mislukt."
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "Installeer"
+msgstr "Geïnstalleerd"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15279,9 +15279,9 @@ msgstr "Oplossing informatie"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Oplossing informatie"
+msgstr "Meer informatie"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -16168,9 +16168,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "Bestand niet gevonden: {0}"
+msgstr "Geen updates gevonden"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -26476,9 +26476,9 @@ msgid "Unindent selected lines of code"
 msgstr "_Minder inspringen"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "_Deinstalleer..."
+msgstr "Deinstalleren"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -26652,9 +26652,9 @@ msgid "Update '{0}'"
 msgstr "Updaten van {0}"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "Opslaan is mislukt."
+msgstr "Alles bijwerken"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30946,11 +30946,11 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Nieuwe add-in updates zijn beschikbaar:"
-msgstr[1] "Nieuwe add-in updates zijn beschikbaar:"
+msgstr[0] "{0} update beschikbaar"
+msgstr[1] "{0} updates beschikbaar"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31652,9 +31652,9 @@ msgstr "Over MonoDevelop"
 #~ msgid "Add-in"
 #~ msgstr "Add-ins"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "_Add-in beheer"
+#,
+msgid "Add-in Manager"
+msgstr "Add-in-beheer"
 
 #~ msgid "Add-in Manager..."
 #~ msgstr "Add-in beheer..."
@@ -36579,9 +36579,9 @@ msgstr "Totaal"
 #~ msgid "Variable <b>{0}</b>"
 #~ msgstr "Variabele <b>{0}</b>"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Versie"
+
+msgid "Version {0}"
+msgstr "Versie {0}"
 
 #, fuzzy
 #~ msgid "Very compact"
@@ -37908,7 +37908,7 @@ msgid "Treat warnings as errors"
 msgstr "Waarschuwingen als fouten behandelen"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Deinstalleren..."
 
 msgid "Use bullets for each entry"
 msgstr "Voor elk item een opsommingsteken gebruiken"
@@ -38089,3 +38089,51 @@ msgstr "MonoDevelop wordt momenteel uitgevoerd op {0}."
 
 msgid "an unknown runtime"
 msgstr "een onbekende runtime"
+
+msgid "No updates available."
+msgstr "Geen updates gevonden."
+
+msgid "No add-ins available from the repository."
+msgstr "Er zijn geen add-ins beschikbaar uit de opslagplaats."
+
+msgid "Select an add-in."
+msgstr "Selecteer een add-in."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Zoeken in Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Geen Visual Studio-extensies gevonden"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} Visual Studio-extensie(s)"
+
+msgid "An update is available ({0})."
+msgstr "Er is een update beschikbaar ({0})."
+
+msgid "Update available."
+msgstr "Update beschikbaar."
+
+msgid "This add-in is disabled."
+msgstr "Deze add-in is uitgeschakeld."
+
+msgid "By {0}"
+msgstr "Door {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Add-in deinstalleren"
+
+msgid "Uninstall {0}?"
+msgstr "{0} deinstalleren?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Selecteer het add-in-pakket (.zip)"
+
+msgid "Add-in package"
+msgstr "Add-in-pakket"
+
+msgid "Installing {0}…"
+msgstr "{0} wordt geïnstalleerd…"
+
+msgid "Install failed: {0}"
+msgstr "Installeren mislukt: {0}"

@@ -28858,7 +28858,7 @@ msgid "Add to project:"
 msgstr "Projeye ekle:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "Eklenti Yöneticisi"
 
 msgid "Add…"
 msgstr "Ekle…"
@@ -29410,7 +29410,7 @@ msgid "Treat warnings as errors"
 msgstr "Uyarıları hata olarak değerlendir"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Kaldır..."
 
 msgid "Use bullets for each entry"
 msgstr "Her giriş için madde işareti kullan"
@@ -29594,3 +29594,54 @@ msgstr "MonoDevelop şu anda {0} üzerinde çalışıyor."
 
 msgid "an unknown runtime"
 msgstr "bilinmeyen bir çalışma zamanı"
+
+msgid "No updates available."
+msgstr "Güncelleştirme bulunamadı."
+
+msgid "No add-ins available from the repository."
+msgstr "Depodan kullanılabilir eklenti yok."
+
+msgid "Select an add-in."
+msgstr "Bir eklenti seçin."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Visual Studio Marketplace'te aranıyor…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Visual Studio uzantısı bulunamadı"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} Visual Studio uzantısı"
+
+msgid "An update is available ({0})."
+msgstr "{0} güncelleştirmesi kullanılabilir."
+
+msgid "Update available."
+msgstr "Güncelleştirme kullanılabilir."
+
+msgid "This add-in is disabled."
+msgstr "Bu eklenti devre dışı."
+
+msgid "Version {0}"
+msgstr "Sürüm {0}"
+
+msgid "By {0}"
+msgstr "Yazar: {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Eklentiyi kaldır"
+
+msgid "Uninstall {0}?"
+msgstr "{0} kaldırılsın mı?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Eklenti paketini seçin (.zip)"
+
+msgid "Add-in package"
+msgstr "Eklenti paketi"
+
+msgid "Installing {0}…"
+msgstr "{0} yükleniyor…"
+
+msgid "Install failed: {0}"
+msgstr "Yükleme başarısız: {0}"

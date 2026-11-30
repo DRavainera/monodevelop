@@ -2779,9 +2779,9 @@ msgid "All package sources could not be reached."
 msgstr "A projekt nem hozható létre."
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "Minden bejegyzett tároló"
+msgstr "Minden tároló"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3782,9 +3782,9 @@ msgid "Autotools based"
 msgstr "Autotools-on alapuló"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Rendelkezésre álló kódolások:"
+msgstr "Elérhető"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -11497,7 +11497,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galéria"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13280,9 +13280,9 @@ msgid "Install failed. dotnet install returned {0}"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Telepítés a következő helyről:"
+msgstr "Telepítés fájlból..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13308,9 +13308,9 @@ msgstr "Nem sikerült a csomagokat telepíteni!"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "Telepítés"
+msgstr "Telepített"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15038,9 +15038,9 @@ msgstr "Információk a szerzőről"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Információk a szerzőről"
+msgstr "További információ"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -15902,9 +15902,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "Nincsenek adatbázisok!"
+msgstr "Nincsenek frissítések"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -26032,9 +26032,9 @@ msgid "Unindent selected lines of code"
 msgstr "Kijelölt rész behúzásának csökkentése"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "_Eltávolítás..."
+msgstr "Eltávolítás"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -26208,9 +26208,9 @@ msgid "Update '{0}'"
 msgstr "{0} frissítése"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "A mentés nem sikerült."
+msgstr "Frissítés mind"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30404,11 +30404,11 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Új bővítmények érhetők el:"
-msgstr[1] "Új bővítmények érhetők el:"
+msgstr[0] "{0} frissítés érhető el"
+msgstr[1] "{0} frissítés érhető el"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31181,9 +31181,9 @@ msgstr "A MonoDevelopról"
 #~ msgid "Add-in Installation"
 #~ msgstr "Bővítmény telepítése"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "_Bővítménykezelő"
+#,
+msgid "Add-in Manager"
+msgstr "Bővítménykezelő"
 
 #~ msgid "Add-in Manager..."
 #~ msgstr "Bővítménykezelő..."
@@ -36672,9 +36672,9 @@ msgstr "Összesen"
 #~ msgid "Variable <b>{0}</b>"
 #~ msgstr "Változó <b>{0}</b>"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Verzió"
+
+msgid "Version {0}"
+msgstr "Verzió {0}"
 
 #, fuzzy
 #~ msgid "Very compact"
@@ -38105,7 +38105,7 @@ msgid "Treat warnings as errors"
 msgstr "Figyelmeztetések kezelése hibaként"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Eltávolítás..."
 
 msgid "Use bullets for each entry"
 msgstr "Golyóhasználata minden bejegyzéshez"
@@ -38286,3 +38286,51 @@ msgstr "A MonoDevelop jelenleg a következőn fut: {0}."
 
 msgid "an unknown runtime"
 msgstr "ismeretlen futtatókörnyezet"
+
+msgid "No updates available."
+msgstr "Nincsenek elérhető frissítések."
+
+msgid "No add-ins available from the repository."
+msgstr "A tárolóban nem érhető el bővítmény."
+
+msgid "Select an add-in."
+msgstr "Válasszon bővítményt."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Keresés a Visual Studio Marketplace-ben…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Nem található Visual Studio-bővítmény"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} Visual Studio-bővítmény"
+
+msgid "An update is available ({0})."
+msgstr "Frissítés érhető el ({0})."
+
+msgid "Update available."
+msgstr "Frissítés érhető el."
+
+msgid "This add-in is disabled."
+msgstr "Ez a bővítmény le van tiltva."
+
+msgid "By {0}"
+msgstr "Készítette: {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Bővítmény eltávolítása"
+
+msgid "Uninstall {0}?"
+msgstr "Eltávolítja ezt: {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Válassza ki a bővítménycsomagot (.zip)"
+
+msgid "Add-in package"
+msgstr "Bővítménycsomag"
+
+msgid "Installing {0}…"
+msgstr "{0} telepítése…"
+
+msgid "Install failed: {0}"
+msgstr "A telepítés nem sikerült: {0}"

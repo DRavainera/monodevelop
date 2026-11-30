@@ -28368,7 +28368,7 @@ msgid "Add to project:"
 msgstr "添加到项目:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "加载项管理器"
 
 msgid "Add…"
 msgstr "添加…"
@@ -28920,7 +28920,7 @@ msgid "Treat warnings as errors"
 msgstr "将警告视为错误"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "卸载..."
 
 msgid "Use bullets for each entry"
 msgstr "对每个条目使用项目符号"
@@ -29104,3 +29104,54 @@ msgstr "MonoDevelop 当前运行在 {0} 上。"
 
 msgid "an unknown runtime"
 msgstr "未知的运行时"
+
+msgid "No updates available."
+msgstr "找不到更新。"
+
+msgid "No add-ins available from the repository."
+msgstr "存储库中没有可用的加载项。"
+
+msgid "Select an add-in."
+msgstr "请选择一个加载项。"
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "正在搜索 Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "找不到 Visual Studio 扩展"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} 个 Visual Studio 扩展"
+
+msgid "An update is available ({0})."
+msgstr "有一个可用的更新（{0}）。"
+
+msgid "Update available."
+msgstr "有可用的更新。"
+
+msgid "This add-in is disabled."
+msgstr "此加载项已禁用。"
+
+msgid "Version {0}"
+msgstr "版本 {0}"
+
+msgid "By {0}"
+msgstr "作者：{0}"
+
+msgid "Uninstall Add-in"
+msgstr "卸载加载项"
+
+msgid "Uninstall {0}?"
+msgstr "要卸载 {0} 吗？"
+
+msgid "Select the add-in package (.zip)"
+msgstr "选择加载项包 (.zip)"
+
+msgid "Add-in package"
+msgstr "加载项包"
+
+msgid "Installing {0}…"
+msgstr "正在安装 {0}…"
+
+msgid "Install failed: {0}"
+msgstr "安装失败：{0}"

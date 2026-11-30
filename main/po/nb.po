@@ -2594,7 +2594,7 @@ msgstr "Klarte ikke å endre navn på prosjektet."
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
 msgid "All repositories"
-msgstr ""
+msgstr "Alle depot"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3536,9 +3536,9 @@ msgid "Autotools based"
 msgstr ""
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Tilgjengelig for"
+msgstr "Tilgjengelig"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -7845,9 +7845,9 @@ msgstr "Legg til filtype"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:163
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:249
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:234
-#, fuzzy
+#,
 msgid "Disable"
-msgstr "Variabel"
+msgstr "Deaktiver"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:428
 msgid "Disable AIO"
@@ -8514,7 +8514,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:160
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinInfoView.cs:249
 msgid "Enable"
-msgstr ""
+msgstr "Aktiver"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/D152AccessibilityPanel.cs:73
 msgid "Enable Accessibility"
@@ -10752,7 +10752,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galleriet"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 msgid "Garbage Collector"
@@ -12405,7 +12405,7 @@ msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
 msgid "Install from file..."
-msgstr ""
+msgstr "Installer fra fil..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -12430,7 +12430,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
 msgid "Installed"
-msgstr ""
+msgstr "Installert"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 msgid "Installed Templates"
@@ -14058,9 +14058,9 @@ msgstr "Ny konfigurasjon"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Ny konfigurasjon"
+msgstr "Mer informasjon"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -14878,7 +14878,7 @@ msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
 msgid "No updates found"
-msgstr ""
+msgstr "Ingen oppdateringer funnet"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -15401,7 +15401,7 @@ msgstr ""
 #: ../src/addins/CSharpBinding/MonoDevelop.CSharp.Formatting/CSharpFormattingProfileDialog.cs:506
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinTreeWidget.cs:213
 msgid "Other"
-msgstr ""
+msgstr "Annet"
 
 #: ../src/addins/MonoDevelop.Autotools/Gui/MonoDevelop.Autotools.MakefileOptionPanelWidget.cs:439
 msgid "Other Files"
@@ -17383,7 +17383,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:155
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:262
 msgid "Refresh"
-msgstr ""
+msgstr "Oppdater"
 
 #: ../src/core/MonoDevelop.Ide/ExtensionModel/Commands.addin.xml:611
 msgid "Refresh the tree"
@@ -24419,7 +24419,7 @@ msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
 msgid "Uninstall"
-msgstr ""
+msgstr "Avinstaller"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -24582,7 +24582,7 @@ msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
 msgid "Update All"
-msgstr ""
+msgstr "Oppdater alle"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -28563,8 +28563,8 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} oppdatering tilgjengelig"
+msgstr[1] "{0} oppdateringer tilgjengelig"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 msgid "{0} updated with warnings."
@@ -29406,9 +29406,9 @@ msgstr "Meldingsbobler"
 #~ msgid "Type parameter '{0}' not found"
 #~ msgstr "Filen '{0}' ble ikke funnet."
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Versjon:"
+
+msgid "Version {0}"
+msgstr "Versjon {0}"
 
 #~ msgid "Very compact"
 #~ msgstr "Meget kompakt"
@@ -29515,7 +29515,7 @@ msgid "Add to project:"
 msgstr "Legg til i prosjekt:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "Tilleggsbehandler"
 
 msgid "Add…"
 msgstr "Legg til…"
@@ -30064,7 +30064,7 @@ msgid "Treat warnings as errors"
 msgstr "Behandle advarsler som feil"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Avinstaller..."
 
 msgid "Use bullets for each entry"
 msgstr "Bruk kule for hver oppføring"
@@ -30245,3 +30245,51 @@ msgstr "MonoDevelop kjører for tiden på {0}."
 
 msgid "an unknown runtime"
 msgstr "en ukjent kjøretid"
+
+msgid "No updates available."
+msgstr "Ingen oppdateringer funnet."
+
+msgid "No add-ins available from the repository."
+msgstr "Ingen tillegg er tilgjengelige fra depotet."
+
+msgid "Select an add-in."
+msgstr "Velg et tillegg."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Søker i Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Ingen Visual Studio-utvidelser funnet"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} Visual Studio-utvidelse(r)"
+
+msgid "An update is available ({0})."
+msgstr "En oppdatering er tilgjengelig ({0})."
+
+msgid "Update available."
+msgstr "Oppdatering tilgjengelig."
+
+msgid "This add-in is disabled."
+msgstr "Dette tillegget er deaktivert."
+
+msgid "By {0}"
+msgstr "Av {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Avinstaller tillegg"
+
+msgid "Uninstall {0}?"
+msgstr "Avinstallere {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Velg add-in-pakken (.zip)"
+
+msgid "Add-in package"
+msgstr "Add-in-pakke"
+
+msgid "Installing {0}…"
+msgstr "Installerer {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Installasjonen mislyktes: {0}"

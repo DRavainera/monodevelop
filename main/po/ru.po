@@ -28987,7 +28987,7 @@ msgid "Add to project:"
 msgstr "Добавить в проект:"
 
 msgid "Add-in Manager"
-msgstr ""
+msgstr "Диспетчер дополнений"
 
 msgid "Add…"
 msgstr "Добавить…"
@@ -29539,7 +29539,7 @@ msgid "Treat warnings as errors"
 msgstr "Обрабатывать предупреждения как ошибки"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Удалить..."
 
 msgid "Use bullets for each entry"
 msgstr "Использовать маркеры для каждой записи"
@@ -29723,3 +29723,54 @@ msgstr "Сейчас MonoDevelop работает на {0}."
 
 msgid "an unknown runtime"
 msgstr "неизвестная среда выполнения"
+
+msgid "No updates available."
+msgstr "Обновления не найдены."
+
+msgid "No add-ins available from the repository."
+msgstr "Из репозитория недоступны дополнения."
+
+msgid "Select an add-in."
+msgstr "Выберите дополнение."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Поиск в Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Расширения Visual Studio не найдены"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "Расширений Visual Studio: {0}"
+
+msgid "An update is available ({0})."
+msgstr "Доступно обновление ({0})."
+
+msgid "Update available."
+msgstr "Доступно обновление."
+
+msgid "This add-in is disabled."
+msgstr "Это дополнение отключено."
+
+msgid "Version {0}"
+msgstr "Версия {0}"
+
+msgid "By {0}"
+msgstr "Автор: {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Удалить дополнение"
+
+msgid "Uninstall {0}?"
+msgstr "Удалить {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Выберите пакет дополнения (.zip)"
+
+msgid "Add-in package"
+msgstr "Пакет дополнения"
+
+msgid "Installing {0}…"
+msgstr "Установка {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Не удалось установить: {0}"

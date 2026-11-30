@@ -2776,9 +2776,9 @@ msgid "All package sources could not be reached."
 msgstr "O proxecto non se puido crear"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "Repositorios rexistrados"
+msgstr "Todos os repositorios"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3785,9 +3785,9 @@ msgid "Autotools based"
 msgstr "Baseado en Autotools"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Codifiacións dispoñibles:"
+msgstr "Dispoñible"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -11581,7 +11581,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galería"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13366,9 +13366,9 @@ msgid "Install failed. dotnet install returned {0}"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Instalar desde:"
+msgstr "Instalar desde o ficheiro..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13394,9 +13394,9 @@ msgstr "Fallou a operación de impresión."
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "Instalar"
+msgstr "Instalados"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15168,9 +15168,9 @@ msgstr "Información da solución"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Información da solución"
+msgstr "Máis información"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -16053,9 +16053,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "Non se encontraron bases de datos!"
+msgstr "Non se atoparon actualizacións"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -26221,9 +26221,9 @@ msgid "Unindent selected lines of code"
 msgstr "_Desindentar a selección"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "_Desinstalar..."
+msgstr "Desinstalar"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -26398,9 +26398,9 @@ msgid "Update '{0}'"
 msgstr "Abrindo {0}"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "Erro ao gardar."
+msgstr "Actualizar todo"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30660,11 +30660,11 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Hai novas actualizacións de complementos dispoñibles:"
-msgstr[1] "Hai novas actualizacións de complementos dispoñibles:"
+msgstr[0] "{0} actualización dispoñible"
+msgstr[1] "{0} actualizacións dispoñibles"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31341,9 +31341,9 @@ msgstr "Acerca de MonoDevelop"
 #~ msgid "Add-in Installation"
 #~ msgstr "Instalación de complemento"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "Xestor de _complementos"
+#,
+msgid "Add-in Manager"
+msgstr "Xestor de complementos"
 
 #~ msgid "Add-in Manager..."
 #~ msgstr "Xestor de complementos..."
@@ -36222,9 +36222,9 @@ msgstr "Total"
 #~ msgid "Variable <b>{0}</b>"
 #~ msgstr "Variable <b>{0}</b>"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Versión"
+
+msgid "Version {0}"
+msgstr "Versión {0}"
 
 #, fuzzy
 #~ msgid "Very compact"
@@ -37579,7 +37579,7 @@ msgid "Treat warnings as errors"
 msgstr "Tratar os avisos como erros"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Desinstalar..."
 
 msgid "Use bullets for each entry"
 msgstr "Usar viñetas para cada entrada"
@@ -37760,3 +37760,51 @@ msgstr "MonoDevelop está a executar en {0}."
 
 msgid "an unknown runtime"
 msgstr "un tempo de execución descoñecido"
+
+msgid "No updates available."
+msgstr "Non se atoparon actualizacións."
+
+msgid "No add-ins available from the repository."
+msgstr "Non hai complementos dispoñibles no repositorio."
+
+msgid "Select an add-in."
+msgstr "Seleccione un complemento."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Buscando en Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Non se atoparon extensións de Visual Studio"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} extensión(s) de Visual Studio"
+
+msgid "An update is available ({0})."
+msgstr "Hai unha actualización dispoñible ({0})."
+
+msgid "Update available."
+msgstr "Actualización dispoñible."
+
+msgid "This add-in is disabled."
+msgstr "Este complemento está desactivado."
+
+msgid "By {0}"
+msgstr "Por {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Desinstalar o complemento"
+
+msgid "Uninstall {0}?"
+msgstr "Desinstalar {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Seleccione o paquete do complemento (.zip)"
+
+msgid "Add-in package"
+msgstr "Paquete do complemento"
+
+msgid "Installing {0}…"
+msgstr "Instalando {0}…"
+
+msgid "Install failed: {0}"
+msgstr "A instalación fallou: {0}"

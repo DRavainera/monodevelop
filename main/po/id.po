@@ -2790,9 +2790,9 @@ msgid "All package sources could not be reached."
 msgstr "Proyek tidak dapat dibuat"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:270
-#, fuzzy
+#,
 msgid "All repositories"
-msgstr "Semua repositori yang teregistrasi"
+msgstr "Semua repositori"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.FindInFiles/FindInFilesDialog.cs:191
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Execution/CustomExecutionModeManagerDialog.cs:78
@@ -3795,9 +3795,9 @@ msgid "Autotools based"
 msgstr "Autotools based"
 
 #: ../src/addins/MonoDevelop.ConnectedServices/Gui.ServicesTab/ServicesGalleryWidget.cs:27
-#, fuzzy
+#,
 msgid "Available"
-msgstr "Encoding Tersedia:"
+msgstr "Tersedia"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:104
 #, fuzzy
@@ -11590,7 +11590,7 @@ msgstr ""
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:334
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:313
 msgid "Gallery"
-msgstr ""
+msgstr "Galeri"
 
 #: ../src/core/MonoDevelop.Core/MonoDevelop.Projects/MonoExecutionParameters.cs:563
 #, fuzzy
@@ -13385,9 +13385,9 @@ msgid "Install failed. dotnet install returned {0}"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:339
-#, fuzzy
+#,
 msgid "Install from file..."
-msgstr "Instal dari:"
+msgstr "Instal dari berkas..."
 
 #: ../src/core/MonoDevelop.Ide/Gui/MonoDevelop.Ide.Gui.OptionPanels.AddInsPanelWidget.cs:112
 msgid "Install unstable developer updates"
@@ -13412,9 +13412,9 @@ msgstr "Instalasi gagal!"
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:117
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:259
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:122
-#, fuzzy
+#,
 msgid "Installed"
-msgstr "Install"
+msgstr "Terinstal"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Projects/TemplatePickerWidget.cs:87
 #, fuzzy
@@ -15223,9 +15223,9 @@ msgstr "Informasi Solusi"
 
 #: ../src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger/ExceptionCaughtDialog.cs:681
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinInfoView.cs:170
-#, fuzzy
+#,
 msgid "More information"
-msgstr "Informasi Solusi"
+msgstr "Informasi lebih lanjut"
 
 #: ../src/addins/MonoDevelop.Autotools/SolutionMakefileHandler.cs:134
 msgid ""
@@ -16113,9 +16113,9 @@ msgid "No update found but warnings were reported."
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:143
-#, fuzzy
+#,
 msgid "No updates found"
-msgstr "Tidak ada database yang ditemukan!"
+msgstr "Tidak ada pembaruan ditemukan"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:90
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:110
@@ -26364,9 +26364,9 @@ msgid "Unindent selected lines of code"
 msgstr "_Unindent Seleksi"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/InstallDialog.cs:77
-#, fuzzy
+#,
 msgid "Uninstall"
-msgstr "Bongkar/_Uninstall"
+msgstr "Bongkar"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Gui/ManagePackagesDialog.cs:983
 #, fuzzy
@@ -26540,9 +26540,9 @@ msgid "Update '{0}'"
 msgstr "Meng-update {0}"
 
 #: ../external/mono-addins/Mono.Addins.Gui/Gui/Mono.Addins.Gui.AddinManagerDialog.cs:171
-#, fuzzy
+#,
 msgid "Update All"
-msgstr "Penyimpanan gagal."
+msgstr "Perbarui semua"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.addin.xml:62
 #, fuzzy
@@ -30813,11 +30813,11 @@ msgid "{0} try-block {1} finally-block"
 msgstr ""
 
 #: ../external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui/AddinManagerDialog.cs:372
-#, fuzzy
+#,
 msgid "{0} update available"
 msgid_plural "{0} updates available"
-msgstr[0] "Update add-in terbaru tersedia:"
-msgstr[1] "Update add-in terbaru tersedia:"
+msgstr[0] "{0} pembaruan tersedia"
+msgstr[1] "{0} pembaruan tersedia"
 
 #: ../src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement/ProgressMonitorStatusMessageFactory.cs:120
 #, fuzzy
@@ -31561,9 +31561,9 @@ msgstr "Tentang MonoDevelop"
 #~ msgid "Add-in Installation"
 #~ msgstr "Instalasi Add-in"
 
-#, fuzzy
-#~ msgid "Add-in Manager"
-#~ msgstr "Manajer _Add-in"
+#,
+msgid "Add-in Manager"
+msgstr "Manajer add-in"
 
 #~ msgid "Add-in Manager..."
 #~ msgstr "Manajer Add-in"
@@ -36828,9 +36828,9 @@ msgstr "Total"
 #~ msgid "Variable <b>{0}</b>"
 #~ msgstr "Variabel <b>{0}</b>"
 
-#, fuzzy
-#~ msgid "Version {0}"
-#~ msgstr "Versi"
+
+msgid "Version {0}"
+msgstr "Versi {0}"
 
 #, fuzzy
 #~ msgid "Very compact"
@@ -38210,7 +38210,7 @@ msgid "Treat warnings as errors"
 msgstr "Perlakukan peringatan sebagai kesalahan"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Bongkar..."
 
 msgid "Use bullets for each entry"
 msgstr "Gunakan poin untuk setiap entri"
@@ -38391,3 +38391,51 @@ msgstr "MonoDevelop saat ini berjalan pada {0}."
 
 msgid "an unknown runtime"
 msgstr "runtime yang tidak dikenal"
+
+msgid "No updates available."
+msgstr "Tidak ada pembaruan yang ditemukan."
+
+msgid "No add-ins available from the repository."
+msgstr "Tidak ada add-in yang tersedia dari repositori."
+
+msgid "Select an add-in."
+msgstr "Pilih sebuah add-in."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Mencari di Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Tidak ada ekstensi Visual Studio yang ditemukan"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "{0} ekstensi Visual Studio"
+
+msgid "An update is available ({0})."
+msgstr "Pembaruan tersedia ({0})."
+
+msgid "Update available."
+msgstr "Pembaruan tersedia."
+
+msgid "This add-in is disabled."
+msgstr "Add-in ini dinonaktifkan."
+
+msgid "By {0}"
+msgstr "Oleh {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Bongkar add-in"
+
+msgid "Uninstall {0}?"
+msgstr "Bongkar {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Pilih paket add-in (.zip)"
+
+msgid "Add-in package"
+msgstr "Paket add-in"
+
+msgid "Installing {0}…"
+msgstr "Menginstal {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Penginstalan gagal: {0}"

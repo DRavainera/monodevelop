@@ -633,6 +633,10 @@ public partial class MainWindow : Window
 				dlg.ShowDialog (this);
 			} else if (qa == "--addins") {
 				new AddinManagerDialog { WindowStartupLocation = WindowStartupLocation.CenterOwner }.ShowDialog (this);
+			} else if (qa == "--addins-qa-all") {
+				var dlg = new AddinManagerDialog { WindowStartupLocation = WindowStartupLocation.CenterOwner };
+				dlg.Opened += (_, _) => dlg.QaDumpAll ();
+				dlg.ShowDialog (this);
 			} else if (qa == "--menudump") {
 				// QA: dump the main menu model (runsheet In3, item 2): per-menu item
 				// and command counts, no UI interaction needed.

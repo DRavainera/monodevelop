@@ -35280,8 +35280,8 @@ msgstr "Нове рішення"
 #~ msgid "Variable could be moved to a nested scope"
 #~ msgstr "Змінну можна перемістити всередину"
 
-#~ msgid "Version {0}"
-#~ msgstr "Версія {0}"
+msgid "Version {0}"
+msgstr "Версія {0}"
 
 #~ msgid "View details"
 #~ msgstr "Показати подробиці"
@@ -36336,7 +36336,7 @@ msgid "Treat warnings as errors"
 msgstr "Трактувати попередження як помилки"
 
 msgid "Uninstall..."
-msgstr ""
+msgstr "Видалити..."
 
 msgid "Use bullets for each entry"
 msgstr "Використовувати маркери для кожного запису"
@@ -36517,3 +36517,51 @@ msgstr "Зараз MonoDevelop працює на {0}."
 
 msgid "an unknown runtime"
 msgstr "невідоме середовище виконання"
+
+msgid "No updates available."
+msgstr "Оновлень не знайдено."
+
+msgid "No add-ins available from the repository."
+msgstr "З репозиторію недоступні доповнення."
+
+msgid "Select an add-in."
+msgstr "Виберіть доповнення."
+
+msgid "Searching the Visual Studio Marketplace…"
+msgstr "Пошук у Visual Studio Marketplace…"
+
+msgid "No Visual Studio extensions found"
+msgstr "Розширення Visual Studio не знайдено"
+
+msgid "{0} Visual Studio extension(s)"
+msgstr "Розширень Visual Studio: {0}"
+
+msgid "An update is available ({0})."
+msgstr "Доступне оновлення ({0})."
+
+msgid "Update available."
+msgstr "Доступне оновлення."
+
+msgid "This add-in is disabled."
+msgstr "Це доповнення вимкнено."
+
+msgid "By {0}"
+msgstr "Автор: {0}"
+
+msgid "Uninstall Add-in"
+msgstr "Видалити доповнення"
+
+msgid "Uninstall {0}?"
+msgstr "Видалити {0}?"
+
+msgid "Select the add-in package (.zip)"
+msgstr "Виберіть пакет доповнення (.zip)"
+
+msgid "Add-in package"
+msgstr "Пакет доповнення"
+
+msgid "Installing {0}…"
+msgstr "Встановлення {0}…"
+
+msgid "Install failed: {0}"
+msgstr "Не вдалося встановити: {0}"
