@@ -6631,3 +6631,12 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** Builds Debug 0 errores en net10.0 y net10.0-windows; oráculo `--policies-qa-all` dos veces idéntico con `sections` de 5 hojas, `icons` True ×5, `panel-buttons bottom-grid=True icon=True mime-rows=4`, `DONE=True`, sin excepciones. **QA §18.5: PASS 0 hallazgos** (`~/opencode/policies_qa_final_a.log`, `~/opencode/policies_qa_final_b.log`; md5 idéntico, `DONE=True`, sin excepciones).
 
 **Archivos y cierre.** `Views/PoliciesDialog.axaml`, `Views/PoliciesDialog.axaml.cs`, `Views/PolicySetModel.cs`. Sin submódulos. Commit de código por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
+
+
+## 2026-11-30 — M35 Build Output: solo informe de errores — CERRADO (QA VERDE, 0 hallazgos)
+
+**Hallazgo y fix.** El panel Build Output del pad Errores mostraba el stream crudo del `dotnet` CLI, de modo que el error de compilación quedaba enterrado entre mensajes de target y temporizaciones. El operador lo contrastó con su captura de GTK, donde el panel solo muestra la cabecera, el error y el resumen. `ParseBuildMessage` ya no escribe al log las líneas planas; solo los diagnósticos parseados (dedup por firma), mientras `RunBuildAsync` sigue escribiendo cabecera y resumen. Oráculo `--build` con 5 tokens de chatter forzados a `False`.
+
+**Validación.** Build 0 errores; `--build` → `logLines=5`/`CS0103=1`/chatter `False`; `--packageconsole` → `logLines=0`; `--errorspad` → `logLines=3`. Captura visual F7 con OCR confirmada. **QA §18.5: VERDE, 0 hallazgos** (`~/opencode/qa_buildfix_informe.md`).
+
+**Archivos y cierre.** `Views/MainWindow.axaml.cs`. Sin submódulos; `--old-gui` intacto. Commit de código por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.

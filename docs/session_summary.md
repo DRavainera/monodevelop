@@ -6326,3 +6326,18 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 **Archivos tocados.** `Views/PoliciesDialog.axaml`, `Views/PoliciesDialog.axaml.cs`, `Views/PolicySetModel.cs`. Sin submódulos.
 
 **Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+
+## 72. Build Output del pad Errores: solo el informe de errores, sin chatter MSBuild (2026-11-30) — CERRADO (QA VERDE, 0 hallazgos)
+
+**Objetivo.** Alinear el panel Build Output del pad Errores de la shell Avalonia con el reporte mostrado en la UI GTK: cabecera del build, diagnósticos de compilación y resumen, sin el stream crudo del `dotnet` CLI. El operador aportó una captura GTK (`~/Imágenes/Capturas de pantalla/Captura desde 2026-11-30 05-52-45.png`) donde el panel muestra `Compilando QaProj (Debug)` y `Compilar: correctos 0; incorrectos 1; actualizados 0; omitidos`, con el error en la tabla y sin líneas de target.
+
+**Diagnóstico.** El port alimentaba el log con TODAS las líneas de `RunProcessAsync.OnLine` vía `ParseBuildMessage(line, feedLog:true)`, de modo que `Begin writing request`, `CopyFilesToOutputDirectory`, `Named pipe`, `Tiempo transcurrido`, etc. llenaban el Build Output y el error real quedaba ahogado en el ruido (el operador resumió el caso de `QaProj` como "Build Output solo muestra qa"). El subagente QA verificó que el `LogView` GTK recibe el stream del `ConsoleLogger`, pero la UI real del usuario no muestra ese chatter en el panel: la referencia es la captura, no el pipeline teórico.
+
+**Cambios.** `Views/MainWindow.axaml.cs`: `ParseBuildMessage` ya no llama a `AppendLogLine` para líneas no-diagnóstico (descarta el chatter crudo); las líneas que `CodeIssueService.Parse` reconoce siguen escribiéndose al log una vez por firma (`buildLogDiagSigs`) y alimentando la tabla. `RunBuildAsync` conserva la cabecera `Building X (config)` y el resumen `========== Build: …`/`Build: N errors, M warnings`, que son exactamente el informe de la captura GTK. `feedLog:false` se mantiene en `RunPackageOperation` (restore sigue sin contaminar Build Output). El oráculo `--build` añade `chatter '<token>' in log=False …` para `Begin writing request`, `CopyFilesToOutputDirectory`, `Tiempo transcurrido`, `Time Elapsed` y `Named pipe`.
+
+**Validación.** Build Debug 0 errores. Oráculos (`~/opencode/pads_fix_oracles.log`): `--build` sobre `Bad.sln` → `log diagnostics=1`, `log dedup CS0103=1`, `logLines=5`, los 5 tokens de chatter `False`; `--packageconsole` → `real-restore feedErrorsPad … logLines=0` y consola con líneas; `--errorspad` → `rows=3`, `logLines=3`. Captura visual con F7 (`~/opencode/pads_fix_visual_after.png`, OCR): `Building Bad (Debug)`, `error CS0103`, `========== Build: 0 succeeded, 1 failed…` y `Build: 1 error, 0 warnings`, sin chatter. **QA §18.5: VERDE, 0 hallazgos** (`~/opencode/qa_buildfix_informe.md`; build 0 errores, oráculo `logLines=5`/`chatter False` ×5, captura F7 con OCR, `--old-gui` intacto).
+
+**Archivos tocados.** `main/src/core/MonoDevelop.Startup.Avalonia/Views/MainWindow.axaml.cs`. Sin submódulos; `--old-gui` intacto.
+
+**Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
