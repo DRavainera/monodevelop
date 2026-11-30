@@ -5,6 +5,7 @@ using System.Linq;
 using System.Xml.Linq;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
+using Avalonia.Media.Imaging;
 using MonoDevelop.Ide.Services;
 
 namespace MonoDevelop.AvaloniaShell.Views;
@@ -16,7 +17,7 @@ namespace MonoDevelop.AvaloniaShell.Views;
 /// </summary>
 public partial class PoliciesDialog : Window
 {
-	sealed record SectionNode (string Id, string Label, List<SectionNode> Children)
+	sealed record SectionNode (string Id, string Label, string Icon, List<SectionNode> Children)
 	{
 		public bool IsCategory => string.IsNullOrEmpty (Id);
 	}
@@ -26,6 +27,7 @@ public partial class PoliciesDialog : Window
 	readonly List<string> solutionPaths;
 	readonly PreferencesDialog.CmStyleEditor cmEditor = new ();
 	readonly PreferencesDialog.CmStyleEditor clEditor = new ();
+	readonly List<(string Mime, ComboBox Combo)> mimeRows = new ();
 	PolicySetModel? editingSet;
 	PolicySetModel? currentSet;
 	bool loading;
@@ -70,28 +72,45 @@ public partial class PoliciesDialog : Window
 
 	// ---------- Section tree (DefaultPolicyPanels.addin.xml) ----------
 
-	static SectionNode Cat (string label, params SectionNode[] children) => new ("", GettextService.T (label), children.ToList ());
-	static SectionNode Leaf (string id, string label) => new (id, GettextService.T (label), new List<SectionNode> ());
+	static SectionNode Cat (string label, params SectionNode[] children) => new ("", GettextService.T (label), "", children.ToList ());
+	static SectionNode Leaf (string id, string label, string icon) => new (id, GettextService.T (label), icon, new List<SectionNode> ());
 
 	static List<SectionNode> BuildSectionsCore () => new () {
-		Cat ("Common", Leaf ("Common", "General")),
-		Cat ("Build", Leaf ("Build", "Build")),
-		Cat ("Run", Leaf ("Run", "Run")),
 		Cat ("Source Code",
-			Leaf ("DefaultDotNetNamingPolicies", ".NET Naming Policies"),
-			Leaf ("CodeFormattingPolicies", "Code Formatting"),
-			Leaf ("DefaultStandardHeader", "Standard Header")),
+			Leaf ("DefaultDotNetNamingPolicies", ".NET Naming Policies", "md-prefs-dotnet-naming-policies"),
+			Leaf ("CodeFormattingPolicies", "Code Formatting", "md-prefs-code-formatting"),
+			Leaf ("DefaultStandardHeader", "Standard Header", "md-prefs-header")),
 		Cat ("Version Control",
-			Leaf ("DefaultChangeLogIntegration", "ChangeLog Integration"),
-			Leaf ("VersionControlGeneral", "Commit Message Style")),
+			Leaf ("DefaultChangeLogIntegration", "ChangeLog Integration", "md-prefs-generic"),
+			Leaf ("VersionControlGeneral", "Commit Message Style", "md-prefs-commit-message-style")),
 	};
+
+	static void SetIcon (Image image, string stockId)
+	{
+		if (!string.IsNullOrEmpty (stockId) && IconService.GetImage (stockId) is Bitmap bmp)
+			image.Source = bmp;
+		else
+			image.Source = null;
+	}
+
+	static TreeViewItem MakeTreeItem (SectionNode node)
+	{
+		var header = new StackPanel { Orientation = Avalonia.Layout.Orientation.Horizontal, Spacing = 8 };
+		if (!string.IsNullOrEmpty (node.Icon)) {
+			var img = new Image { Width = 16, Height = 16, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center };
+			SetIcon (img, node.Icon);
+			header.Children.Add (img);
+		}
+		header.Children.Add (new TextBlock { Text = node.Label, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center });
+		return new TreeViewItem { Header = header, Tag = node };
+	}
 
 	void BuildSectionTree ()
 	{
 		foreach (var cat in BuildSectionsCore ()) {
-			var item = new TreeViewItem { Header = cat.Label, Tag = cat };
+			var item = MakeTreeItem (cat);
 			foreach (var leaf in cat.Children)
-				item.Items.Add (new TreeViewItem { Header = leaf.Label, Tag = leaf });
+				item.Items.Add (MakeTreeItem (leaf));
 			SectionTree!.Items.Add (item);
 		}
 		SelectSection ("DefaultDotNetNamingPolicies");
@@ -122,14 +141,12 @@ public partial class PoliciesDialog : Window
 	void ShowPanel (string id, string label)
 	{
 		HeaderTitle!.Text = label;
+		SetIcon (HeaderIcon!, BuildSectionsCore ().SelectMany (c => c.Children).FirstOrDefault (s => s.Id == id)?.Icon ?? "");
 		PanelNaming!.IsVisible = id == "DefaultDotNetNamingPolicies";
 		PanelStandardHeader!.IsVisible = id == "DefaultStandardHeader";
 		PanelCodeFormatting!.IsVisible = id == "CodeFormattingPolicies";
 		PanelCommit!.IsVisible = id == "VersionControlGeneral";
 		PanelChangeLog!.IsVisible = id == "DefaultChangeLogIntegration";
-		bool known = id is "DefaultDotNetNamingPolicies" or "DefaultStandardHeader" or "CodeFormattingPolicies" or "VersionControlGeneral" or "DefaultChangeLogIntegration";
-		PanelPlaceholder!.IsVisible = !known;
-		PlaceholderText!.Text = GettextService.T ($"The '{label}' policy section is edited in Preferences in the Avalonia shell.");
 		LoadPanel (id);
 	}
 
@@ -147,6 +164,12 @@ public partial class PoliciesDialog : Window
 		clEditor.Preview = ClPreview!;
 		cmEditor.Hook (() => cmEditor.UpdatePreview ());
 		clEditor.Hook (() => clEditor.UpdatePreview ());
+		NmAssociate!.IsCheckedChanged += (_, _) => { UpdateNamingEnable (); UpdateNamingPreview (); };
+		NmDefaultRoot!.IsCheckedChanged += (_, _) => UpdateNamingPreview ();
+		NmFlat!.IsCheckedChanged += (_, _) => UpdateNamingPreview ();
+		NmHierarch!.IsCheckedChanged += (_, _) => UpdateNamingPreview ();
+		NmResourceCombo!.SelectionChanged += (_, _) => UpdateNamingPreview ();
+		MimeAddButton!.Click += OnMimeAdd;
 		ClIntegrate!.IsCheckedChanged += (_, _) => UpdateChangeLogEnable ();
 		foreach (var rb in new [] { ClModeNone, ClModeNearest, ClModeProjectRoot, ClModeDirectory })
 			if (rb is not null)
@@ -194,6 +217,7 @@ public partial class PoliciesDialog : Window
 				NmFlat!.IsChecked = NmHierarch.IsChecked != true;
 				NmResourceCombo!.SelectedIndex = res switch { "FileName" => 1, "MSBuild" => 2, _ => 0 };
 				UpdateNamingEnable ();
+				UpdateNamingPreview ();
 				break;
 			}
 			case "DefaultStandardHeader": {
@@ -214,10 +238,11 @@ public partial class PoliciesDialog : Window
 				CfFileWidth!.Text = (ReadProp (el, "FileWidth") ?? "120");
 				CfRemoveTrailing!.IsChecked = ReadProp (el, "RemoveTrailingWhitespace") == "True";
 				CfNoTabsAfterNonTabs!.IsChecked = ReadProp (el, "NoTabsAfterNonTabs") == "True";
+				BuildMimeRows ();
 				break;
 			}
 			case "VersionControlGeneral": {
-				var cs = editingSet.Policy ("VersionControlPolicy")?.Element ("CommitMessageStyle");
+				var cs = NormalizeAttributes (editingSet.Policy ("VersionControlPolicy")?.Element ("CommitMessageStyle"));
 				cmEditor.Load (cs, "", "", 2);
 				break;
 			}
@@ -233,7 +258,7 @@ public partial class PoliciesDialog : Window
 				ClIntegrate!.IsChecked = vcs != "None";
 				ClRequireOnCommit!.IsChecked = vcs == "RequireEntry";
 				UpdateChangeLogEnable ();
-				clEditor.Load (policy?.Element ("MessageStyle"),
+				clEditor.Load (NormalizeAttributes (policy?.Element ("MessageStyle")),
 					"${Date:yyyy-MM-dd}  ${AuthorName}  <${AuthorEmail}>\n\n", "\t", 0);
 				break;
 			}
@@ -246,6 +271,115 @@ public partial class PoliciesDialog : Window
 		NmDefaultRoot!.IsEnabled = on;
 		NmFlat!.IsEnabled = on;
 		NmHierarch!.IsEnabled = on;
+	}
+
+	void UpdateNamingPreview ()
+	{
+		var root = new TreeViewItem { Header = GettextService.T ("Project") };
+		if (NmAssociate!.IsChecked != true) {
+			root.Items.Add (new TreeViewItem { Header = "MyProject" });
+		} else {
+			var folder = new TreeViewItem { Header = "MyProject/Source" };
+			string ns = NmDefaultRoot!.IsChecked == true ? "MyProject" : "Source";
+			if (NmHierarch!.IsChecked == true)
+				ns += ".Nested";
+			folder.Items.Add (new TreeViewItem { Header = ns + ".MyClass" });
+			root.Items.Add (folder);
+		}
+		NmPreview!.Items.Clear ();
+		NmPreview.Items.Add (root);
+	}
+
+	static XElement NormalizeAttributes (XElement? source)
+	{
+		var el = source is null ? new XElement ("Policy") : new XElement (source);
+		foreach (var attr in el.Attributes ().ToList ())
+			if (attr.Name != "scope" && el.Element (attr.Name) is null)
+				el.Add (new XElement (attr.Name, attr.Value));
+		return el;
+	}
+
+	static void CopyChildrenToAttributes (XElement el)
+	{
+		foreach (var child in el.Elements ())
+			el.SetAttributeValue (child.Name, child.Value);
+	}
+
+	static string MimePolicyName (string mime) => mime switch {
+		"text/x-csharp" => "CSharpFormattingPolicy",
+		"application/xml" => "XmlFormattingPolicy",
+		"text/x-fsharp" => "FSharpFormattingPolicy",
+		_ => "TextStylePolicy",
+	};
+
+	void BuildMimeRows ()
+	{
+		mimeRows.Clear ();
+		MimeRows!.Children.Clear ();
+		var policies = editingSet!.ScopedPolicies.ToList ();
+		if (policies.Count == 0) {
+			foreach (var mime in new [] { "text/plain", "text/x-csharp", "application/xml" })
+				AddMimeRow (mime, "System Default");
+			return;
+		}
+		foreach (var p in policies) {
+			string mime = (string?)p.Attribute ("scope") ?? "";
+			string selection = (string?)p.Attribute ("policy") ?? "Custom";
+			AddMimeRow (mime, selection);
+		}
+	}
+
+	void AddMimeRow (string mime, string selection)
+	{
+		var row = new StackPanel { Orientation = Avalonia.Layout.Orientation.Horizontal, Spacing = 6 };
+		row.Children.Add (new TextBlock { Text = mime, Width = 220, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center });
+		var combo = new ComboBox { Width = 180, Tag = mime };
+		combo.Items.Add ("System Default");
+		combo.Items.Add ("Custom");
+		foreach (var ps in sets.OrderBy (p => p.Name, StringComparer.CurrentCulture))
+			if (ps != currentSet)
+				combo.Items.Add (ps.Name);
+		combo.SelectedItem = combo.Items.Contains (selection) ? selection : "Custom";
+		row.Children.Add (combo);
+		var remove = new Button { Content = "Remove" };
+		remove.Click += (_, _) => {
+			mimeRows.RemoveAll (r => r.Mime == mime);
+			MimeRows!.Children.Remove (row);
+			editingSet!.ScopedPolicies
+				.Where (p => (string?)p.Attribute ("scope") == mime)
+				.ToList ().ForEach (p => p.Remove ());
+		};
+		row.Children.Add (remove);
+		MimeRows!.Children.Add (row);
+		mimeRows.Add ((mime, combo));
+	}
+
+	void OnMimeAdd (object? sender, RoutedEventArgs e)
+	{
+		string mime = MimeNewBox!.Text?.Trim () ?? "";
+		if (mime.Length == 0 || mimeRows.Any (r => r.Mime == mime))
+			return;
+		AddMimeRow (mime, "System Default");
+		MimeNewBox.Text = "";
+	}
+
+	void StoreMimeRows ()
+	{
+		foreach (var (mime, combo) in mimeRows) {
+			string selection = combo.SelectedItem as string ?? "System Default";
+			if (selection == "System Default") {
+				editingSet!.ScopedPolicies
+					.Where (p => (string?)p.Attribute ("scope") == mime)
+					.ToList ().ForEach (p => p.Remove ());
+				continue;
+			}
+			var pol = editingSet!.EnsureScopedPolicy (MimePolicyName (mime), mime);
+			pol.SetAttributeValue ("policy", selection);
+			if (selection == "Custom" && !pol.Elements ().Any ()) {
+				WriteProp (pol, "TabsToSpaces", CfIndentSpaces!.IsChecked == true ? "True" : "False");
+				WriteProp (pol, "IndentWidth", CfIndentWidth!.Text?.Trim () ?? "4");
+			}
+		}
 	}
 
 	void StorePanel (string id)
@@ -279,12 +413,15 @@ public partial class PoliciesDialog : Window
 				WriteProp (el, "FileWidth", CfFileWidth!.Text?.Trim () ?? "120");
 				WriteProp (el, "RemoveTrailingWhitespace", CfRemoveTrailing!.IsChecked == true ? "True" : "False");
 				WriteProp (el, "NoTabsAfterNonTabs", CfNoTabsAfterNonTabs!.IsChecked == true ? "True" : "False");
+				StoreMimeRows ();
 				break;
 			}
 			case "VersionControlGeneral": {
 				var el = editingSet.EnsurePolicy ("VersionControlPolicy");
 				el.SetElementValue ("CommitMessageStyle", null);
-				el.Add (cmEditor.BuildElement ("CommitMessageStyle"));
+				var style = cmEditor.BuildElement ("CommitMessageStyle");
+				CopyChildrenToAttributes (style);
+				el.Add (style);
 				break;
 			}
 			case "DefaultChangeLogIntegration": {
@@ -297,7 +434,9 @@ public partial class PoliciesDialog : Window
 				WriteProp (el, "UpdateMode", mode);
 				WriteProp (el, "VcsIntegration", vcs);
 				el.SetElementValue ("MessageStyle", null);
-				el.Add (clEditor.BuildElement ("MessageStyle"));
+				var style = clEditor.BuildElement ("MessageStyle");
+				CopyChildrenToAttributes (style);
+				el.Add (style);
 				break;
 			}
 		}
@@ -490,6 +629,7 @@ public partial class PoliciesDialog : Window
 		var lines = new List<string> {
 			$"dialog=Policies qa={qaMode} sets={sets.Count} current={currentSet?.Name ?? "(none)"}",
 			"sections=" + string.Join (",", BuildSectionsCore ().SelectMany (c => c.Children).Select (s => s.Id)),
+			"icons=" + string.Join (",", BuildSectionsCore ().SelectMany (c => c.Children).Select (s => s.Icon + ":" + (IconService.GetImage (s.Icon) is not null))),
 		};
 		foreach (var ps in sets.OrderBy (p => p.Name, StringComparer.CurrentCulture))
 			lines.Add ($"set name={ps.Name} id={ps.Id} policies={ps.PolicyCount}");
@@ -564,6 +704,8 @@ public partial class PoliciesDialog : Window
 			NmDefaultRoot!.IsChecked = true;
 			NmHierarch!.IsChecked = true;
 			NmResourceCombo!.SelectedIndex = 2;
+			ShowPanel ("CodeFormattingPolicies", "Code Formatting");
+			AddMimeRow ("text/x-csharp", "Custom");
 			ShInclude!.IsChecked = false;
 			ShText!.Text = "// QA header";
 			CfIndentSpaces!.IsChecked = true;
@@ -580,7 +722,9 @@ public partial class PoliciesDialog : Window
 			ClRequireOnCommit!.IsChecked = true;
 			ClHeader!.Text = "QA change";
 			StoreAllPanels ();
-			var lines = new List<string> ();
+			var lines = new List<string> {
+				$"panel-buttons bottom-grid={OkButton?.Parent is Avalonia.Controls.Panel} icon={HeaderIcon?.Source is not null} mime-rows={mimeRows.Count}",
+			};
 			foreach (var name in new [] { "DotNetNamingPolicy", "StandardHeader", "TextStylePolicy", "VersionControlPolicy", "ChangeLogPolicy" }) {
 				var el = editingSet.Policy (name);
 				lines.Add ($"panel-policy {name} attrs={el?.Attributes ().Count () ?? -1} children={el?.Elements ().Count () ?? -1}");

@@ -71,6 +71,18 @@ public sealed class PolicySetModel
 
 	public int PolicyCount => PolicyChildren ().Count ();
 
+	public IEnumerable<XElement> ScopedPolicies => PolicyChildren ().Where (e => e.Attribute ("scope") is not null);
+
+	public XElement EnsureScopedPolicy (string name, string scope)
+	{
+		var el = ScopedPolicies.FirstOrDefault (e => e.Name.LocalName == name && (string?)e.Attribute ("scope") == scope);
+		if (el is not null)
+			return el;
+		el = new XElement (name, new XAttribute ("scope", scope));
+		(Policies.Element ("PolicySet") ?? Policies).Add (el);
+		return el;
+	}
+
 	public XElement EnsurePolicy (string name)
 	{
 		var el = FindPolicy (name);
