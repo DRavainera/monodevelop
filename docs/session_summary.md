@@ -6292,3 +6292,15 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 **Archivos tocados.** 24 `main/po/*.po` + `MonoDevelop.Startup.Avalonia/Program.cs`, `Views/MainWindow.axaml.cs` y `Views/AddinManagerDialog.axaml.cs`. Sin submódulos.
 
 **Cierre.** Commit de código/catálogos por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 69. Traducción de menús Ejecutar y Herramientas (2026-11-30)
+
+**Diagnóstico.** Las etiquetas de los menús Ejecutar y Herramientas de la shell Avalonia se pintaban en inglés pese a existir traducciones en los catálogos. Dos causas: (A) los msgids legacy registran mnemónicos en posiciones distintas de las etiquetas que construye la shell (`_Add Translation...` vs `Add Translation...`, `Ste_p Over` vs `Step Over`) y `GettextService.T` solo buscaba la cadena exacta; (B) 14 etiquetas no tenían msgid en ningún catálogo (`Task List`, `Add-in Commands`, `List Solution Files`, `Add Translation...`, `Scan for Translations`, `Update Translation`, `Update Translations`, `Add NuGet Packages...`, `Manage NuGet Packages...`, `RegEx Toolkit`, `Retarget`, `Restore`, `External Terminal`, `Stop Session Recorder`).
+
+**Cambios.** (1) `GettextService.T` busca ahora tres variantes: la cadena exacta, con `_` delante y sin mnemónicos internos. (2) `MenuService.Translate` y las asignaciones dinámicas `FillRunWithMenu`/`SetSessionRecorderMenuLabel` pasan por `T`. (3) 14 msgids nuevos en los 24 `main/po/*.po`, reutilizando traducciones de variantes con mnemónico cuando existían y añadiendo traducción española para los casos nuevos; `messages.po` intacto por ser plantilla maestra. Los `.mo` se regeneraron con `msgfmt`.
+
+**Validación.** Build Debug 0 errores (advertencias NETSDK1206 conocidas); oráculo `--menuruntime` en es/fr/de/ja sin las 16 etiquetas en inglés; regresiones `addins_qa_regressions.sh` con `fatal=0`. **QA §18.5: 1 hallazgo (H1: `Add NuGet Packages...` y `Retarget` con msgstr vacío en fr/de/ja) corregido desde alias `Add NuGet _Packages...` y `Retarget Package`; PASS 0 hallazgos en la revalidación.**
+
+**Archivos tocados.** 24 `main/po/*.po` + `GettextService.cs`, `Views/MenuService.cs` y `Views/MainWindow.axaml.cs`. Sin submódulos.
+
+**Cierre.** Commit de código/catálogos por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.

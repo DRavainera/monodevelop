@@ -6600,6 +6600,14 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 
 **Cierre.** Commit `9cf2e44743` + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
 
+## 2026-11-30 — M32b Menús Ejecutar y Herramientas traducidos — CERRADO (QA PASS 0 hallazgos)
+
+**Diagnóstico y fix.** Los menús Ejecutar y Herramientas pintaban 16 etiquetas en inglés. Causa A: los catálogos registran msgids con mnemónico (`_Add Translation...`, `Ste_p Over`) mientras la shell construye las etiquetas sin él o con el mnemónico en otra posición; `GettextService.T` solo probaba la cadena exacta. Causa B: 14 msgids no existían en ningún catálogo. Fix: `T` busca exacta, con `_` delante y sin mnemónicos internos; `MenuService.Translate` y las asignaciones dinámicas `FillRunWithMenu`/`SetSessionRecorderMenuLabel` usan `T`; 14 msgids nuevos en los 24 `main/po/*.po` (traducciones derivadas de alias con mnemónico y español manual), `messages.po` intacto, `.mo` regenerados.
+
+**Validación.** Build Debug 0 errores; oráculo `--menuruntime` en es/fr/de/ja sin las etiquetas en inglés; regresiones `addins_qa_regressions.sh` `fatal=0`. **QA §18.5: H1 (`Add NuGet Packages...`/`Retarget` con msgstr vacío en fr/de/ja) corregido desde `Add NuGet _Packages...` y `Retarget Package`; PASS 0 hallazgos en revalidación.** Nota: cs/hu/id/nb/nl/ru/tr tienen errores `nplurals`/duplicados preexistentes en `msgfmt -c`, ajenos al cambio.
+
+**Archivos y cierre.** 24 `main/po/*.po` + `GettextService.cs`, `Views/MenuService.cs`, `Views/MainWindow.axaml.cs`. Sin submódulos. Commit por nombre + commit `Docs:` por nombre; push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
 ## 2026-11-30 — M32 Traducción del diálogo Add-in Manager — EN CURSO (QA revalidando)
 
 **Diagnóstico y fix.** El diálogo Add-in Manager pintaba en inglés las cadenas generadas en C# (cabeceras, estados, Marketplace, versión/autor, desinstalación e instalación) y 21 msgids de UI vacíos o fuzzy en 11 catálogos. `BuildTree` reconstruía las categorías sin gettext y perdía la traducción al seleccionar un add-in. Fix: `GettextService.T/N` en los textos dinámicos, traducción del `Header` de categorías (datos `Tag.Name` intactos), flag `--addins-qa-all` con `QaDumpAll()` (4 estados), y 24 `.po` completados: 17 msgids nuevos, 133 rellenos, 104 correcciones fuzzy y 27 restauraciones; plurales, título y `Uninstall` en id/uk corregidos en la segunda pasada.
