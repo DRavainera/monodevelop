@@ -2787,10 +2787,10 @@ public partial class MainWindow : Window
 				Output ("[build] pad → " + (errorsPad?.DumpStatus () ?? "(pad missing)"));
 				foreach (var (file, line, col, level, code, message) in buildErrors)
 					Output ($"[build] issue {level} {code} {Path.GetFileName (file)}({line},{col}): {message}");
-				// The Build Output log (legacy LogView) holds the RAW build stream —
-				// every line, diagnostics included. Assert the failing build's
-				// diagnostic codes actually reached the log, not only the plain
-				// message lines (bugfix 2026-11-23: diagnostics were row-only).
+				// The Build Output log holds only the GTK-style error report: the
+				// header/summary plus the diagnostic lines. Assert every failing
+				// build's diagnostic code reached the log, and that none of the
+				// raw MSBuild chatter did (bugfix: chatter was flooding the log).
 				var logTail = errorsPad?.QaLogTail (500) ?? "";
 				int logDiagnostics = 0;
 				foreach (var (file, line, col, level, code, message) in buildErrors) {
@@ -2806,6 +2806,10 @@ public partial class MainWindow : Window
 				// the "A(b)" artifact at the end of the log).
 				int CountTail (string token) => logTail.Split (token + ":").Length - 1;
 				Output ($"[build] log dedup MSB3245={CountTail ("warning MSB3245")} CS0103={CountTail ("error CS0103")} (each must be 1 when present)");
+				// The GTK error report has no raw ConsoleLogger chatter. These tokens
+				// come from the dotnet CLI stream and must never appear in Build Output.
+				foreach (var chatter in new[] { "Begin writing request", "CopyFilesToOutputDirectory", "Tiempo transcurrido", "Time Elapsed", "Named pipe" })
+					Output ($"[build] chatter '{chatter}' in log={logTail.Contains (chatter, StringComparison.OrdinalIgnoreCase)} (must be False)");
 			} else if (qa == "--buildone") {
 				// QA: single-project build (ProjectCommands.Build) via the command dispatch.
 				OnMenuCommand ("MonoDevelop.Ide.Commands.ProjectCommands.Build");
@@ -14970,20 +14974,23 @@ public partial class MainWindow : Window
 	static readonly System.Text.RegularExpressions.Regex ConsoleChannelPrefix =
 		new (@"^\s*\d+>", System.Text.RegularExpressions.RegexOptions.Compiled);
 
-	/// <summary>Parses one build line into the Errors pad. With feedLog (default) the
-	/// line ALSO feeds the "Build Output" text log for BOTH diagnostics and plain
-	/// messages — the legacy LogView is a raw log of the whole build stream (the
-	/// build monitor writes every line, error/warning included, with tags). Diagnostic
-	/// lines are deduplicated per build cycle in the log by location signature (the
-	/// legacy structured MSBuild log had one line per diagnostic id); plain message
-	/// lines pass through. feedLog: false — the package-operation path (restore-on-open)
-	/// — only turns DIAGNOSTICS into rows; the raw console text stays in the Package
-	/// Console pad and must not pollute the Errors pad's Build Output log.</summary>
+	/// <summary>Parses one build line into the Errors pad. The "Build Output" text
+	/// log mirrors the GTK pad shown in the user's capture: it gets only the build
+	/// header and summary (written by RunBuildAsync) plus the compiler/restore
+	/// DIAGNOSTICS, reported by severity. The raw MSBuild console chatter
+	/// ("Begin writing request…", "CopyFilesToOutputDirectory", "Tiempo
+	/// transcurrido…", per-target progress) is never written to it — that is the
+	/// bug this filter fixes (GTK's error report shows no such chatter).
+	/// Diagnostic lines are deduplicated per build cycle in the log by location
+	/// signature (the same diagnostic is emitted twice by the SDK: compiler pass
+	/// and final summary). feedLog: false — the package-operation path
+	/// (restore-on-open) — only turns DIAGNOSTICS into rows; the raw console text
+	/// stays in the Package Console pad and must never pollute Build Output.</summary>
 	void ParseBuildMessage (string line, bool feedLog = true)
 	{
 		if (MonoDevelop.Ide.Services.CodeIssueService.Parse (line) is not { } issue) {
-			if (feedLog) // plain message line: raw build output (legacy LogView)
-				errorsPad?.AppendLogLine (line);
+			// Plain MSBuild chatter is not part of the GTK error report: drop it.
+			// The build's header/summary are appended explicitly by RunBuildAsync.
 			return;
 		}
 		// The text ConsoleLogger prefixes compiler-pass lines with its channel
