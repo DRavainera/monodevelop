@@ -1,0 +1,170 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MonoDevelop.AvaloniaShell.Views.PoliciesDialog"
+        Title="Policies"
+        Width="960" Height="680"
+        WindowStartupLocation="CenterOwner"
+        CanResize="True">
+  <DockPanel LastChildFill="True">
+    <Border DockPanel.Dock="Top" Padding="9,8" BorderThickness="0,0,0,1" BorderBrush="{DynamicResource IdeBorderBrush}">
+      <DockPanel LastChildFill="False">
+        <TextBlock Text="Editing Policy:" VerticalAlignment="Center" Margin="0,0,6,0"/>
+        <ComboBox Name="PoliciesCombo" Width="220" VerticalAlignment="Center" DockPanel.Dock="Left"/>
+        <Button Name="DeleteButton" Content="Delete Policy" VerticalAlignment="Center" DockPanel.Dock="Right"/>
+        <Button Name="ExportButton" Content="Export" VerticalAlignment="Center" DockPanel.Dock="Right" Margin="0,0,6,0">
+          <Button.Flyout>
+            <MenuFlyout>
+              <MenuItem Name="ExportToFileItem" Header="To file..."/>
+              <MenuItem Name="ExportToProjectItem" Header="To project or solution..."/>
+            </MenuFlyout>
+          </Button.Flyout>
+        </Button>
+        <Button Name="AddButton" Content="Add Policy" VerticalAlignment="Center" DockPanel.Dock="Right" Margin="0,0,6,0">
+          <Button.Flyout>
+            <MenuFlyout>
+              <MenuItem Name="AddNewItem" Header="New policy..."/>
+              <MenuItem Name="AddFromFileItem" Header="From file..."/>
+              <MenuItem Name="AddFromProjectItem" Header="From project or solution..."/>
+            </MenuFlyout>
+          </Button.Flyout>
+        </Button>
+      </DockPanel>
+    </Border>
+
+    <Grid DockPanel.Dock="Left" Width="260">
+      <TreeView Name="SectionTree"/>
+    </Grid>
+    <DockPanel LastChildFill="True">
+      <Border DockPanel.Dock="Top" Padding="12,10" BorderThickness="0,0,0,1" BorderBrush="{DynamicResource IdeBorderBrush}">
+        <TextBlock Name="HeaderTitle" FontSize="15" FontWeight="SemiBold"/>
+      </Border>
+      <ScrollViewer>
+        <StackPanel Name="PanelHost" Margin="12" Spacing="6">
+          <StackPanel Name="PanelNaming" IsVisible="False" Spacing="6">
+            <TextBlock Text=".NET Naming Policies" FontSize="13" FontWeight="SemiBold"/>
+            <CheckBox Name="NmAssociate" Content="Associate namespaces with directory names"/>
+            <CheckBox Name="NmDefaultRoot" Content="Use the default namespace as the root of all namespaces" Margin="16,0,0,0"/>
+            <StackPanel Orientation="Horizontal" Spacing="20" Margin="16,0,0,0">
+              <RadioButton Name="NmFlat" GroupName="nspolicy" Content="Flat folder structure"/>
+              <RadioButton Name="NmHierarch" GroupName="nspolicy" Content="Hierarchical folder structure"/>
+            </StackPanel>
+            <Grid ColumnDefinitions="200,*" Margin="0,6,0,0">
+              <TextBlock Text="Resource naming" VerticalAlignment="Center"/>
+              <ComboBox Name="NmResourceCombo" Grid.Column="1" MinWidth="240" HorizontalAlignment="Left">
+                <ComboBoxItem Content="File format default"/>
+                <ComboBoxItem Content="File name"/>
+                <ComboBoxItem Content="Visual Studio style (MSBuild)"/>
+              </ComboBox>
+            </Grid>
+          </StackPanel>
+
+          <StackPanel Name="PanelStandardHeader" IsVisible="False" Spacing="6">
+            <TextBlock Text="Standard Header" FontSize="13" FontWeight="SemiBold"/>
+            <CheckBox Name="ShInclude" Content="Include the standard header in newly created files"/>
+            <TextBlock Text="Header text" FontWeight="SemiBold" Margin="0,6,0,0"/>
+            <TextBox Name="ShText" AcceptsReturn="True" Height="140" TextWrapping="NoWrap"/>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+              <ComboBox Name="TemplateCombo" Width="230">
+                <ComboBoxItem Content="${FileName}"/>
+                <ComboBoxItem Content="${ProjectName}"/>
+                <ComboBoxItem Content="${SolutionName}"/>
+                <ComboBoxItem Content="${AuthorName}"/>
+                <ComboBoxItem Content="${AuthorEmail}"/>
+                <ComboBoxItem Content="${CopyrightHolder}"/>
+                <ComboBoxItem Content="${Date}"/>
+                <ComboBoxItem Content="${Year}"/>
+                <ComboBoxItem Content="${Month}"/>
+                <ComboBoxItem Content="${Day}"/>
+                <ComboBoxItem Content="${Time}"/>
+                <ComboBoxItem Content="${FullYear}"/>
+                <ComboBoxItem Content="${ShortYear}"/>
+                <ComboBoxItem Content="${First}"/>
+                <ComboBoxItem Content="${Second}"/>
+              </ComboBox>
+              <Button Name="InsertTemplateButton" Content="Insert"/>
+            </StackPanel>
+          </StackPanel>
+
+          <StackPanel Name="PanelCodeFormatting" IsVisible="False" Spacing="6">
+            <TextBlock Text="Code Formatting" FontSize="13" FontWeight="SemiBold"/>
+            <RadioButton Name="CfIndentSpaces" GroupName="cfindent" Content="Indent with spaces"/>
+            <RadioButton Name="CfIndentTabs" GroupName="cfindent" Content="Indent with tabs"/>
+            <Grid ColumnDefinitions="200,*">
+              <TextBlock Text="Indent width" VerticalAlignment="Center"/>
+              <TextBox Name="CfIndentWidth" Grid.Column="1" MaxWidth="100" HorizontalAlignment="Left"/>
+            </Grid>
+            <Grid ColumnDefinitions="200,*">
+              <TextBlock Text="Tab width" VerticalAlignment="Center"/>
+              <TextBox Name="CfTabWidth" Grid.Column="1" MaxWidth="100" HorizontalAlignment="Left"/>
+            </Grid>
+            <Grid ColumnDefinitions="200,*">
+              <TextBlock Text="File width (ruler column)" VerticalAlignment="Center"/>
+              <TextBox Name="CfFileWidth" Grid.Column="1" MaxWidth="100" HorizontalAlignment="Left"/>
+            </Grid>
+            <CheckBox Name="CfRemoveTrailing" Content="Remove trailing whitespace"/>
+            <CheckBox Name="CfNoTabsAfterNonTabs" Content="No tabs after non-tab characters"/>
+            <TextBlock Opacity="0.7" FontSize="11" TextWrapping="Wrap"
+                       Text="Per-MIME policies are stored as CSharpFormatting/XmlFormatting entries in the same set."/>
+          </StackPanel>
+
+          <StackPanel Name="PanelCommit" IsVisible="False" Spacing="6">
+            <TextBlock Text="Commit Message Style" FontSize="13" FontWeight="SemiBold"/>
+            <TextBlock Text="Message header" FontWeight="SemiBold"/>
+            <TextBox Name="CmHeader" Watermark="(none)"/>
+            <CheckBox Name="CmUseBullets" Content="Use bullets for each entry"/>
+            <CheckBox Name="CmIndentEntries" Content="Indent each entry"/>
+            <CheckBox Name="CmIndent" Content="Align the message text"/>
+            <CheckBox Name="CmLineSep" Content="Add a blank line between messages"/>
+            <CheckBox Name="CmOneLine" Content="Add one line per file changed"/>
+            <CheckBox Name="CmMsgNewLine" Content="Keep the file name and messages on separate lines"/>
+            <CheckBox Name="CmIncludeDirs" Content="Include file directories"/>
+            <CheckBox Name="CmWrap" Content="Wrap the lines at 60 characters"/>
+            <TextBlock Text="Preview" FontWeight="SemiBold" Margin="0,6,0,0"/>
+            <Border BorderBrush="{DynamicResource IdeBorderBrush}" BorderThickness="1" CornerRadius="3" Padding="6">
+              <TextBlock Name="CmPreview" TextWrapping="Wrap" FontSize="11"/>
+            </Border>
+          </StackPanel>
+
+          <StackPanel Name="PanelChangeLog" IsVisible="False" Spacing="5">
+            <TextBlock Text="ChangeLog Integration" FontSize="13" FontWeight="SemiBold"/>
+            <RadioButton Name="ClModeNone" GroupName="clmode" Content="Do not generate ChangeLog entries"/>
+            <RadioButton Name="ClModeNearest" GroupName="clmode" Content="Use the nearest ChangeLog file"/>
+            <RadioButton Name="ClModeProjectRoot" GroupName="clmode" Content="One ChangeLog in the project root directory"/>
+            <RadioButton Name="ClModeDirectory" GroupName="clmode" Content="One ChangeLog in each directory"/>
+            <CheckBox Name="ClIntegrate" Content="Integrate with version control" Margin="0,6,0,0"/>
+            <CheckBox Name="ClRequireOnCommit" Content="Require ChangeLog entries for all files when committing" Margin="16,0,0,0"/>
+            <TextBlock Text="Message header" FontWeight="SemiBold" Margin="0,6,0,0"/>
+            <TextBox Name="ClHeader"/>
+            <CheckBox Name="ClUseBullets" Content="Use bullets for each entry"/>
+            <CheckBox Name="ClIndentEntries" Content="Indent each entry"/>
+            <CheckBox Name="ClIndent" Content="Align the message text"/>
+            <CheckBox Name="ClLineSep" Content="Add a blank line between messages"/>
+            <CheckBox Name="ClOneLine" Content="Add one line per file changed"/>
+            <CheckBox Name="ClMsgNewLine" Content="Keep the file name and messages on separate lines"/>
+            <CheckBox Name="ClIncludeDirs" Content="Include file directories"/>
+            <CheckBox Name="ClWrap" Content="Wrap the lines at 60 characters"/>
+            <TextBlock Text="Preview" FontWeight="SemiBold" Margin="0,6,0,0"/>
+            <Border BorderBrush="{DynamicResource IdeBorderBrush}" BorderThickness="1" CornerRadius="3" Padding="6">
+              <TextBlock Name="ClPreview" TextWrapping="Wrap" FontSize="11"/>
+            </Border>
+          </StackPanel>
+
+          <Border Name="PanelPlaceholder" IsVisible="False" Padding="16" BorderThickness="1" BorderBrush="{DynamicResource IdeBorderBrush}">
+            <TextBlock Name="PlaceholderText" Text="This policy section is not available in the Avalonia shell." TextWrapping="Wrap" Opacity="0.75"/>
+          </Border>
+        </StackPanel>
+      </ScrollViewer>
+    </DockPanel>
+    <Border DockPanel.Dock="Bottom" Padding="9,7" BorderThickness="0,1,0,0" BorderBrush="{DynamicResource IdeBorderBrush}">
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+        <Button Name="CancelButton" Content="Cancel" Width="82" Margin="0,0,8,0"/>
+        <Button Name="OkButton" Content="OK" Width="82"/>
+      </StackPanel>
+    </Border>
+  </DockPanel>
+  <Window.Styles>
+    <Style Selector="TextBlock">
+      <Setter Property="Foreground" Value="{DynamicResource IdeFgBrush}"/>
+    </Style>
+  </Window.Styles>
+</Window>

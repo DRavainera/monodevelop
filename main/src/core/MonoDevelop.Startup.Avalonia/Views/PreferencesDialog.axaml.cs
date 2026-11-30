@@ -1441,7 +1441,7 @@ public partial class PreferencesDialog : Window
 	// which are heavy (they parse .tmTheme/.sublime-syntax with NRefactory deps). The
 	// shell reconciles the SAME user directories and settings keys instead.
 
-	static string UserDataRoot {
+	internal static string UserDataRoot {
 		get {
 			var xdg = Environment.GetEnvironmentVariable ("XDG_DATA_HOME");
 			var baseDir = string.IsNullOrEmpty (xdg)
@@ -1861,7 +1861,7 @@ public partial class PreferencesDialog : Window
 	// ---------- CommitMessageStyle editor (shared by Commit Message Style + ChangeLog) ----------
 	// Replicates CommitMessageStylePanelWidget: 8 toggles + header map to the [ItemProperty]
 	// fields of CommitMessageStyle, with an approximate preview.
-	sealed class CmStyleEditor
+	internal sealed class CmStyleEditor
 	{
 		public TextBox Header = null!;
 		public CheckBox UseBullets = null!, IndentEntries = null!, Indent = null!, LineSep = null!,

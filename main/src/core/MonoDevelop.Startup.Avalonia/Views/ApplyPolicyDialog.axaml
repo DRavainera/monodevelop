@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MonoDevelop.AvaloniaShell.Views.ApplyPolicyDialog"
+        Title="Apply Policy" Width="520" Height="400"
+        WindowStartupLocation="CenterOwner" CanResize="False">
+  <DockPanel Margin="14" LastChildFill="False">
+    <RadioButton Name="RadioSet" Content="Apply stock or custom policy set" IsChecked="True" DockPanel.Dock="Top"/>
+    <ComboBox Name="PolicyCombo" DockPanel.Dock="Top" Margin="18,6,0,10"/>
+    <RadioButton Name="RadioFile" Content="Apply policies from file" DockPanel.Dock="Top"/>
+    <DockPanel DockPanel.Dock="Top" Margin="18,6,0,0" LastChildFill="False">
+      <TextBox Name="FileBox" DockPanel.Dock="Left" Width="340" IsReadOnly="True"/>
+      <Button Name="BrowseButton" Content="..." DockPanel.Dock="Left" Margin="6,0,0,0"/>
+    </DockPanel>
+    <TextBlock Name="SummaryText" TextWrapping="Wrap" DockPanel.Dock="Top" Margin="0,16,0,0"/>
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" DockPanel.Dock="Bottom" Margin="0,14,0,0">
+      <Button Name="CancelButton" Content="Cancel" Width="82" Margin="0,0,8,0"/>
+      <Button Name="OkButton" Content="OK" Width="82"/>
+    </StackPanel>
+  </DockPanel>
+</Window>

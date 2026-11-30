@@ -637,6 +637,16 @@ public partial class MainWindow : Window
 				var dlg = new AddinManagerDialog { WindowStartupLocation = WindowStartupLocation.CenterOwner };
 				dlg.Opened += (_, _) => dlg.QaDumpAll ();
 				dlg.ShowDialog (this);
+			} else if (qa == "--policies-qa-all") {
+				var dlg = new PoliciesDialog (true);
+				dlg.Opened += (_, _) => {
+					Output ("[policies-qa] " + dlg.QaDump ().Replace (Environment.NewLine, " | "));
+					Output ("[policies-qa] " + dlg.QaExercise ());
+					foreach (var line in dlg.QaExerciseAll ().Split (Environment.NewLine))
+						Output ("[policies-qa] " + line);
+					Output ("[policies-qa] DONE=True");
+				};
+				dlg.ShowDialog (this);
 			} else if (qa == "--menudump") {
 				// QA: dump the main menu model (runsheet In3, item 2): per-menu item
 				// and command counts, no UI interaction needed.
@@ -11114,11 +11124,42 @@ public partial class MainWindow : Window
 				Output ("[format] " + changed + " line(s) reformatted");
 			});
 			return;
-		case "MonoDevelop.Ide.Commands.EditCommands.DefaultPolicies":
-			Output ("[policies] default policies: MonoDevelop C# formatting defaults (Roslyn option sets)");
+		case "MonoDevelop.Ide.Commands.EditCommands.DefaultPolicies": {
+			// Port of Workbench.ShowDefaultPoliciesDialog: the real policy-set
+			// editor with the shared Core PolicyService and an OptionsDialog body.
+			var dlg = new PoliciesDialog (QAFlags.PoliciesQaAll, GetSolutionProjectPaths ());
+			_ = dlg.ShowDialog (this);
+			if (QAFlags.PoliciesQaAll)
+				Output ("[policies-qa] " + dlg.QaDump ());
 			return;
-		case "MonoDevelop.Ide.Commands.ProjectCommands.ApplyPolicy":
-		case "MonoDevelop.Ide.Commands.ProjectCommands.ExportPolicy":
+		}
+		case "MonoDevelop.Ide.Commands.ProjectCommands.ApplyPolicy": {
+			var dlg = new ApplyPolicyDialog ();
+			_ = dlg.ShowDialog<bool> (this).ContinueWith (t => {
+				if (t.Result && dlg.SelectedPolicy is { } p) {
+					var project = GetSolutionProjectPaths ().FirstOrDefault ();
+					if (project is null) {
+						Avalonia.Threading.Dispatcher.UIThread.Post (() => Output ("[policies] applied no project"));
+						return;
+					}
+					var file = Path.Combine (Path.GetDirectoryName (project)!, Path.GetFileNameWithoutExtension (project) + ".mdpolicy");
+					if (!File.Exists (file))
+						p.Save (file);
+					Avalonia.Threading.Dispatcher.UIThread.Post (() => Output ($"[policies] applied {p.Name} to={Path.GetFileName (file)} overwritten={File.Exists (file)}"));
+				}
+			});
+			return;
+		}
+		case "MonoDevelop.Ide.Commands.ProjectCommands.ExportPolicy": {
+			var sets = PolicySetModel.LoadUserSets ();
+			var source = sets.FirstOrDefault () ?? new PolicySetModel { Name = "Policy", Id = "Policy" };
+			var dlg = new ExportProjectPolicyDialog (source, source.Name);
+			_ = dlg.ShowDialog<bool> (this).ContinueWith (t => {
+				if (t.Result)
+					Avalonia.Threading.Dispatcher.UIThread.Post (() => Output ($"[policies] exported {source.Name}"));
+			});
+			return;
+		}
 		case "MonoDevelop.Ide.Commands.ProjectCommands.CustomCommandList": {
 			// Ronda 6 (BUG 3): real execution — nodeContext is the "customcmd:<Name>"
 			// dataItem the no-Gtk CustomCommandListHandler array put on the item.
