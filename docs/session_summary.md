@@ -6270,3 +6270,13 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 **Archivos tocados.** 24 `main/po/*.po` + `Program.cs`, `Views/MainWindow.axaml.cs`, `Views/PreferencesDialog.axaml.cs` + 3 docs. Sin submódulos.
 
 **Cierre.** Commit de código/catálogos `3700b01efe`, commit `Docs:` posterior, push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 67. Traducción del panel Projects > .NET Runtimes (2026-11-29)
+
+**Hallazgo del operador.** En Preferences > Projects > .NET Runtimes, las cadenas `MonoDevelop is currently running on …`, `(Default)` y `(running)` se pintaban en inglés. Causa: `LoadRuntimesPanel()` construye esas cadenas en C# sin pasarlas por `GettextService.T`, por lo que nunca entraron en los 519 msgids del slice R8 y el oráculo `--prefs-qa-all` no las marcó (◪ solo captura texto ya pintado y no cubre subárboles reconstruidos; aquí el texto es generado dinámicamente).
+
+**Cambios.** `PreferencesDialog.axaml.cs`: `LoadRuntimesPanel()` usa `GettextService.T("(Default)")`, `GettextService.T("(running)")` y `string.Format(GettextService.T("MonoDevelop is currently running on {0}."), …)`, con `GettextService.T("an unknown runtime")` como fallback. Se añadieron 3 msgids a los 24 `main/po/*.po` y se corrigió `(Default)` en da/gl/id/nb/nl/pt/sl/sv (msgstr erróneo o vacío). Los `.mo` se regeneraron con `msgfmt`.
+
+**Validación.** `msgfmt` 25/25; build shell 0 errores; oráculo en es/fr/ja/nl/da muestra el panel totalmente traducido (p. ej. es: `MonoDevelop se está ejecutando en …  (Predeterminado)  (en ejecución)`). **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r9_qa_report.md`). Tras el informe se corrigió además `hu/(Default)` (fuzzy en HEAD, observación del QA); verificado en el panel.
+
+**Cierre.** Commit `9cf2e44743` + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.

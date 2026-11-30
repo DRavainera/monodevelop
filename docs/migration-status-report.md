@@ -3723,3 +3723,7 @@ Auditoría panel por panel con el oráculo `--prefs-qa-all` (54 paneles): 251 ms
 ### Ciclo QA R7 → R8 — fuzzy en Preferences (2026-11-29) — CERRADO
 
 El QA R7 reportó 3 hallazgos (unificados): 311 msgids objetivo con `#, fuzzy` en 12 catálogos, invisibles para `msgfmt` y por tanto pintados en inglés. Oráculo R8 de 24 idiomas: 257 msgids afectados en 11 idiomas. Fix: 4 tablas nuevas (`qa_r8_tr_G1..G4`) + `qa_r8_apply_final.py` desde HEAD, con limpieza de fuzzy solo en las 519 entradas objetivo y activación in place de `#~` para evitar duplicados. Validado: `msgfmt` 25/25, 0 vacíos/fuzzy objetivo, builds shell y GTK 0 errores, diff reducido. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r8_qa_report.md`). Commit `3700b01efe`. Sin submódulos.
+
+### Panel Projects > .NET Runtimes traducido (2026-11-29) — EN CURSO
+
+El operador detectó texto en inglés en `LoadRuntimesPanel()` (cadenas compuestas en C# fuera de catálogo, invisibles para el oráculo R8). Fix: `GettextService.T` en `(Default)`, `(running)`, `MonoDevelop is currently running on {0}.` y `an unknown runtime`; 3 msgids nuevos en 24 idiomas y corrección de `(Default)` en 8 catálogos. `msgfmt` 25/25, build shell 0 errores, panel verificado en es/fr/ja/nl/da. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r9_qa_report.md`); `hu/(Default)` corregido tras el informe. Sin submódulos.

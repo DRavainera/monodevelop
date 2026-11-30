@@ -6591,3 +6591,11 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** `msgfmt` 25/25; 0 vacíos y 0 fuzzy objetivo; builds shell y `Main.sln` 0 errores; diff 7676/9014. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r8_qa_report.md`). Sin submódulos.
 
 **Cierre.** Commit `3700b01efe` + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
+
+## 2026-11-29 — M31-ah Panel .NET Runtimes — EN CURSO (QA pendiente)
+
+**Hallazgo y fix.** Texto en inglés en Preferences > Projects > .NET Runtimes: `LoadRuntimesPanel()` compone etiquetas en C# sin gettext, por lo que no estaban en la tabla R8 ni eran detectables por `--prefs-qa-all`. Se tradujeron vía `GettextService.T`: `(Default)`, `(running)`, `MonoDevelop is currently running on {0}.`, `an unknown runtime`. Tres msgids nuevos en 24 idiomas; corrección de `(Default)` en 8 catálogos; `.mo` regenerados.
+
+**Validación.** `msgfmt` 25/25, build shell 0 errores, oráculo en es/fr/ja/nl/da con el panel traducido. **QA §18.5: PASS 0 hallazgos** (`~/opencode/qa_r9_qa_report.md`); `hu/(Default)` corregido tras el informe. Sin submódulos.
+
+**Cierre.** Commit `9cf2e44743` + commit `Docs:` y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
