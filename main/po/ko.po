@@ -29481,3 +29481,15 @@ msgstr "UI 디자이너"
 
 msgid "Rules"
 msgstr "규칙"
+
+
+msgid "(running)"
+msgstr "(실행 중)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop가 현재 {0}에서 실행 중입니다."
+
+
+msgid "an unknown runtime"
+msgstr "알 수 없는 런타임"

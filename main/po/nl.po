@@ -262,9 +262,9 @@ msgstr "Standaard C-compiler:"
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide.Gui.OptionPanels/MonoRuntimePanel.cs:214
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/LocalizationService.cs:59
 #: ../src/addins/MacPlatform/Dialogs/MacAddFileDialogHandler.cs:73
-#, fuzzy
+
 msgid "(Default)"
-msgstr "Standaard"
+msgstr "(Standaard)"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.PropertyGrid.Editors/CollectionEditor.cs:344
 #, fuzzy
@@ -38077,3 +38077,15 @@ msgstr "UI-ontwerper"
 
 msgid "Rules"
 msgstr "Regels"
+
+
+msgid "(running)"
+msgstr "(wordt uitgevoerd)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop wordt momenteel uitgevoerd op {0}."
+
+
+msgid "an unknown runtime"
+msgstr "een onbekende runtime"

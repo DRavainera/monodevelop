@@ -36505,3 +36505,15 @@ msgstr "Конструктор інтерфейсу"
 
 msgid "Rules"
 msgstr "Правила"
+
+
+msgid "(running)"
+msgstr "(виконується)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "Зараз MonoDevelop працює на {0}."
+
+
+msgid "an unknown runtime"
+msgstr "невідоме середовище виконання"

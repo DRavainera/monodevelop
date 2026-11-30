@@ -29582,3 +29582,15 @@ msgstr "UI Tasarımcısı"
 
 msgid "Rules"
 msgstr "Kurallar"
+
+
+msgid "(running)"
+msgstr "(çalışıyor)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop şu anda {0} üzerinde çalışıyor."
+
+
+msgid "an unknown runtime"
+msgstr "bilinmeyen bir çalışma zamanı"

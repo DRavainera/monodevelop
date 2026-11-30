@@ -30003,3 +30003,15 @@ msgstr "UI-Designer"
 
 msgid "Rules"
 msgstr "Regeln"
+
+
+msgid "(running)"
+msgstr "(läuft)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop wird derzeit auf {0} ausgeführt."
+
+
+msgid "an unknown runtime"
+msgstr "eine unbekannte Laufzeit"

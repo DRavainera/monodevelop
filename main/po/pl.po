@@ -29766,3 +29766,15 @@ msgstr "Projektant interfejsu"
 
 msgid "Rules"
 msgstr "Reguły"
+
+
+msgid "(running)"
+msgstr "(uruchomione)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop jest obecnie uruchomiony na {0}."
+
+
+msgid "an unknown runtime"
+msgstr "nieznane środowisko uruchomieniowe"

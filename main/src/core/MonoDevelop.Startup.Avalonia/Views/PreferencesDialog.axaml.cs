@@ -2309,15 +2309,17 @@ public partial class PreferencesDialog : Window
 		}
 		foreach (var tr in runtimes) {
 			var isDef = defId == "__current" ? true : defId == tr.Id;
-			var label = tr.DisplayName + (isDef ? "  (Default)" : "") + (tr.IsRunning ? "  (running)" : "");
+			var label = tr.DisplayName
+				+ (isDef ? "  " + GettextService.T ("(Default)") : "")
+				+ (tr.IsRunning ? "  " + GettextService.T ("(running)") : "");
 			var item = new ListBoxItem { Tag = tr, Content = label };
 			RuntimesList.Items.Add (item);
 			if (isDef) selected = item;
 		}
 		if (selected is not null)
 			RuntimesList.SelectedItem = selected;
-		RuntimeRunning!.Text = "MonoDevelop is currently running on "
-			+ (runtimes.FirstOrDefault ()?.DisplayName ?? "an unknown runtime") + ".";
+		RuntimeRunning!.Text = string.Format (GettextService.T ("MonoDevelop is currently running on {0}."),
+			runtimes.FirstOrDefault ()?.DisplayName ?? GettextService.T ("an unknown runtime"));
 		MainWindow.Instance?.Output ($"[prefs-runtimes] count={RuntimesList.Items.Count} selected={defId}");
 	}
 

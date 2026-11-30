@@ -29711,3 +29711,15 @@ msgstr "Конструктор ИП"
 
 msgid "Rules"
 msgstr "Правила"
+
+
+msgid "(running)"
+msgstr "(выполняется)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "Сейчас MonoDevelop работает на {0}."
+
+
+msgid "an unknown runtime"
+msgstr "неизвестная среда выполнения"

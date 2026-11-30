@@ -231,7 +231,7 @@ msgstr ""
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Ide/LocalizationService.cs:59
 #: ../src/addins/MacPlatform/Dialogs/MacAddFileDialogHandler.cs:73
 msgid "(Default)"
-msgstr ""
+msgstr "(Standard)"
 
 #: ../src/core/MonoDevelop.Ide/MonoDevelop.Components.PropertyGrid.Editors/CollectionEditor.cs:344
 msgid "(Empty)"
@@ -30233,3 +30233,15 @@ msgstr "UI-designer"
 
 msgid "Rules"
 msgstr "Regler"
+
+
+msgid "(running)"
+msgstr "(kjører)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop kjører for tiden på {0}."
+
+
+msgid "an unknown runtime"
+msgstr "en ukjent kjøretid"

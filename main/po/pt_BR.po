@@ -29717,3 +29717,15 @@ msgstr "Designer de IU"
 
 msgid "Rules"
 msgstr "Regras"
+
+
+msgid "(running)"
+msgstr "(em execução)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "O MonoDevelop está atualmente em execução em {0}."
+
+
+msgid "an unknown runtime"
+msgstr "um runtime desconhecido"

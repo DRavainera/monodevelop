@@ -28935,3 +28935,15 @@ msgstr "UI 設計工具"
 
 msgid "Rules"
 msgstr "規則"
+
+
+msgid "(running)"
+msgstr "(正在執行)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop 目前執行於 {0}。"
+
+
+msgid "an unknown runtime"
+msgstr "未知的執行階段"

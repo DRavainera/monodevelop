@@ -29669,3 +29669,15 @@ msgstr "UI デザイナー"
 
 msgid "Rules"
 msgstr "規則"
+
+
+msgid "(running)"
+msgstr "(実行中)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop は現在 {0} で動作しています。"
+
+
+msgid "an unknown runtime"
+msgstr "不明なランタイム"

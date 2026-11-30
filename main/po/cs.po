@@ -29541,3 +29541,15 @@ msgstr "Návrhář UI"
 
 msgid "Rules"
 msgstr "Pravidla"
+
+
+msgid "(running)"
+msgstr "(spuštěno)"
+
+
+msgid "MonoDevelop is currently running on {0}."
+msgstr "MonoDevelop je právě spuštěn na {0}."
+
+
+msgid "an unknown runtime"
+msgstr "neznámý modul runtime"
