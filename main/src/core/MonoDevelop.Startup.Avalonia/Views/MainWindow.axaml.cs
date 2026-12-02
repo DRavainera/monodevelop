@@ -69,6 +69,12 @@ public partial class MainWindow : Window
 	// and must not trigger a persist (which would rewrite the record mid-restore
 	// with a partial state, e.g. row height applied but hosts not yet collapsed).
 	bool restoringPadsLayout;
+	// Pads explicitly shown before RestorePadsLayout runs. The startup restore is
+	// posted at Background priority, while solution-open flows (NuGet restore,
+	// diagnostics auto-show, F# Interactive, ...) run at Normal priority and may
+	// show a pad first. The persisted layout must preserve those pads and the
+	// foreground tab they selected instead of hiding them or selecting a stale tab.
+	readonly HashSet<string> preLayoutShownPads = new (StringComparer.Ordinal);
 
 	// Window geometry memory (size + maximized state, one "w|h|max" settings
 	// entry): the last NORMAL bounds are cached while they are still readable —
@@ -2787,17 +2793,18 @@ public partial class MainWindow : Window
 				Output ("[build] pad → " + (errorsPad?.DumpStatus () ?? "(pad missing)"));
 				foreach (var (file, line, col, level, code, message) in buildErrors)
 					Output ($"[build] issue {level} {code} {Path.GetFileName (file)}({line},{col}): {message}");
-				// The Build Output log holds only the GTK-style error report: the
-				// header/summary plus the diagnostic lines. Assert every failing
-				// build's diagnostic code reached the log, and that none of the
-				// raw MSBuild chatter did (bugfix: chatter was flooding the log).
+				// The Build Output log is an ERRORS-ONLY report: it holds the
+				// compilation error lines and nothing else. Assert every failing
+				// build's ERROR code reached the log, and that no chatter, header
+				// or summary line did.
 				var logTail = errorsPad?.QaLogTail (500) ?? "";
 				int logDiagnostics = 0;
 				foreach (var (file, line, col, level, code, message) in buildErrors) {
-					if (logTail.Contains (code + ":", StringComparison.Ordinal))
+					if (level == "error" && logTail.Contains (code + ":", StringComparison.Ordinal))
 						logDiagnostics++;
 				}
-				Output ($"[build] log diagnostics={logDiagnostics} (must equal buildErrors count {buildErrors.Count} when buildErrors > 0)");
+				int buildErrorCount = buildErrors.Count (e => e.Level == "error");
+				Output ($"[build] log diagnostics={logDiagnostics} (must equal buildErrors ERROR count {buildErrorCount} when > 0)");
 				// The Build Output log dedupes diagnostic lines by location signature
 				// (legacy structured MSBuild log = one line per diagnostic id): the
 				// fixture's per-project MSB3245 warning and the LibA CS0103 error must
@@ -2810,6 +2817,27 @@ public partial class MainWindow : Window
 				// come from the dotnet CLI stream and must never appear in Build Output.
 				foreach (var chatter in new[] { "Begin writing request", "CopyFilesToOutputDirectory", "Tiempo transcurrido", "Time Elapsed", "Named pipe" })
 					Output ($"[build] chatter '{chatter}' in log={logTail.Contains (chatter, StringComparison.OrdinalIgnoreCase)} (must be False)");
+				// Errors-only: the build header and the outcome/summary lines are NOT
+				// part of Build Output ("Build successful." was the reported bug).
+				foreach (var extra in new[] { "Building ", "Compilando ", "========== Build", "Build successful", "Build: 0 succeeded", "succeeded, 0 failed" })
+					Output ($"[build] non-error line '{extra}' in log={logTail.Contains (extra, StringComparison.OrdinalIgnoreCase)} (must be False)");
+				// Every line of the log must be an error line.
+				int nonErrorLines = 0;
+				foreach (var l in (logTail.Length > 0 ? logTail.Split ('\n') : Array.Empty<string> ())) {
+					if (l.Trim ().Length == 0)
+						continue;
+					if (!l.Contains (": error ", StringComparison.OrdinalIgnoreCase)
+						&& !l.StartsWith ("error ", StringComparison.OrdinalIgnoreCase))
+						nonErrorLines++;
+				}
+				Output ($"[build] log non-error lines={nonErrorLines} (must be 0)");
+				// Visual QA: leave the pad on screen with its Build Output panel
+				// open and wide, so the F7 screenshot shows the error report itself
+				// and not just the row table (the log starts collapsed, log=off, and
+				// shares the pad 50/50 — too narrow to read a full compiler line).
+				errorsPad?.SetLogVisible (true);
+				errorsPad?.SimulateLogSeparatorMove (0.25);
+				Output ("[build] build-output panel opened for visual QA → " + (errorsPad?.DumpStatus () ?? ""));
 			} else if (qa == "--buildone") {
 				// QA: single-project build (ProjectCommands.Build) via the command dispatch.
 				OnMenuCommand ("MonoDevelop.Ide.Commands.ProjectCommands.Build");
@@ -4602,7 +4630,10 @@ public partial class MainWindow : Window
 					Output ("[pkgconsole] real-restore shown=" + IsPadVisible ("packageconsole")
 						+ " (was " + shownBefore + ") lines=" + pc.LineCount ()
 						+ " laststatus='" + pc.LastStatusMessage () + "'");
+					Output ("[pkgconsole] real-restore bottom-selected=" + (BottomPads.SelectedId ?? "(none)"));
 					Output ("[pkgconsole] real-restore feedErrorsPad → " + (errorsPad?.DumpStatus () ?? "(pad missing)"));
+					Output ("[pkgconsole] real-restore buildOutput=" + errorsPad?.QaLogTail (20).Replace ("\n", " | "));
+					Output ("[pkgconsole] real-restore consoleTail=" + pc.QaTail (5).Replace ("\n", " | "));
 					Output ("[pkgconsole] real-restore dump → " + pc.DumpStatus ());
 				} else {
 					Output ("[pkgconsole] real-restore skipped (no solution loaded)");
@@ -4809,6 +4840,31 @@ public partial class MainWindow : Window
 				SetPadVisible ("codeissues", true);
 				Output ($"[codeissues] rows={codeIssueRows.Count}");
 				DumpCodeIssueRows ();
+			} else if (qa == "--restoreonopen") {
+				// QA: the REAL restore-on-open flow (PackageManagementStartupHandler).
+				// Unlike --packageconsole (which pre-shows the pad and skips the
+				// persisted-layout restore), this oracle lets RestorePadsLayout run,
+				// reproducing the race where the Background-priority layout restore
+				// re-selected the persisted tab (Code Issues) and hid the Package
+				// Console the restore had just brought to front. It also drives the
+				// Errors pad's auto-show from the restore's diagnostics — the second
+				// focus thief the focus guard suppresses. Assert the Package Console
+				// owns the bottom host's front tab when the operation ends.
+				// The restore is posted from the solution-open flow, so its task
+				// does not exist yet when this oracle starts: wait for it to be
+				// created and to finish before asserting the focus.
+				for (int i = 0; i < 300 && restoreOnOpenTask is null; i++)
+					await System.Threading.Tasks.Task.Delay (100);
+				if (restoreOnOpenTask is not null)
+					await restoreOnOpenTask;
+				await System.Threading.Tasks.Task.Delay (300); // settle the final status + layout
+				var (roHost, _) = FindPad ("packageconsole");
+				Output ("[restoreonopen] console-visible=" + IsPadVisible ("packageconsole"));
+				Output ("[restoreonopen] bottom-selected=" + (BottomPads.SelectedId ?? "(none)"));
+				Output ("[restoreonopen] console-lines=" + (packageConsolePad?.LineCount () ?? 0));
+				Output ("[restoreonopen] console-tail=" + (packageConsolePad?.QaTail (3).Replace ("\n", " | ") ?? ""));
+				Output ("[restoreonopen] errors-buildOutput=" + (errorsPad?.QaLogTail (10).Replace ("\n", " | ") ?? ""));
+				Output ("[restoreonopen] pad-layout=" + (roHost is not null ? "visible=" + roHost.IsVisible : "(no host)"));
 			} else if (qa == "--errorspad") {
 				// QA: Errors pad (port of the legacy ErrorListPad). Feeds the pad the
 				// same way a real build does — ParseBuildMessage per diagnostic line —
@@ -5394,15 +5450,25 @@ public partial class MainWindow : Window
 				rightWSeg = segs [13];
 			}
 			void RestoreHost (PadHost host, string visible, string collapsed, string tabIds, string selected) {
-				host.IsVisible = visible == "1";
+				// A flow running during startup may have brought a pad to front
+				// already (the Package Console on a NuGet restore, the Errors pad
+				// on diagnostics, F# Interactive, ...). That foreground selection
+				// is LIVE user-facing state, not startup default: the persisted
+				// layout must not replace it with the tab selected last session.
+				// Visibility/collapse still come from the record, but the shown
+				// pad stays visible and selected.
+				var foreground = host.Tabs.FirstOrDefault (t => preLayoutShownPads.Contains (t.Id));
+				host.IsVisible = visible == "1" || foreground is not null;
 				var visibleIds = tabIds.Split (',', StringSplitOptions.RemoveEmptyEntries);
 				// An empty record (e.g. a session that closed every tab) must NOT hide
 				// every tab on the next launch — keep the startup defaults instead,
 				// like the legacy DockFrame recreating absent DockItems.
 				if (visibleIds.Length > 0)
 					foreach (var t in host.Tabs)
-						host.SetTabVisible (t.Id, visibleIds.Contains (t.Id));
-				if (!string.IsNullOrEmpty (selected))
+						host.SetTabVisible (t.Id, visibleIds.Contains (t.Id) || t.Id == foreground?.Id);
+				if (foreground is not null)
+					host.Select (foreground.Id);
+				else if (!string.IsNullOrEmpty (selected))
 					host.Select (selected);
 				if (collapsed == "1" && !host.IsCollapsed)
 					host.ToggleCollapse ("layout-restore");
@@ -5825,6 +5891,11 @@ public partial class MainWindow : Window
 	// The in-flight package operation (restore) the console's Stop button cancels
 	// (legacy monitor.Cancel → the monitor's own CancellationTokenSource).
 	System.Threading.CancellationTokenSource? packageRestoreCts;
+	// Non-null while a package operation is running: the Errors pad's auto-show
+	// (RowCountsChanged) must NOT steal the front tab from the Package Console —
+	// the operation's raw output is what the user is watching (GTK keeps the
+	// console in front for the whole operation). Cleared when the operation ends.
+	object? packageOperationActive;
 	// Errors pad (port of the legacy ErrorListPad): the pad table lives in
 	// ErrorsPad; MainWindow keeps the owner-side state — the parsed diagnostics
 	// (buildErrors) and the row objects fed to the pad in arrival order.
@@ -6182,8 +6253,13 @@ public partial class MainWindow : Window
 		// Legacy auto-show: the pad is hidden until a build reports a problem, then
 		// it appears (the pre-port placeholder did the same via SetErrors). The count
 		// only grows during a build (BeginBuild resets it to 0), so > 0 is the signal.
+		// While a package operation is running its console must keep the front tab:
+		// a restore failure adds rows to the Errors pad, but the operation's raw
+		// output lives in the Package Console the user is watching — auto-showing
+		// Errors mid-restore would steal the focus and hide the console (the GTK
+		// monitor keeps the Package Console in front for the whole operation).
 		errorsPad.RowCountsChanged += count => {
-			if (count > 0)
+			if (count > 0 && packageOperationActive is null)
 				SetPadVisible ("errors", true);
 		};
 		BottomPads.AddTab (new PadHost.PadTab { Id = "errors", Label = "Errors", Icon = "md-errors-list", Content = errorsPad.Root, Visible = false });
@@ -6410,6 +6486,8 @@ public partial class MainWindow : Window
 		var (host, _) = FindPad (padId);
 		if (host is null)
 			return;
+		if (visible && !padsLayoutReady)
+			preLayoutShownPads.Add (padId);
 		// Idempotent for the menu/restore-strip: a show when already visible
 		// (and not rail-collapsed, which we still restore) or a hide when
 		// already hidden changes nothing — skip UpdateRestoreStrip/BuildMenu/
@@ -13779,9 +13857,10 @@ public partial class MainWindow : Window
 		Output ($"[build] configuration {config}");
 		// Legacy SolutionFolder.OnBuild: a whole-solution operation opens with
 		// one bold task line ("Building solution X (config)"); a single-project
-		// build does not.
+		// build does not. The Build Output log is errors-only: the header lines
+		// go to the generic Output pad instead.
 		if (projectFilter is null)
-			errorsPad?.AppendLogLine ($"\n{task} solution {Path.GetFileNameWithoutExtension (sln)} ({config})\n");
+			Output ($"[build] {task} solution {Path.GetFileNameWithoutExtension (sln)} ({config})");
 		foreach (var proj in projs) {
 			// Oleada 4 (slice E): the solution configuration maps to a
 			// per-project configuration through the .sln
@@ -13791,9 +13870,9 @@ public partial class MainWindow : Window
 			var platArg = IsAnyCpuPlatform (mapped.Platform) ? "" : $" -p:Platform=\"{mapped.Platform}\"";
 			Output ($"[build] project {Path.GetFileName (proj)} cfg={mapped.Configuration} plat={mapped.Platform}");
 			var projectConfig = IsAnyCpuPlatform (mapped.Platform) ? mapped.Configuration : $"{mapped.Configuration}|{mapped.Platform}";
-			// Legacy SolutionItem.OnBuild: one bold task line per project, then the
-			// project's own ConsoleLogger output.
-			errorsPad?.AppendLogLine ($"\n{task} {Path.GetFileNameWithoutExtension (proj)} ({projectConfig})\n");
+			// The Build Output log is errors-only: the per-project header goes
+			// to the generic Output pad too.
+			Output ($"[build] {task} {Path.GetFileNameWithoutExtension (proj)} ({projectConfig})");
 			// Use the text ConsoleLogger, not the SDK terminal display. BuildDone
 			// supplies the summary once for the whole operation, as in GTK.
 			var command = clean ? "clean" : rebuild ? "build -t:Rebuild" : "build";
@@ -13808,14 +13887,11 @@ public partial class MainWindow : Window
 				failed++;
 		}
 		var skipped = projs.Count - succeeded - failed;
-		// Legacy ProjectOperations.BuildDone/CleanDone: the summary line plus
-		// the outcome line the monitor writes when the operation completes.
-		errorsPad?.AppendLogLine ($"\n========== {operation}: {succeeded} succeeded, {failed} failed, 0 up-to-date, {skipped} skipped ==========");
-		var errors = errorsPad?.ErrorCount ?? 0;
-		var warnings = errorsPad?.WarningCount ?? 0;
-		errorsPad?.AppendLogLine (canceled ? $"{operation} canceled." : errors + warnings > 0
-			? $"{operation}: {errors} {(errors == 1 ? "error" : "errors")}, {warnings} {(warnings == 1 ? "warning" : "warnings")}"
-			: failed > 0 ? $"{operation} failed." : $"{operation} successful.");
+		// The Build Output log is an ERRORS-ONLY report: it carries the compilation
+		// error lines, not the legacy BuildDone summary/outcome lines ("==========
+		// Build: ...", "Build successful."). Those still go to the generic Output
+		// pad via Output(), so the operation result stays visible there.
+		Output ($"[build] {operation}: {succeeded} succeeded, {failed} failed, 0 up-to-date, {skipped} skipped");
 		Output ($"[build] {target} done failed={failed > 0}");
 		buildsCounter.Inc (target);
 	}
@@ -14697,8 +14773,10 @@ public partial class MainWindow : Window
 	void RestorePackagesOnOpen (string path)
 	{
 		// QA runs must not trigger a background restore: their oracles assert a
-		// deterministic (empty) console at the start of each flow.
-		if (Program.QaDialogArg != "")
+		// deterministic (empty) console at the start of each flow. The
+		// restore-on-open oracle (--restoreonopen) is the exception: it exists to
+		// drive this exact flow.
+		if (Program.QaDialogArg is not ("" or "--restoreonopen"))
 			return;
 		// Legacy PackageManagementOptions.AutomaticPackageRestoreOnOpeningSolution
 		// (default true), stored nested under "PackageManagementSettings" — read with
@@ -14784,6 +14862,10 @@ public partial class MainWindow : Window
 
 		// Legacy ShowPackageConsole → pad.BringToFront: show + select the pad.
 		SetPadVisible ("packageconsole", true);
+		// Keep the console in front for the whole operation: the Errors pad's
+		// auto-show (RowCountsChanged) is suppressed while this is non-null.
+		var opMarker = new object ();
+		packageOperationActive = opMarker;
 
 		// A clean display name for the operation target: the args are a full
 		// command (e.g. `restore "/abs/path.sln"`), so take the last quoted token's
@@ -14871,6 +14953,10 @@ public partial class MainWindow : Window
 			// resume on the Avalonia dispatcher.
 			if (feedErrorsPad)
 				RefreshCodeIssuesPad ();
+			// Release the focus guard: a later build's auto-show of the Errors pad
+			// works again. Only clear if it is still this operation's marker.
+			if (ReferenceEquals (packageOperationActive, opMarker))
+				packageOperationActive = null;
 		}
 	}
 
@@ -14975,17 +15061,16 @@ public partial class MainWindow : Window
 		new (@"^\s*\d+>", System.Text.RegularExpressions.RegexOptions.Compiled);
 
 	/// <summary>Parses one build line into the Errors pad. The "Build Output" text
-	/// log mirrors the GTK pad shown in the user's capture: it gets only the build
-	/// header and summary (written by RunBuildAsync) plus the compiler/restore
-	/// DIAGNOSTICS, reported by severity. The raw MSBuild console chatter
-	/// ("Begin writing request…", "CopyFilesToOutputDirectory", "Tiempo
-	/// transcurrido…", per-target progress) is never written to it — that is the
-	/// bug this filter fixes (GTK's error report shows no such chatter).
-	/// Diagnostic lines are deduplicated per build cycle in the log by location
-	/// signature (the same diagnostic is emitted twice by the SDK: compiler pass
-	/// and final summary). feedLog: false — the package-operation path
-	/// (restore-on-open) — only turns DIAGNOSTICS into rows; the raw console text
-	/// stays in the Package Console pad and must never pollute Build Output.</summary>
+	/// log is an ERRORS-ONLY report: it receives ONLY the compilation ERROR lines
+	/// ("file(line,col): error CS0103: …"), one per diagnostic (deduped by location
+	/// signature — the SDK emits the same diagnostic twice, compiler pass and final
+	/// summary). Everything else is excluded: the build header and the
+	/// "========== Build: …"/"Build successful." summary (they go to the generic
+	/// Output pad via Output()), the warnings/infos (they feed the table only) and
+	/// the raw MSBuild chatter ("Begin writing request…", "CopyFilesToOutputDirectory",
+	/// "Tiempo transcurrido…"). feedLog: false — the package-operation path
+	/// (restore-on-open) — keeps the raw console text in the Package Console pad and
+	/// out of Build Output; its diagnostics still feed the table.</summary>
 	void ParseBuildMessage (string line, bool feedLog = true)
 	{
 		if (MonoDevelop.Ide.Services.CodeIssueService.Parse (line) is not { } issue) {
@@ -14997,7 +15082,9 @@ public partial class MainWindow : Window
 		// ("     1>file.cs(…)"); the summary pass has no prefix. Without
 		// trimming it the same diagnostic signs twice and reaches the log twice.
 		issue = issue with { File = ConsoleChannelPrefix.Replace (issue.File, "").TrimStart () };
-		if (feedLog && buildLogDiagSigs.Add (issue.File + "|" + issue.Line + "|" + issue.Col + "|"
+		// The Build Output log is an ERRORS-ONLY report: only compilation ERROR
+		// lines are written to it (warnings/infos feed the table but not the log).
+		if (feedLog && issue.Severity == "error" && buildLogDiagSigs.Add (issue.File + "|" + issue.Line + "|" + issue.Col + "|"
 			+ issue.Severity + "|" + issue.Code))
 			errorsPad?.AppendLogLine (line);
 		// One row per unique problem (legacy: the structured MSBuild log gave each

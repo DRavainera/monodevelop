@@ -6640,3 +6640,11 @@ El operador reportó dos bugs de la shell Avalonia: el pad **Errors** no mostrab
 **Validación.** Build 0 errores; `--build` → `logLines=5`/`CS0103=1`/chatter `False`; `--packageconsole` → `logLines=0`; `--errorspad` → `logLines=3`. Captura visual F7 con OCR confirmada. **QA §18.5: VERDE, 0 hallazgos** (`~/opencode/qa_buildfix_informe.md`).
 
 **Archivos y cierre.** `Views/MainWindow.axaml.cs`. Sin submódulos; `--old-gui` intacto. Commit de código por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.
+
+## 2026-11-30 — M36 Build Output solo con errores + Consola de paquetes al frente — CERRADO (QA VERDE, 0 hallazgos)
+
+**Hallazgo y fix.** Tras el M35, el operador señaló dos defectos restantes: el Build Output seguía mostrando `Build successful` (y la cabecera/resumen), y la Consola de paquetes quedaba tapada tras un restore fallido. Fix: el Build Output es ahora un reporte **solo de errores de compilación** — `RunBuildAsync` ya no escribe cabecera ni resumen en él (van al pad Output genérico) y `ParseBuildMessage` solo admite `Severity == "error"` en el log (los warnings siguen en la tabla). La Consola de paquetes dejó de perder el foco por dos mecanismos: `packageOperationActive` suprime el auto-show del pad Errores mientras corre la operación, y `preLayoutShownPads` impide que el layout persistido (restaurado a prioridad `Background`) oculte o deseleccione un pad que un flujo de startup ya trajo al frente.
+
+**Validación.** Build 0 errores; `--build` → `logLines=1`/`CS0103=1`/`log non-error lines=0`, chatter y `Build successful` `False`; `--restoreonopen` (layout persistido con `sel=codeissues`, restore NU1101 fallido) → `bottom-selected=packageconsole`, `console-lines=10`, Build Output vacío; `--packageconsole` → `logLines=0`. Visual F7 con OCR: Build Output muestra únicamente `error CS0103`, y queda vacío en build exitoso; Consola de paquetes al frente con la salida del restore. **QA §18.5: VERDE, 0 hallazgos** (`~/opencode/qa_buildoutput_pkgconsole_informe.md`).
+
+**Archivos y cierre.** `Views/MainWindow.axaml.cs`, `Views/PackageConsolePad.cs`, `Program.cs`. Sin submódulos; `--old-gui` intacto. Commit de código por nombre + commit `Docs:` por nombre y push a `origin/agents/sub-agent-senior-dev-role-report`; sin PRs.

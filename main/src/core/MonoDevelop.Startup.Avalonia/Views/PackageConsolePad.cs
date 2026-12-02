@@ -159,6 +159,13 @@ public class PackageConsolePad
 	/// <summary>QA: number of lines in the buffer.</summary>
 	public int LineCount () => Console.Children.Count;
 
+	/// <summary>QA: the last n lines of the console buffer ("" when empty).</summary>
+	public string QaTail (int n = 20)
+	{
+		var lines = Console.Children.OfType<TextBlock> ().Select (t => t.Text ?? "").ToList ();
+		return string.Join ("\n", lines.Skip (Math.Max (0, lines.Count - n)));
+	}
+
 	public string DumpStatus ()
 	{
 		return $"working={IsWorking} pinned={IsPinned} stop-enabled={stopBtn.IsEnabled} " +

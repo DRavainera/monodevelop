@@ -6341,3 +6341,24 @@ QA §18.5: **QA VERDE, 0 hallazgos abiertos**. Build shell + GTK **0 errores** (
 **Archivos tocados.** `main/src/core/MonoDevelop.Startup.Avalonia/Views/MainWindow.axaml.cs`. Sin submódulos; `--old-gui` intacto.
 
 **Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
+
+## 73. Build Output solo con errores de compilación + Consola de paquetes al frente (2026-11-30) — CERRADO (QA VERDE, 0 hallazgos)
+
+**Objetivo.** Segunda iteración sobre el §72, a petición explícita del operador: (a) el Build Output debe mostrar **SOLO errores de compilación** — se quejó de que seguía apareciendo `Build successful`; (b) faltaba **arreglar el pad Consola de paquetes**.
+
+**Diagnóstico (Build Output).** El §72 había quitado el chatter pero conservaba, deliberadamente, la cabecera (`Building Bad (Debug)`) y el resumen (`========== Build: …`, `Build successful.`) por fidelidad con la captura GTK. El requisito correcto es el inverso: **solo las líneas de error**. `ParseBuildMessage` seguía admitiendo cualquier severidad en el log, de modo que los warnings también aparecían.
+
+**Diagnóstico (Consola de paquetes).** La captura mostró que, tras un restore fallido, la Consola de paquetes quedaba oculta detrás del pad Errores. **Causa raíz doble**: (1) `errorsPad.RowCountsChanged` dispara `SetPadVisible("errors", true)` cuando el restore añade filas, y ese `Select` roba el tab al frente; (2) `RestorePadsLayout` —posteado a prioridad `Background`— se aplica **después** de `RestorePackagesOnOpen` (prioridad `Normal`) y re-seleccionaba el tab persistido (Code Issues), dejando la consola oculta aunque esta se hubiera mostrado. El oráculo previo `--packageconsole` no detectaba nada porque pre-mostraba el pad y excluía el oráculo de la lista de salto del layout.
+
+**Cambios** (`main/src/core/MonoDevelop.Startup.Avalonia/Views/MainWindow.axaml.cs`):
+- `RunBuildAsync`: las cabeceras (`Building solution X`, `Building X (Debug)`) y el resumen (`========== Build: …`, `Build successful.`) dejan de escribirse en el Build Output y pasan al pad Output genérico vía `Output()` — el resultado de la operación sigue visible, pero no en el reporte de errores.
+- `ParseBuildMessage`: al log solo van diagnósticos con `Severity == "error"` (los warnings/infos siguen alimentando la tabla, no el log); se mantiene el dedup por firma de ubicación.
+- Guarda de foco `packageOperationActive`: mientras corre una operación de paquetes, el auto-show del pad Errores no selecciona su tab.
+- `preLayoutShownPads` + `RestoreHost`: el layout persistido ya no puede ocultar ni deseleccionar un pad que un flujo de startup ya trajo al frente; conserva visibilidad/colapso del registro pero respeta la selección viva.
+- `PackageConsolePad.QaTail(int n)` (superficie QA) y `Program.cs`: registro del flag QA `--restoreonopen`.
+
+**Validación.** Build Debug 0 errores. Oráculos (`~/opencode/pads_r2_verify.log`, `~/opencode/pads_race.log`): `--build` sobre `Bad.sln` → `logLines=1`, `log diagnostics=1`, `log dedup CS0103=1`, los 5 tokens de chatter `False`, los 6 tokens no-error (`Building `, `========== Build`, `Build successful`, …) `False` y `log non-error lines=0`; `--restoreonopen` sobre `DepsOrder.sln` (restore fallido, layout persistido con `sel=codeissues`) → `bottom-selected=packageconsole`, `console-visible=True`, `console-lines=10`, `errors-buildOutput=` vacío; `--packageconsole` → `bottom-selected=packageconsole`, `buildOutput=` vacío, `logLines=0`. Visual (`~/opencode/pads_vis_bad.png`, OCR): el Build Output muestra **solo** `1>…/Program.cs(2,84): error CS0103: El nombre 'Missing' no existe en el contexto actual`; build exitoso (`~/opencode/pads_vis_ok.png`): Build Output **vacío**, sin `Build successful`. Consola de paquetes (`~/opencode/pads_race.png`, OCR): tab "Consola de paquetes" al frente con `error NU1101 …` y `restore DepsOrder.sln FAILED (exit code 1)`. **QA §18.5: VERDE, 0 hallazgos** (`~/opencode/qa_buildoutput_pkgconsole_informe.md`).
+
+**Archivos tocados.** `main/src/core/MonoDevelop.Startup.Avalonia/Views/MainWindow.axaml.cs`, `main/src/core/MonoDevelop.Startup.Avalonia/Views/PackageConsolePad.cs`, `main/src/core/MonoDevelop.Startup.Avalonia/Program.cs`. Sin submódulos; `--old-gui` intacto.
+
+**Cierre.** Commit de código por nombre + commit `Docs:` por nombre (docs ×3) y push a `origin/agents/sub-agent-senior-dev-role-report`. Sin PRs.
