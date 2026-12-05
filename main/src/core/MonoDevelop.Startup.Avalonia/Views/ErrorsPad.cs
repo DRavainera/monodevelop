@@ -143,6 +143,17 @@ public class ErrorsPad
 		AddLogLine (line, mode);
 	}
 
+	/// <summary>The log mode for a parsed diagnostic severity ("error" / "warning" /
+	/// "info" / "hidden"), so the caller that already knows the severity does not
+	/// re-parse the line text.</summary>
+	public static ColorMode ColorModeFor (string severity) => severity switch {
+		"error" => ColorMode.Error,
+		"warning" => ColorMode.Warning,
+		"info" => ColorMode.Info,
+		"hidden" => ColorMode.Debug,
+		_ => ColorMode.Normal,
+	};
+
 	/// <summary>The report mode the legacy build monitor would give this line: an
 	/// error/warning line is written with the error/debug tags, everything else with
 	/// the normal tag (legacy LogViewProgressMonitor.OnWriteErrorLog → WriteText +

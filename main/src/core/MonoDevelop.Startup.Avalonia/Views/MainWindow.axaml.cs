@@ -2793,44 +2793,66 @@ public partial class MainWindow : Window
 				Output ("[build] pad → " + (errorsPad?.DumpStatus () ?? "(pad missing)"));
 				foreach (var (file, line, col, level, code, message) in buildErrors)
 					Output ($"[build] issue {level} {code} {Path.GetFileName (file)}({line},{col}): {message}");
-				// The Build Output log is an ERRORS-ONLY report: it holds the
-				// compilation error lines and nothing else. Assert every failing
-				// build's ERROR code reached the log, and that no chatter, header
-				// or summary line did.
+				// The Build Output log mirrors the GTK report: it opens with the task
+				// header, lists every diagnostic (all severities) and closes with the
+				// outcome line, exactly as the legacy ErrorListPad does (monitor.BeginTask
+				// header + LogView diagnostics + ReportSuccess/ReportError summary).
 				var logTail = errorsPad?.QaLogTail (500) ?? "";
+				bool headerPresent = logTail.Contains ("Building ", StringComparison.OrdinalIgnoreCase)
+					|| logTail.Contains ("Compilando ", StringComparison.OrdinalIgnoreCase);
+				Output ($"[build] log header present={headerPresent} (must be True)");
+				// Every diagnostic of the build (error, warning, info) must be in the log.
 				int logDiagnostics = 0;
 				foreach (var (file, line, col, level, code, message) in buildErrors) {
-					if (level == "error" && logTail.Contains (code + ":", StringComparison.Ordinal))
+					if (logTail.Contains (code + ":", StringComparison.Ordinal))
 						logDiagnostics++;
 				}
-				int buildErrorCount = buildErrors.Count (e => e.Level == "error");
-				Output ($"[build] log diagnostics={logDiagnostics} (must equal buildErrors ERROR count {buildErrorCount} when > 0)");
-				// The Build Output log dedupes diagnostic lines by location signature
-				// (legacy structured MSBuild log = one line per diagnostic id): the
-				// fixture's per-project MSB3245 warning and the LibA CS0103 error must
-				// appear ONCE in the log, not once per build pass / per language. If a
-				// code appears twice the dedup is broken (the overwrapped duplicate is
-				// the "A(b)" artifact at the end of the log).
-				int CountTail (string token) => logTail.Split (token + ":").Length - 1;
+				Output ($"[build] log diagnostics={logDiagnostics} (must equal buildErrors count {buildErrors.Count})");
+				// The log dedupes diagnostic lines by location signature (legacy
+				// structured MSBuild log = one line per diagnostic id): the fixture's
+				// per-project MSB3245 warning and the LibA CS0103 error must appear
+				// ONCE in the log, not once per build pass or per language.
+				int CountTail (string token) => logTail.Split (new[] { token + ":" }, StringSplitOptions.None).Length - 1;
 				Output ($"[build] log dedup MSB3245={CountTail ("warning MSB3245")} CS0103={CountTail ("error CS0103")} (each must be 1 when present)");
-				// The GTK error report has no raw ConsoleLogger chatter. These tokens
-				// come from the dotnet CLI stream and must never appear in Build Output.
-				foreach (var chatter in new[] { "Begin writing request", "CopyFilesToOutputDirectory", "Tiempo transcurrido", "Time Elapsed", "Named pipe" })
+				// The GTK report has no raw ConsoleLogger chatter and no legacy
+				// "========== Build: … ==========" separator line.
+				foreach (var chatter in new[] { "Begin writing request", "CopyFilesToOutputDirectory", "Tiempo transcurrido", "Time Elapsed", "Named pipe", "========== Build", "========== Clean" })
 					Output ($"[build] chatter '{chatter}' in log={logTail.Contains (chatter, StringComparison.OrdinalIgnoreCase)} (must be False)");
-				// Errors-only: the build header and the outcome/summary lines are NOT
-				// part of Build Output ("Build successful." was the reported bug).
-				foreach (var extra in new[] { "Building ", "Compilando ", "========== Build", "Build successful", "Build: 0 succeeded", "succeeded, 0 failed" })
-					Output ($"[build] non-error line '{extra}' in log={logTail.Contains (extra, StringComparison.OrdinalIgnoreCase)} (must be False)");
-				// Every line of the log must be an error line.
-				int nonErrorLines = 0;
-				foreach (var l in (logTail.Length > 0 ? logTail.Split ('\n') : Array.Empty<string> ())) {
-					if (l.Trim ().Length == 0)
-						continue;
-					if (!l.Contains (": error ", StringComparison.OrdinalIgnoreCase)
-						&& !l.StartsWith ("error ", StringComparison.OrdinalIgnoreCase))
-						nonErrorLines++;
+				// The report closes with one outcome line (legacy BuildDone wording);
+				// its presence is checked on the last non-empty line of the log, and
+				// every other non-empty line must be a task header or a diagnostic.
+				var logLines = (logTail.Length > 0 ? logTail.Split ('\n') : Array.Empty<string> ())
+					.Select (l => l.Trim ()).Where (l => l.Length > 0).ToList ();
+				bool summaryPresent = logLines.Count > 0 && (
+					logLines [logLines.Count - 1].Contains ("Build successful", StringComparison.OrdinalIgnoreCase)
+					|| logLines [logLines.Count - 1].Contains ("Build failed", StringComparison.OrdinalIgnoreCase)
+					|| logLines [logLines.Count - 1].Contains ("Build canceled", StringComparison.OrdinalIgnoreCase)
+					|| logLines [logLines.Count - 1].Contains ("error", StringComparison.OrdinalIgnoreCase)
+					|| logLines [logLines.Count - 1].Contains ("warning", StringComparison.OrdinalIgnoreCase)
+					|| logLines [logLines.Count - 1].Contains ("correcta", StringComparison.OrdinalIgnoreCase)
+					|| logLines [logLines.Count - 1].Contains ("cancelada", StringComparison.OrdinalIgnoreCase));
+				Output ($"[build] log summary present={summaryPresent} (must be True)");
+				// No non-report line may appear outside the last (summary) line: the
+				// log holds only task headers and diagnostics before it.
+				int chatterLines = 0;
+				for (int i = 0; i < logLines.Count - 1; i++) {
+					var t = logLines [i];
+					bool isHeader = t.StartsWith ("Building ", StringComparison.OrdinalIgnoreCase)
+						|| t.StartsWith ("Compilando ", StringComparison.OrdinalIgnoreCase);
+					bool isDiag = t.Contains (": error ", StringComparison.OrdinalIgnoreCase)
+						|| t.Contains (": warning ", StringComparison.OrdinalIgnoreCase)
+						|| t.Contains (": info ", StringComparison.OrdinalIgnoreCase)
+						|| t.Contains (": hidden ", StringComparison.OrdinalIgnoreCase)
+						|| t.StartsWith ("error ", StringComparison.OrdinalIgnoreCase)
+						|| t.StartsWith ("warning ", StringComparison.OrdinalIgnoreCase);
+					if (!isHeader && !isDiag)
+						chatterLines++;
 				}
-				Output ($"[build] log non-error lines={nonErrorLines} (must be 0)");
+				Output ($"[build] log non-report lines={chatterLines} (must be 0)");
+				// Full report dump: one QA line per non-empty log line, so the oracle
+				// proves the exact content (not just the presence of a token).
+				for (int i = 0; i < logLines.Count; i++)
+					Output ($"[build] log[{i}] {logLines [i]}");
 				// Visual QA: leave the pad on screen with its Build Output panel
 				// open and wide, so the F7 screenshot shows the error report itself
 				// and not just the row table (the log starts collapsed, log=off, and
@@ -2842,6 +2864,15 @@ public partial class MainWindow : Window
 				// QA: single-project build (ProjectCommands.Build) via the command dispatch.
 				OnMenuCommand ("MonoDevelop.Ide.Commands.ProjectCommands.Build");
 				Output ("[buildone] dispatched ProjectCommands.Build");
+			} else if (qa == "--buildclean") {
+				// QA: clean cycle (ProjectCommands.CleanSolution) — the log must show the
+				// "Cleaning solution …" header and the "Clean successful."/"Clean: …" line.
+				_ = RunBuildAsync (rebuild: false, clean: true).ContinueWith (_ =>
+					Avalonia.Threading.Dispatcher.UIThread.Post (() => {
+						var lines = errorsPad?.QaLogTail (50) ?? "";
+						Output ("[buildclean] log-tail=" + lines.Replace ("\n", " | "));
+					}));
+				Output ("[buildclean] dispatched clean");
 			} else if (qa == "--mcaret") {
 				// QA: multi-caret — add carets on every match, insert at all, undo.
 				var file = Path.Combine (Environment.GetFolderPath (Environment.SpecialFolder.UserProfile),
@@ -13834,10 +13865,12 @@ public partial class MainWindow : Window
 		Output ($"[build] {target} {Path.GetFileName (projectFilter ?? sln)} …");
 		// Legacy BuildCycle: the ErrorListPad starts each build empty and keeps the
 		// diagnostics of the finished build on screen.
-				buildErrors.Clear ();
-			errorRowSigs.Clear ();
-			buildLogDiagSigs.Clear ();
-			errorsPad?.BeginBuild ();
+		buildErrors.Clear ();
+		errorRowSigs.Clear ();
+		buildLogDiagSigs.Clear ();
+		errorCount = 0;
+		warningCount = 0;
+		errorsPad?.BeginBuild ();
 		// Build each project directly: `dotnet build <sln>` only restores the solution
 		// shell without compiling the projects in this SDK setup.
 		var projs = SolutionProjects (sln);
@@ -13855,12 +13888,16 @@ public partial class MainWindow : Window
 			? MonoDevelop.Ide.Services.ConfigurationService.GetActiveConfiguration (loadedSolutionPath)
 			: activeConfiguration;
 		Output ($"[build] configuration {config}");
-		// Legacy SolutionFolder.OnBuild: a whole-solution operation opens with
-		// one bold task line ("Building solution X (config)"); a single-project
-		// build does not. The Build Output log is errors-only: the header lines
-		// go to the generic Output pad instead.
-		if (projectFilter is null)
-			Output ($"[build] {task} solution {Path.GetFileNameWithoutExtension (sln)} ({config})");
+		// Legacy SolutionFolder.OnBuild → SolutionItem.Build (monitor.BeginTask):
+		// the Build Output log opens with the task header — the legacy LogView.
+		// UnsafeBeginTask writes a blank line, the task name and another blank line.
+		// A whole-solution operation names the solution; a single-project build
+		// names the project under the legacy "Building {0} ({1})" shape.
+		if (projectFilter is null) {
+			errorsPad?.AppendLogLine ("");
+			errorsPad?.AppendLogLine (GettextService.T (clean ? "Cleaning solution {0} ({1})" : "Building solution {0} ({1})", Path.GetFileNameWithoutExtension (sln), config));
+			errorsPad?.AppendLogLine ("");
+		}
 		foreach (var proj in projs) {
 			// Oleada 4 (slice E): the solution configuration maps to a
 			// per-project configuration through the .sln
@@ -13870,8 +13907,13 @@ public partial class MainWindow : Window
 			var platArg = IsAnyCpuPlatform (mapped.Platform) ? "" : $" -p:Platform=\"{mapped.Platform}\"";
 			Output ($"[build] project {Path.GetFileName (proj)} cfg={mapped.Configuration} plat={mapped.Platform}");
 			var projectConfig = IsAnyCpuPlatform (mapped.Platform) ? mapped.Configuration : $"{mapped.Configuration}|{mapped.Platform}";
-			// The Build Output log is errors-only: the per-project header goes
-			// to the generic Output pad too.
+			// Legacy SolutionItem.BuildTask (monitor.BeginTask): a per-project build
+			// writes its own task header to the same log, in the BeginTask shape.
+			if (projectFilter is not null)
+				errorsPad?.AppendLogLine ("");
+			errorsPad?.AppendLogLine (GettextService.T (clean ? "Cleaning {0} ({1})" : "Building {0} ({1})", Path.GetFileNameWithoutExtension (proj), projectConfig));
+			if (projectFilter is not null)
+				errorsPad?.AppendLogLine ("");
 			Output ($"[build] {task} {Path.GetFileNameWithoutExtension (proj)} ({projectConfig})");
 			// Use the text ConsoleLogger, not the SDK terminal display. BuildDone
 			// supplies the summary once for the whole operation, as in GTK.
@@ -13887,13 +13929,44 @@ public partial class MainWindow : Window
 				failed++;
 		}
 		var skipped = projs.Count - succeeded - failed;
-		// The Build Output log is an ERRORS-ONLY report: it carries the compilation
-		// error lines, not the legacy BuildDone summary/outcome lines ("==========
-		// Build: ...", "Build successful."). Those still go to the generic Output
-		// pad via Output(), so the operation result stays visible there.
+		// Legacy ProjectOperations.BuildDone/CleanDone: the log closes with a blank
+		// line and one outcome line. The "========== Build: … ==========" line of
+		// the legacy monitor is not part of this report (it was the reported bug);
+		// the summary is the success/warning/error message itself, rendered as the
+		// legacy LogViewProgressMonitor.OnCompleted does: success and warnings
+		// through WriteText (normal line), errors through WriteError (error mode).
+		errorsPad?.AppendLogLine ("");
+		var summary = BuildOutcomeSummary (operation, canceled, failed);
+		errorsPad?.AppendLogLine (summary.Text, summary.Mode);
+		Output ("[build] summary: " + summary.Text);
 		Output ($"[build] {operation}: {succeeded} succeeded, {failed} failed, 0 up-to-date, {skipped} skipped");
 		Output ($"[build] {target} done failed={failed > 0}");
 		buildsCounter.Inc (target);
+	}
+
+	/// <summary>Legacy ProjectOperations.BuildDone/CleanDone outcome line: the
+	/// success/warning/error message built from the cycle's error/warning counters.
+	/// Success and warnings are written with the normal/warning tag, errors with the
+	/// error tag (legacy LogViewProgressMonitor.OnCompleted: SuccessMessages and
+	/// Warnings via WriteText, Errors via WriteError). Clean uses the "Clean: …" /
+	/// "Clean successful." wordings; the failed-without-diagnostics fallback keeps
+	/// the operation visible ("Build failed." / "Clean failed.").</summary>
+	(string Text, ErrorsPad.ColorMode Mode) BuildOutcomeSummary (string operation, bool canceled, int failed)
+	{
+		var isClean = operation == "Clean";
+		if (canceled)
+			return (GettextService.T (isClean ? "Clean canceled." : "Build canceled."), ErrorsPad.ColorMode.Error);
+		if (errorCount == 0 && warningCount == 0 && failed == 0)
+			return (GettextService.T (isClean ? "Clean successful." : "Build successful."), ErrorsPad.ColorMode.Normal);
+		if (errorCount > 0 || warningCount > 0) {
+			var errors = string.Format (GettextService.N ("{0} error", "{0} errors", errorCount), errorCount);
+			var warnings = string.Format (GettextService.N ("{0} warning", "{0} warnings", warningCount), warningCount);
+			var mode = errorCount > 0 ? ErrorsPad.ColorMode.Error : ErrorsPad.ColorMode.Warning;
+			return (GettextService.T (isClean ? "Clean: " : "Build: ") + errors + ", " + warnings, mode);
+		}
+		// The build failed but reported no diagnostics (e.g. the process exited
+		// non-zero without an MSBuild error line): keep the failure visible.
+		return (GettextService.T (isClean ? "Clean failed." : "Build failed."), ErrorsPad.ColorMode.Error);
 	}
 
 	static bool IsAnyCpuPlatform (string platform)
@@ -15057,20 +15130,24 @@ public partial class MainWindow : Window
 	// the structured MSBuild log saw ONE line per diagnostic id, so the log
 	// dedupes by location signature (no message) instead.
 	readonly HashSet<string> buildLogDiagSigs = new ();
+	// Diagnostics of the current build cycle, by severity, for the outcome summary
+	// (legacy BuildResult.ErrorCount / WarningCount).
+	int errorCount;
+	int warningCount;
 	static readonly System.Text.RegularExpressions.Regex ConsoleChannelPrefix =
 		new (@"^\s*\d+>", System.Text.RegularExpressions.RegexOptions.Compiled);
 
 	/// <summary>Parses one build line into the Errors pad. The "Build Output" text
-	/// log is an ERRORS-ONLY report: it receives ONLY the compilation ERROR lines
-	/// ("file(line,col): error CS0103: …"), one per diagnostic (deduped by location
-	/// signature — the SDK emits the same diagnostic twice, compiler pass and final
-	/// summary). Everything else is excluded: the build header and the
-	/// "========== Build: …"/"Build successful." summary (they go to the generic
-	/// Output pad via Output()), the warnings/infos (they feed the table only) and
-	/// the raw MSBuild chatter ("Begin writing request…", "CopyFilesToOutputDirectory",
-	/// "Tiempo transcurrido…"). feedLog: false — the package-operation path
-	/// (restore-on-open) — keeps the raw console text in the Package Console pad and
-	/// out of Build Output; its diagnostics still feed the table.</summary>
+	/// log mirrors the legacy ErrorListPad report: every diagnostic the compiler
+	/// emits — errors, warnings and messages, in all severities — is written once,
+	/// deduped by location signature (the SDK emits the same diagnostic twice:
+	/// compiler pass and final summary). The task headers and the outcome line are
+	/// appended by RunBuildAsync, as the legacy monitor's BeginTask/ReportSuccess do;
+	/// raw MSBuild chatter ("Begin writing request…", "CopyFilesToOutputDirectory",
+	/// "Tiempo transcurrido…") is not part of the report and is dropped.
+	/// feedLog: false — the package-operation path (restore-on-open) — keeps the raw
+	/// console text in the Package Console pad and out of Build Output; its
+	/// diagnostics still feed the table and the counters.</summary>
 	void ParseBuildMessage (string line, bool feedLog = true)
 	{
 		if (MonoDevelop.Ide.Services.CodeIssueService.Parse (line) is not { } issue) {
@@ -15082,11 +15159,19 @@ public partial class MainWindow : Window
 		// ("     1>file.cs(…)"); the summary pass has no prefix. Without
 		// trimming it the same diagnostic signs twice and reaches the log twice.
 		issue = issue with { File = ConsoleChannelPrefix.Replace (issue.File, "").TrimStart () };
-		// The Build Output log is an ERRORS-ONLY report: only compilation ERROR
-		// lines are written to it (warnings/infos feed the table but not the log).
-		if (feedLog && issue.Severity == "error" && buildLogDiagSigs.Add (issue.File + "|" + issue.Line + "|" + issue.Col + "|"
-			+ issue.Severity + "|" + issue.Code))
-			errorsPad?.AppendLogLine (line);
+		// The log reports every severity (legacy LogView receives the whole build
+		// stream). The signature carries the message, exactly like the row
+		// signature below: the SDK prints each diagnostic twice (the channel-pass
+		// copy and the summary-pass copy are the same text, so the repeat is
+		// dropped), but distinct problems that share file/line/col/level/code —
+		// e.g. the three NU1101 packages of a failed restore, or the two
+		// NETSDK1086 FrameworkReference warnings — must each keep their own line.
+		// Signing by location alone would collapse them and silently lose
+		// diagnostics from the report.
+		var logSig = issue.File + "|" + issue.Line + "|" + issue.Col + "|" + issue.Severity + "|" + issue.Code
+			+ "|" + DiagnosticMessage (issue.Message);
+		if (feedLog && buildLogDiagSigs.Add (logSig))
+			errorsPad?.AppendLogLine (ConsoleChannelPrefix.Replace (line, "").TrimEnd (), ErrorsPad.ColorModeFor (issue.Severity));
 		// One row per unique problem (legacy: the structured MSBuild log gave each
 		// diagnostic a unique id, so the store never held two of the same). The raw
 		// text lines this parses from can repeat a diagnostic, so skip the repeat.
@@ -15099,6 +15184,13 @@ public partial class MainWindow : Window
 		if (!errorRowSigs.Add (issue.File + "|" + issue.Line + "|" + issue.Col + "|"
 			+ issue.Severity + "|" + issue.Code + "|" + DiagnosticMessage (issue.Message)))
 			return;
+		// Legacy BuildResult.ErrorCount / WarningCount: one increment per unique
+		// diagnostic (the SDK repeats each one on the summary pass), so the outcome
+		// summary says "1 error", not "2 errors", exactly as GTK's counters do.
+		if (issue.Severity == "error")
+			errorCount++;
+		else if (issue.Severity == "warning")
+			warningCount++;
 		buildErrors.Add ((issue.File, issue.Line, issue.Col, issue.Severity, issue.Code, issue.Message));
 		// Legacy TaskAdded: one row per diagnostic in the table. The Project/Path
 		// columns are resolved like the legacy TaskListEntry helpers (containing
